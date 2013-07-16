@@ -1,10 +1,11 @@
-We work with this git branching model:
-http://nvie.com/posts/a-successful-git-branching-model/
+## Project status
+We are currently developing our Product requirement document. You can read more about it on our [[getting-started]] page
 
-and we develop our product requirement document following:
-http://www.codingthearchitecture.com/pages/book/software-architecture-document-guidelines.html
+## Useful tools and
+* We work with [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/):
+* We develop our product requirement document following the [software architecture document guidelines](http://www.codingthearchitecture.com/pages/book/software-architecture-document-guidelines.html)
 
-find more on the [[getting-started]] page
+## clone the wiki 
+Join our discussion and clone the wiki using:
 
-clone the wiki with:
 git clone git@github.com:renepickhardt/metalcon.wiki.git
