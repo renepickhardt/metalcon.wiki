@@ -1,7 +1,7 @@
 ## Project status
 We are currently developing our Product requirement document. You can read more about it on our [[getting-started]] page
 
-## Useful tools and
+## Useful tools and resources
 * We work with [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/):
 * We develop our product requirement document following the [software architecture document guidelines](http://www.codingthearchitecture.com/pages/book/software-architecture-document-guidelines.html)
 
