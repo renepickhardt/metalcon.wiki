@@ -1,14 +1,5 @@
 # Context
 
-## University
-+ non-commercial
-+ compliant with regional law
-+ Research
-    + Dataset graph
-    + Algorithms / Testing
-    + e.g. Informational Retrieval
-    + Performance / Architecture
-
 ## Venues
 + How many people want to see this band?
 + Event-pictures
