@@ -30,7 +30,12 @@ There is information automatically supplied by MetalCon, but the user can config
 + a band is going to play at a venue
 + a venue addes a band to their line up
 
-##User self pulbication
+### No Spam / only relevant information
+For the user it is very important that he doesn't get too much information from entities and people he is not really interested in. 
+
+Therefor we need a good measure of relevance
+
+## User self pulbication
 
 The user should be able to express himself or can be able to provide information he wants to share with others.
 
