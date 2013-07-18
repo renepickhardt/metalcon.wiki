@@ -13,9 +13,13 @@ Venue hosts want to know which band has a regional fan-base to promote events re
 
 ## Bookers
 They want to know what bands should be aquired for touring.
+
+## Promoter
+
 ## Artist and Repertoire
 They are responsible for mayor deals and want to know what are future trends to hire them.
-## other webzines
+
+## Other websites
 The motivation for external websites to provide content to metalcon is to receive traffic on their sites from metalcon users.
 
 Get content from external websites and provide features for external content creators/publishers to contribute to metalcon.
