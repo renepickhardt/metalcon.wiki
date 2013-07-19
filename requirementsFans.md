@@ -39,6 +39,10 @@ Therefor we need a good measure of relevance
 
 The user should be able to express himself or can be able to provide information he wants to share with others.
 
+Some users may like it to connect their metalcon profile to other services, e.g. last-fm scrobblers to show other users their recent played tracks or all-time favourites.
+
+In addition to that, this data could be used to aggregate new recommendations.
+
 ##Bringing users together
 
 Fans should be able to find other fans with similiar preferences, therefore an algorithm should include:
