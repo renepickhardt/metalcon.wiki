@@ -12,7 +12,10 @@ The worst that could happen to a band is that they spend a lot of effort buildin
 Therefore a requirement for musicians is to keep control of their fan base that they have grown so far. 
 
 ## Contact with fans and Streetteam
-Bands want contact to their most important fans and to people who can organize stuff for them. Heaving a streetteam is essential to the sucess of many bands. Using a social networking service can help the band to fulfill their goal
+Bands want contact to their most important fans and to people who can organize stuff for them. Heaving a streetteam is essential to the sucess of many bands. Using a social networking service can help the band to fulfill their goal.
+
+In addition a band may be interested to keep the fanbase acquired in other social networks before.
+By connecting accounts of other services with Metalcon, it could be able to recreate the fanbase with those fans that also connected their profile of this specific service.
 
 ## Privacy
 Famous musicians want to use the band profil of a social networking site without revealing their private account.

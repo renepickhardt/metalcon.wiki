@@ -34,6 +34,9 @@ Therefore we need a good measure of relevance.
 ## Music
 The user may want to actively look for new music as well as getting recommendations based on his preferences.
 
+In addition a fan may be interested to keep the bands he subscribed to in other social networks before.
+By connecting accounts of other services with Metalcon, it could be able to recreate the subscriptions to bands that also connected their profile of this specific service.
+
 ## User self publication
 The user should be able to express himself or can be able to provide information he wants to share with others.
 
