@@ -10,7 +10,8 @@ This page describes the general requirements of a use for a website like metalco
 
 ## low entry barrier
 * Users are not willing to fill out a questionnaire or share any other information explicitly
-* users are not willing to surf around the page to understand what services the site offers. 
+* users are not willing to surf around the page to understand what services the site offers.
+* platform-independence as users do not want to change their platform preferences
 
 ## understand which problems he can solve with the site
 Users want to directly understand which problems can be solved when he stays on the web site.
