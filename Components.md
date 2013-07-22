@@ -1,0 +1,16 @@
+Metalcon will consist of the following components which will run as stand alone services and be independent of each other
+
+* [[componentSearch]]
+* [[componentMusicServer]]
+* [[componentNewsStream]]
+* [[componentEmail]]
+* [[componentImageServer]]
+* [[componentAnalytics]]
+* [[componentRecommender]]
+* [[componentLikeButton]]
+* [[componentMessaging]]
+* [[componentPrivacy]]
+* [[componentStaticDataDelivery]]
+* [[componentLoginUserManagement]]
+* [[componentLogging]]
+* [[componentCityGuide]]
