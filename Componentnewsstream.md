@@ -1,3 +1,5 @@
+This component will aggregate various content items and display it to the user in a appropriate manner. The informations are time-sensitive.
+
 ## Requirements
 
 + [Fans] Information retrieval
