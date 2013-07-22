@@ -1,2 +1,2 @@
-Venue: A place where events happen.
+**Venue**: A place where events happen.
 
