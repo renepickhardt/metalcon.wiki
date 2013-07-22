@@ -1,3 +1,5 @@
+This component serves as a data store to provide content that will be edited rarely
+
 ## Requirements
 + [Band] Sell products by providing a hyperlink to a shop
 + [Fan] Express yourself by static content items on your profile page
