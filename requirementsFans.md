@@ -1,10 +1,14 @@
 #Software requirements - Fan view
 
+## Low Entry Barrier:
+Anyway Metalcon should be beginner-friendly, meaning when a new user enters the site, he already finds some information, can be defaults or data collected by Metalcon earlier. (e.g. via like button)
+
+In addition a fan may be interested to keep the bands he subscribed to in other social networks before.
+By connecting accounts of other services with Metalcon, it could be able to recreate the subscriptions to bands that also connected their profile of this specific service.
+
 ##Information retrieval
 When a user comes to Metalcon, he wants to get relevant information about his social surroundings.
 User may want to control the relenvance mechanism parameters used.
-
-Anyway Metalcon should be beginner-friendly, meaning when a new user enters the site, he already finds some information, can be defaults or data collected by Metalcon earlier. (e.g. via like button)
 
 By **social surroundings** we mean:
 * friends (friends of friends)
@@ -49,8 +53,6 @@ Therefore we need a good measure of relevance.
 ## Music
 The user may want to actively look for new music as well as getting recommendations based on his preferences.
 
-In addition a fan may be interested to keep the bands he subscribed to in other social networks before.
-By connecting accounts of other services with Metalcon, it could be able to recreate the subscriptions to bands that also connected their profile of this specific service.
 
 ## User self publication
 The user should be able to express himself or can be able to provide information he wants to share with others.
