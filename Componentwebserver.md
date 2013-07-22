@@ -1,4 +1,4 @@
-Receives Get-Requests by the user. Returns HTML-skeletons that will request additional information with AJAX.
+Receives Get-Requests by the user. Returns HTML-skeletons that will request information with AJAX from other components.
 
 ## Requirements
 
