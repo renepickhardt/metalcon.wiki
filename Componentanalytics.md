@@ -1,3 +1,8 @@
+Stores and calculates analytics of content pages (bands, venues, ...). This might include:
+* Number of Requests (since that point in time)
+* New Users in this time frame
+* ...
+
 ## Requirements
 
 * Band: Control of fans
