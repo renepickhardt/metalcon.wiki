@@ -20,7 +20,8 @@ one of the following
 ### 2 phases 
 * open brainstorming (collect potential features)
 * filter and prioritize them by mapping to stake holders
-### 1 Phase
+
+### 1 Phase 
 * go through stake holders and identify features.
 
 ## make feature list persistent (3 hours)
