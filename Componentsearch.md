@@ -1,9 +1,9 @@
 ## Requirements
-* Fans (Information retrieval)
+* Fans (Information retrieval, fans want to be able to get easy access to informations)
 * Other Websites (recieve services from MetalCon)
 * General User (search for people, bands, venues)
 * Fans (get new music)
-* Fans (beginner-friendly)
+* Fans (beginner-friendly, new users want to be able to find other people they might know easily)
 
 ## Features
 
