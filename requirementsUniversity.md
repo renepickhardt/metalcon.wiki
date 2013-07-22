@@ -10,7 +10,7 @@ All the content on the site should be compliant with regional laws. The universi
 The university should be neutral and not pushing any oppinion. 
 
 ## research opportunities
-The main goal of the university is to do research. For that reason the platform must offer various opportunities to do research. 
+The main goal of the university is to do research. For that reason the platform must offer various opportunities to do research. The university gets the chance to own/provide exclusive content.
 
 ### Dataset graph
 Obviously the social graph itself is an interesting data set to analyze. But to be honest similar data already exists.
