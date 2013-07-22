@@ -8,6 +8,8 @@ A search option enables users to find content they want to find.
 * Fans (get new music)
 * Fans (beginner-friendly, new users want to be able to find other people they might know easily)
 
+## Open Questions
+
 ## Features
 
 ## Technologies
