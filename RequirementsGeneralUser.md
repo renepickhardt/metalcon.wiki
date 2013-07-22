@@ -15,3 +15,10 @@ This page describes the general requirements of a use for a website like metalco
 
 ## understand which problems he can solve with the site
 Users want to directly understand which problems can be solved when he stays on the web site.
+
+## Privacy
+* The user wants to control access to his data and personal information.
+* The user doesn't want to be overruled by standard privacy settings which are (too) hard to change
+
+## Security
+* The user doesn't want to have third parties access his private data without permission.
