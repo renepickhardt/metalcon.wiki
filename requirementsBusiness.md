@@ -24,9 +24,3 @@ other websites work together with metalcon if this adds value to their service b
 * receiving traffic from metalcon (new users)
 * receiving content (music, photos, news, concert data,...) from metalcon
 * receive services from metalcon (search, autocomplete, personalization, recommendations, trust provider (authentication),...)
-
-The motivation for external websites to provide content to metalcon is to receive traffic on their sites from metalcon users.
-
-Get content from external websites and provide features for external content creators/publishers to contribute to metalcon.
-
-All of the mentioned stakeholders may want to acquire band metrics like (regional) fans, current interest...
