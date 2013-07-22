@@ -1,3 +1,5 @@
+Receives Get-Requests by the user. Returns HTML-skeletons that will request additional information with AJAX.
+
 ## Requirements
 
 * Fan: Detect information type.
