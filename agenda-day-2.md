@@ -9,6 +9,7 @@
   * ...
 
 ==> goal: 2 bipartite graphs Stakeholder <---> Components  as well as Components <--> Features
+![architecture](http://imageshack.us/photo/my-images/35/t0ip.png/)
 
 ## review requirements (1 hour)
 * go through reviews and present everything
