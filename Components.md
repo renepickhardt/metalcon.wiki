@@ -1,5 +1,6 @@
 Metalcon will consist of the following components which will run as stand alone services and be independent of each other
 
+* [[componentWebServer]]
 * [[componentSearch]]
 * [[componentMusicServer]]
 * [[componentNewsStream]]
