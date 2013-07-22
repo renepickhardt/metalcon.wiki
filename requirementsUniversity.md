@@ -18,5 +18,5 @@ Obviously the social graph itself is an interesting data set to analyze. But to 
 ### Algorithms / Testing
 Researchers want to test their algorithms. That is why the interfaces need to be so clean that reasearches can always easyly integrate A/B tests or other ways of distributing several algorithms to solve a feature
 
-## Performance / Architecture
+### Performance / Architecture
 Another reasearch topic that is of interest is benchmarking and understanding web architectures.
