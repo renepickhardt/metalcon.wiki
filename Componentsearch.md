@@ -1,3 +1,6 @@
+## Description
+A search option enables users to find content they want to find.
+
 ## Requirements
 * Fans (Information retrieval, fans want to be able to get easy access to informations)
 * Other Websites (recieve services from MetalCon)
