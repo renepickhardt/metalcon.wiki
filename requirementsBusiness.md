@@ -20,6 +20,11 @@ They want to know what bands should be aquired for touring.
 They are responsible for mayor deals and want to know what are future trends to hire them.
 
 ## Other websites
+other websites work together with metalcon if this adds value to their service by:
+* receiving traffic from metalcon (new users)
+* receiving content (music, photos, news, concert data,...) from metalcon
+* recieve services from metalcon (search, autocomplete, personalization, recomendations, trust provider (authentification),...)
+
 The motivation for external websites to provide content to metalcon is to receive traffic on their sites from metalcon users.
 
 Get content from external websites and provide features for external content creators/publishers to contribute to metalcon.
