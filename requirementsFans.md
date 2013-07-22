@@ -22,7 +22,7 @@ By **social surroundings** we mean:
 * records
 * bands subscribed to
 * venues (visited, matching music, friends visiting, local, bands)
-* City (Region) of a User
+* City (Region) the user lives in or is otherwise interested in
 * genre? (explicit / implicit)
 
 By **Information** we mean distinguish formats and types of information:
