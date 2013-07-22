@@ -1,26 +1,41 @@
 #Software requirements - Fan view
 
 ##Information retrieval
-When a user comes to MetalCon, he wants to get relevant informations about his social surroundings.
-User may want to edit the relenvance mechanism parameters used.
+When a user comes to Metalcon, he wants to get relevant information about his social surroundings.
+User may want to control the relenvance mechanism parameters used.
 
-Anyway MetalCon should be beginner-friendly, meaning when a new user enters the site, he already finds some information, can be defaults or data collected by MetalCon earlier. (e.g. via like button)
+Anyway Metalcon should be beginner-friendly, meaning when a new user enters the site, he already finds some information, can be defaults or data collected by Metalcon earlier. (e.g. via like button)
 
-By social surroundings we mean:
-* friends
+By **social surroundings** we mean:
+* friends (friends of friends)
+* records
 * bands subscribed to
-* venues (visited, matching music, friends visiting, local)
+* venues (visited, matching music, friends visiting, local, bands)
+* City (Region) of a User
+* genre? (explicit / implicit)
 
-Information is a generic task. At least we discriminate between:
+By **Information** we mean distinguish formats and types of information:
+**type of information**
++ new record of favourite bands are released
++ concert of favourite bands
++ concerts in own geographical location
++ which friends go to a concert
++ Reviews of records
++ ... **many more which all come done to entity of an entity in our metalcon social graph** (BFS 2).
+
+**formats**
 + text
 + photos
 + music (embedded player)
 + videos (embedded player)
 + links
++ any semantic markup...
+
+
 
 The interface should support the user by detecting the specific type of information given.
 
-There is information automatically supplied by MetalCon, but the user can configure it to his likes.
+There is information automatically supplied by Metalcon, but the user can configure it to his likes.
 + a friend adds a person to his friend list (?)
 + a friend likes/subscribes to a band
 + a friend visits a venue
