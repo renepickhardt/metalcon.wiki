@@ -6,3 +6,4 @@
 ## Technologies
 
 ## Responsible Developer
+* Patrik
