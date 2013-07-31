@@ -1,12 +1,12 @@
 ## naming
 
-Names/identifies/files are written in lowerCamelCase. This means the first letter is lowercase, and every letter that starts a new word is upper case. There are no spaces or hypens seperating words. For exmample: `Requirements Band` become `requirementBand`. All the following names are wrong: `RequirementsBand`, `requirementsband`, `requirements band`, `requirements_band`, `requirement-bands`.
+Names/identifies/files are written in lowerCamelCase. This means the first letter is lowercase, and every letter that starts a new word is upper case. There are no spaces or hypens seperating words. For exmample: "Requirements Band" become `requirementBand`. All the following names are wrong: `RequirementsBand`, `requirementsband`, `requirements band`, `requirements_band`, `requirement-bands`.
 
 ## newline at eof
 
-Every file that contains text (.txt, .md, XML, ...) should end with a newline at the end of file.
+Every file that contains text (`.txt`, `.md`, XML, ...) should end with a newline at the end of file.
 
-This is neccessary in proberly order to view files from the console.
+This is neccessary in order to proberly use files from the console.
 
 This is how a file with newline at eof is displayed:
 
