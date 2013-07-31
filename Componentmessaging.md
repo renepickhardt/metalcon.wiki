@@ -14,4 +14,4 @@ The messaging component enables users to send/retrieve messages to/from other us
 ## Technologies
 
 ## Responsible Developers
-I (Christian) can imagine working on this topic
+* Christian
