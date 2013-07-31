@@ -15,3 +15,4 @@ A search option enables users to find content they want to find.
 ## Technologies
 
 ## Responsible Developer
+* Patrik, but I need support
