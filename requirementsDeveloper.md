@@ -12,3 +12,9 @@ The developers want to spent as less time as possible with the development of th
 * easy to maintain
 * easy to extend
 * document development process
+
+## Successful development after those 3 months
+The developers want to see their work actually created something to bit (at least a bit) proud of
+
+* Metalcon should be good enough to attract a reasonable amount of users
+* Metalcon should motivate users to be a creative community (in terms of creating content)
