@@ -55,10 +55,10 @@ The interface should support the user by detecting the specific type of informat
 
 
 ### No Spam / only relevant information
-For the user it is very important that he doesn't get too much information from entities and people he is not really interested in. 
+For the user it is very important that he doesn't get too much information from entities and people he is not really interested in.
 Therefore we need a good measure of relevance.
 
-## Navigate entities / content  
+## Navigate entities / content
 The user may want to actively look for (new) music (and other content like friends, venues,...) as well as getting recommendations based on his preferences.
 
 
@@ -84,5 +84,5 @@ User wants to be able to find other people, bands, venues. They may want to filt
 Users want to be able to purchase merchandise from favorite bands. Includes tickets, CDs, Shirts, MP3s, aso.
 
 ## Other ideas
-Maybe the users would like to be entertained by the platform in a way that makes using it feel like playing a game. There could for example be some statistics which can be compared among users, making them aim for a high score. Score could be earned by delivering (selfmade) content or certain social activities. 
+Maybe the users would like to be entertained by the platform in a way that makes using it feel like playing a game. There could for example be some statistics which can be compared among users, making them aim for a high score. Score could be earned by delivering (selfmade) content or certain social activities.
 (If you need other concrete examples of what could be done, ask Rene! He seems to be very creative in these matters)

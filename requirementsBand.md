@@ -1,7 +1,7 @@
 This page discribes the context of bands using the new metalcon version. It follows http://www.codingthearchitecture.com/pages/book/context.html .
 
 ## Self promotion
-Bands want to advertise their products and get a lot of attation. 
+Bands want to advertise their products and get a lot of attation.
 * concerts
 * records
 * new videos
@@ -15,7 +15,7 @@ Bands often lack technical knowledge to host their music. Metalcon can provide t
 ## Control
 The worst that could happen to a band is that they spend a lot of effort building up their fan base on a social networking site like myspace they did in the early 2000s and then the site becomes irrelevant. Similar problems hold with facebook where page owners nowadays have to pay money to get their message spread to everybody who liked the fan page.
 
-Therefore a requirement for musicians is to keep control of their fan base that they have grown so far. 
+Therefore a requirement for musicians is to keep control of their fan base that they have grown so far.
 
 * rene: potential solution distinguish die hard fans and fans.
 
@@ -42,7 +42,7 @@ Musicians might want to stay in contact with partners from
 * ...
 
 ## Sell products
-Bands want the possibility to sell 
+Bands want the possibility to sell
 * Tickets
 * Merchandise
 * Music (MP3 and CD)

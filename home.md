@@ -5,7 +5,7 @@ We are currently developing our Product requirement document. You can read more 
 * We work with [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/). This model is also associated with the git addon git flow [which is demonstrated in this video](http://codesherpas.com/screencasts/on_the_path_gitflow.mov)
 * We develop our product requirement document following the [software architecture document guidelines](http://www.codingthearchitecture.com/pages/book/software-architecture-document-guidelines.html)
 
-## clone the wiki 
+## clone the wiki
 Join our discussion and clone the wiki using:
 
 git clone git@github.com:renepickhardt/metalcon.wiki.git
