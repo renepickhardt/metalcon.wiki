@@ -10,3 +10,4 @@ This component serves as a data store to provide content that will be edited rar
 ## Technologies
 
 ## Responsible Developers
+* Patrik
