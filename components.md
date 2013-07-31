@@ -12,6 +12,6 @@ Metalcon will consist of the following components which will run as stand alone 
 * [[componentMessaging]]
 * [[componentPrivacy]]
 * [[componentStaticDataDelivery]]
-* [[componentLoginUserManagement]]
+* [[componentLoginAndUserManagement]]
 * [[componentLogging]]
 * [[componentCityGuide]]
