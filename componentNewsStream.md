@@ -20,6 +20,7 @@ In fact it would benefit from a development having a use case like metalcon in m
 
 + Java
 + neo4j
+
 (if we use Graphity)
 
 ## Responsible Developer
