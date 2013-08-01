@@ -5,3 +5,9 @@ In the following articles we describe the requirements of a social network for h
 
 * [[requirements]]
 * [[components]]
+
+## Version Control System
+
+We are using Git for version control. We use [gitflow](https://github.com/nvie/gitflow) to streamline branching process in git.
+
+Here is a simple [gitflow cheat sheet](http://danielkummer.github.io/git-flow-cheatsheet/).
