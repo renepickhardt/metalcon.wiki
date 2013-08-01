@@ -2,6 +2,8 @@
 
 Names/identifies/files are written in lowerCamelCase. This means the first letter is lowercase, and every letter that starts a new word is upper case. There are no spaces or hypens seperating words. For exmample: "Requirements Band" become `requirementBand`. All the following names are wrong: `RequirementsBand`, `requirementsband`, `requirements band`, `requirements_band`, `requirement-bands`.
 
+Abbreviations are treated normal words. Meaning `myHtmlParser` is right, wrong would be: `myHTMLParser`.
+
 ## newline at eof
 
 Every file that contains text (`.txt`, `.md`, XML, ...) should end with a newline at the end of file.
