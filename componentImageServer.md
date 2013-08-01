@@ -1,6 +1,7 @@
 This component provides images and is responsible for all related works like analyzing metadata, cropping images
 
 ## Requirements
++ [Fans] user self publication
 + [other Websites] providing content for external sites (image hosting/presentation)
 + [Venues] providing the possibility to host event pictures
 
