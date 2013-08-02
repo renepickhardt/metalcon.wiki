@@ -4,6 +4,13 @@ Names/identifies/files are written in lowerCamelCase. This means the first lette
 
 Abbreviations are treated normal words. Meaning `myHtmlParser` is right, wrong would be: `myHTMLParser`.
 
+## Class names, Interfaces and Inheritance
+Classes always start with a capital letter. Subclasses always take the name of their superclass as suffix. Eg:
+* Baseclass: `class Band {};`
+* Subclass: `class MetalBand extending Band {};`
+* Subclass: `class HeavyMetalBand extending MetalBand {};`
+* Interfaces: Usually end on `able`
+
 ## newline at eof
 
 Every file that contains text (`.txt`, `.md`, XML, ...) should end with a newline at the end of file.
