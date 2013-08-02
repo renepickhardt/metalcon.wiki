@@ -64,7 +64,7 @@ Open `trynutch/apache-nutch-2.2.1/ivy/ivy.xml`. Scroll down to section `Gora art
 Now we need to compile Nutch (since 2.x only source archives are available).
 
     cd trynutch/apache-nutch-2.2.1/
-    awt runtime
+    ant runtime
 
 (This might take a long time for the first time. On my mashine it took 25 minutes.)
 
