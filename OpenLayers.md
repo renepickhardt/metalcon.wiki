@@ -15,3 +15,4 @@ First of all, some basic use-cases of the API. To create a simple map you can ta
        map.addLayer(new OpenLayers.Layer.OSM());
        map.zoomToMaxExtent();
   </script>
+```
