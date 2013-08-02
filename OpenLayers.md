@@ -56,3 +56,9 @@ A bit of the code stays the same as before, we create a empty map and add the de
 After you're done with that you just add the new layer on top of the old one with `map.addLayer(pois);`
 As a last step you define the default coordinates the map shows when the site loads. The first part of that `new OpenLayers.LonLat( 9.5788, 48.9773 )` sets the coordinates, the second part ` .transform(new OpenLayers.Projection("EPSG:4326"),map.getProjectionObject()); ` transforms the coordinates to the spherical mercator projection norm. As final step you use the just defined parameter to set the map. `map.setCenter(lonLat,zoom);`
 We need to find out if its possible to easily use other input format for the input data, for example csv.
+Just for completion, the textfile that is used as input for the POIs looks like this:
+```
+lat	lon	title	description	icon	iconSize	iconOffset
+48.9459301	9.6075669	Title One	Description one<br>Second line.<br><br>(click again to close)	Ol_icon_blue_example.png	24,24	0,-24
+48.9899851	9.5382032	Title Two	Description two.	Ol_icon_red_example.png	16,16	-8,-8
+```
