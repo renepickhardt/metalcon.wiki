@@ -35,6 +35,79 @@ You can stop HBase again with this command:
 
     $ ./trynutch/hbase/bin/stop_hbase.sh
 
+(On my mashine sometimes `stop_hbase.sh` takes forever. Deleting `trynutch/hbase` and `trynutch/zookeeper`, clearing `/tmp`, and restarting a couple of times seems to fix this.)
+
+## Configure Nutch
+
+We need to setup a name for our web crawler. We also need to tell Nutch that we use HBase as a Gora datastore backend. Edit `trynutch/apache-nutch-2.2.1/conf/nutch-site.xml`.
+
+    <configuration>
+      <property>
+        <name>http.agent.name</name>
+        <value>Metalcon crawler</value>
+      </property>
+      <property>
+        <name>storage.data.store.class</name>
+        <value>org.apache.gora.hbase.store.HBaseStore</value>
+        <description>Default class for storing data</description>
+      </property>
+    </configuration>
+
+Change this line in `trynutch/apache-nutch-2.2.1/conf/gora.properties`:
+
+    gora.datastore.default=org.apache.gora.hbase.store.HBaseStore
+
+Open `trynutch/apache-nutch-2.2.1/ivy/ivy.xml`. Scroll down to section `Gora artifacs` and uncomment this line:
+
+    <dependency org="org.apache.gora" name="gora-hbase" rev="0.3" conf="*->default" />
+
+Now we need to compile Nutch (since 2.x only source archives are available).
+
+    cd trynutch/apache-nutch-2.2.1/
+    awt runtime
+
+(This might take a long time for the first time. On my mashine it took 25 minutes.)
+
+## Configure Solr
+
+The database schema that comes with Nutch is outdated.
+
+Download [this schema](http://pastebin.com/wXkyEacA) and save it as `trynutch/solr-4.3.1/example/solr/collection1/conf/schema.xml`.
+
+Start Solr.
+
+    cd trynutch/solr-4.3.1/example/
+    java -jar start.jar
+
+If Solr is running you should be able to access the following site:
+
+    http://localhost:8983/solr/admin/
+
+## Running nutch
+
+Make sure HBase and Solr are running.
+
+To limit crawl range for this tutorial edit `trynutch/apache-nutch-2.2.1/runtime/local/conf/` and change the last line to:
+
+    +^http://work-at-google.com
+
+Crawl with Nutch.
+
+    cd trynutch/apache-nutch-2.2.1/runtime/local/
+    mkdir urls
+    echo "http://work-at-google.com" > urls/seed.txt
+    bin/nutch inject urls
+    bin/nutch generate -topN 5
+    bin/nutch fetch -all
+    bin/nutch parse -all
+    bin/nutch updatedb
+
+Now feed this data Solr.
+
+    bin/nutch solrindex http://localhost:8983/solr/ -all
+
+You can now search over you data in Solr under [http://localhost:8983/solr/#/collection1/query](http://localhost:8983/solr/#/collection1/query).
+
 ## Sources
 
 * http://wiki.apache.org/nutch/NutchTutorial
