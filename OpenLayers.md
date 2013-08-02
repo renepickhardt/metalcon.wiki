@@ -6,7 +6,7 @@ As addition to that, there is a [documentation](http://dev.openlayers.org/releas
 ### Getting started
 First of all, some basic use-cases of the API. To create a simple map you can take a look at this example:
 
-   <!DOCTYPE HTML>
+`  <!DOCTYPE HTML>
    <title>OpenLayers Simplest Example</title>
    <div id="demoMap" style="height:250px"></div>
    <script src="OpenLayers.js"></script>
@@ -15,3 +15,4 @@ First of all, some basic use-cases of the API. To create a simple map you can ta
        map.addLayer(new OpenLayers.Layer.OSM());
        map.zoomToMaxExtent();
   </script>
+`
