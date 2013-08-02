@@ -31,6 +31,10 @@ After this you should be able to start HBase with the following command:
 
     $ ./trynutch/hbase/bin/start_hbase.sh
 
+especially you can run hbase command line util: 
+
+    $ ./bin/hbase shell
+
 You can stop HBase again with this command:
 
     $ ./trynutch/hbase/bin/stop_hbase.sh
