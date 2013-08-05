@@ -1,3 +1,5 @@
+See [[simpleNutchSolrSetup]] for a sample setup of Nutch.
+
 ## Glossary
 
 * **batchId**
