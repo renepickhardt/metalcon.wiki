@@ -41,6 +41,8 @@ You can stop HBase again with this command:
 
 (On my mashine sometimes `stop_hbase.sh` takes forever. Deleting `trynutch/hbase` and `trynutch/zookeeper`, clearing `/tmp`, and restarting a couple of times seems to fix this.)
 
+If you have trouble running hbase on an ubuntu system you might want to look at `/etc/hosts` and see if your host and localhost have the same IP adress (127.0.0.1). On ubuntu systems your host nowadays has 127.0.**1**.1 find [more information about this problem](http://blog.devving.com/why-does-hbase-care-about-etchosts/)
+
 ## Configure Nutch
 
 We need to setup a name for our web crawler. We also need to tell Nutch that we use HBase as a Gora datastore backend. Edit `trynutch/apache-nutch-2.2.1/conf/nutch-site.xml`.
