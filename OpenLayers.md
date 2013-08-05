@@ -10,7 +10,7 @@ First of all, some basic use-cases of the API. To create a simple map you can ta
   1 <!DOCTYPE HTML>
   2 <title>OpenLayers Simplest Example</title>
   3 <div id="demoMap" style="height:250px"></div>
-  4 <script src="http://www.openlayers.org/api/OpenLayers.js"></script>
+  4 <script src="OpenLayers.js"></script>
   5 <script>
   6     map = new OpenLayers.Map("demoMap");
   7     map.addLayer(new OpenLayers.Layer.OSM());
