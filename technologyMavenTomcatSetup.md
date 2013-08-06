@@ -127,3 +127,23 @@ Finally, the build-part should look somehow like this:
 ## web.xml
 
 ## commands to get going
+If you want to start a project from scratch, cd to the directory you wish your project to be located and use the following line adapted to your project to let Maven generate the directory structure for you:
+
+```
+mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-webapp -DarchetypeArtifactId=maven-archetype-webapp
+```
+
+As soon as you have some code worth compiling, tell Maven to do so:
+
+```
+mvn compile
+```
+
+Notice how verbose Maven is on you command line. It is highly recommended to read the console output as in case of compilation errors, it usually gives good hints where to start looking for the problems' source.
+
+In case the compilation (finally) succeeded, Maven packs a WAR-file for you if you enter
+
+```
+mvn package war:war
+```
+You can find the file in the folder set in the pom.xml
