@@ -25,25 +25,49 @@
 
 ## Marcel
 ### working on
+* CS101
+* gathering feedback and wishes from the metal community
+* holding contact to the community
 
 ### Future work
 
 ## Patrik
 ### working on
+* [[Componentlikebutton]]
+* defining the metalcon architecture
+* dissemination via visionhack.de
 
 ### Future work
 
 ## Rene
 ### working on
+* getting overview of the project
+* distributing tasks to developers
+* learning technologies
+* dissemination via rene-pickhardt.de
 
 ### Future work
+* legal stuff
+* set up testing environments
 
 ## Sebastian
 ### working on
+* Graphity [[componentNewsStream]]
 
 ### Future work
+* help others specify protocols
+* write specifications
+* [[Componentmusicserver]]
+* Quality Control
+* establish Testing scenarios
 
 ## Tobias
 ### working on
+* exploring [[technologyJavaScript]] (especially jQuery)
+* exploring open street maps and open layers api [[technologyOpenLayers]]
 
 ### Future work
+* solving Javascript caching (is this possible without web storage in HTML5)
+* CSS Magic
+* Ruby on Rails
+* Transitions / Animations / Usability / Interfaces
