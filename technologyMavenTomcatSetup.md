@@ -1,8 +1,37 @@
-In order to get our own servers and services running we use tomcate servers which are deployed with the help of maven.
+In order to get our own servers and services running we use Tomcat servers which are deployed with the help of maven.
 This tutorial aims to help to understand the basic setup of a new service.
+Both Maven and Tomcat can also be installed via the packet-manager of most Linux-Distributions, but we will stick to the generic way, which works the same for as good as any (linux) system.
+Let's get started by opening a new terminal!
 
 ## Install Maven
+_We decided to stick to version 3.0.5 for the time being. If you feel like testing a newer version, feel free to tell us if that worked any better, but you might be on your own if you encounter any problems._
 
+Switch to your download directory via
+
+```
+cd ~/Downloads
+```
+
+and download the Maven binary archive
+
+```
+wget http://apache.openmirror.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz
+```
+
+_if this URL does not work, you can find mirrors here: http://maven.apache.org/download.cgi_
+
+Unpack the archive
+
+```
+tar -zxf apache-maven-3.0.5-bin.tar.gz
+```
+
+Since we want to operate Maven the way Apaches's documentations intend to (makes life easier when encountering problems), it is recommended to move it to the appropriate directory
+
+```
+sudo mkdir /usr/local/apache-maven
+sudo mv apache-maven-3.0.5 /usr/local/apache-maven/
+```
 ## Install tomcat
 
 ## pom.xml
