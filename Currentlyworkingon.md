@@ -3,10 +3,10 @@
 * Understanding Maven / Tomcat / Git
 * Documenting Maven / Tomcat [[technologyMavenTomcatSetup]]
 * AutosuggestServer
+* Specify a protocol and API for the [Autosuggest Server](https://github.com/renepickhardt/metalcon/wiki/componentAutoSuggestionServer)
 
 ### Future work
 * Define Requirements and Features of Autosuggest Server
-* Specify a protokol and API for the Autosuggest Server
 * Think about CRUD operations and Bulk import / export
 * Think about flexibility and ability to do configurations
 
