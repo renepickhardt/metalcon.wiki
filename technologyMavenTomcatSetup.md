@@ -35,7 +35,8 @@ sudo mv apache-maven-3.0.5 /usr/local/apache-maven/
 ## Install tomcat
 
 ## pom.xml
-
+In the topmost folder of your Maven project which is named after your project, you will notice a file called "pom.xml". This file contains a lot of information Maven needs to assist you from the compilation of your code until deploying it to your Tomcat server. The syntax is plain XML, so remember to check for proper nesting when editing the file.
+Maven can gather dependency packages from its own repository. 
 ## web.xml
 
 ## commands to get going
