@@ -14,6 +14,7 @@ The auto suggestion server provides another requesting component with search res
 ## Protocol for the auto suggestion Server
 
 Besides update the typical CRUD operations should be supported.
+
 **Open Question:** is it really a good idea to work without Update if there are images associated with the items?
 
 ### Create
