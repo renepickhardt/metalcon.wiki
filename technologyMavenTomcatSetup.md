@@ -36,6 +36,8 @@ sudo mv apache-maven-3.0.5 /usr/local/apache-maven/
 
 ## pom.xml
 In the topmost folder of your Maven project which is named after your project, you will notice a file called "pom.xml". This file contains a lot of information Maven needs to assist you from the compilation of your code until deploying it to your Tomcat server. The syntax is plain XML, so remember to check for proper nesting when editing the file.
+
+### dependencies
 Maven can gather dependency packages from its own repository. To let it know which packages to download, you need to set up the <dependencies> section. The obligatory javax.servlets you need for your web applications can for example be setup like this:
 
 ```
@@ -66,6 +68,8 @@ You might wonder, why there is "dependencies" around "dependency". Just think of
 </dependencies>
 ```
 To find out the IDs and other attributed, take a look at the [Maven repository](http://mvnrepository.com/)
+
+
 ## web.xml
 
 ## commands to get going
