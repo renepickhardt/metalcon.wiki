@@ -9,4 +9,5 @@ See [Apache HBase Configuration](http://hbase.apache.org/book/configuration.html
 
 ## Sources
 
+* [Introduction to HBase](http://hadoop-hbase.blogspot.de/2011/12/introduction-to-hbase.html)
 * [The Apache HBase™ Reference Guide](http://hbase.apache.org/book/book.html)
