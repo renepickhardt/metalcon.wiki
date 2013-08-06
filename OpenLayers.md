@@ -55,8 +55,7 @@ In the next example, we try to work with an external source to bind a list of PO
     var zoom=5;
     map.setCenter (lonLat, zoom); 
  
-    //looping over all venues from the JSON we defined earlier, the local venues can be replaced with a feed from an external source
-    for (i in venues) {
+    
     // The overlay layer for our marker, with a simple diamond as symbol
     var overlay = new OpenLayers.Layer.Vector('Overlay', {
         styleMap: new OpenLayers.StyleMap({
@@ -65,6 +64,10 @@ In the next example, we try to work with an external source to bind a list of PO
             title: '${tooltip}'
         })
     });
+
+    //looping over all venues from the JSON we defined earlier, the local venues can be replaced with a feed from an external source
+    for (i in venues) {
+
 
     // Here we define our default map position and zoom level
     // The location of our marker and popup. We usually think in geographic
@@ -91,8 +94,5 @@ In the next example, we try to work with an external source to bind a list of PO
 </body></html>
 ```
 
-A bit of the code stays the same as before, we create a empty map and add the default OSM map. Next we create a new layer, called "MyPoints" and give him as a parameter the location of a text file, filled with a list of POIs.
-After you're done with that you just add the new layer on top of the old one with `map.addLayer(pois);`
-As a last step you define the default coordinates the map shows when the site loads. The first part of that `new OpenLayers.LonLat( 9.5788, 48.9773 )` sets the coordinates, the second part ` .transform(new OpenLayers.Projection("EPSG:4326"),map.getProjectionObject()); ` transforms the coordinates to the spherical mercator projection norm. As final step you use the just defined parameter to set the map. `map.setCenter(lonLat,zoom);`
-We need to find out if its possible to easily use other input format for the input data, for example csv.
-Just for completion, the textfile that is used as input for the POIs looks like this:
+A bit of the code stays the same as before, we create a empty map and add the default OSM map. Next we create a new empty layer for the markes and try to fill it with markers. For that we have a object in JSON that has all the informations we need for the marker, first of all the lotitude and longitude so we know where to place them. The other informations can be displayed in Popups, since we have HTML-Boxes. But before we start iterating over our object we set the default coordinates for our map, in our case a map of germany.
+Next step is to walk over our JSON with ` for (i in venues)` and give every entry a position on our map.
