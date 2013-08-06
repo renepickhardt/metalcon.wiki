@@ -125,7 +125,13 @@ Finally, the build-part should look somehow like this:
 ```
 
 ## web.xml
-
+The web.xml file, found in the tomcat-directory of your project, influences the behavior of your tomcat-server. It contains information about 
+* the servlets' names
+** this is needed for other parts of the configuration
+* what the servlet-classes are, 
+* if there is a context listener which needs to be updated
+* the servlet-mapping
+** especially the url-pattern is of interest as you might not want your URLs to resemble the Java-Servlets's names
 ## commands to get going
 If you want to start a project from scratch, cd to the directory you wish your project to be located and use the following line adapted to your project to let Maven generate the directory structure for you:
 
