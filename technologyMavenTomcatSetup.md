@@ -37,6 +37,8 @@ sudo mv apache-maven-3.0.5 /usr/local/apache-maven/
 ## pom.xml
 In the topmost folder of your Maven project which is named after your project, you will notice a file called "pom.xml". This file contains a lot of information Maven needs to assist you from the compilation of your code until deploying it to your Tomcat server. The syntax is plain XML, so remember to check for proper nesting when editing the file.
 
+Right after the XML name space declaration and modelversion, you will find <groupId>, <artifactId> and <version>. This is meta-information about your project and is used for naming the folders and files accordingly. 
+
 ### dependencies
 Maven can gather dependency packages from its own repository. To let it know which packages to download, you need to set up the <dependencies> section. The obligatory javax.servlets you need for your web applications can for example be setup like this:
 
@@ -69,6 +71,58 @@ You might wonder, why there is "dependencies" around "dependency". Just think of
 ```
 To find out the IDs and other attributed, take a look at the [Maven repository](http://mvnrepository.com/)
 
+### build options
+The most important thing you'll need for compiling and packaging a web application are two plugins. These belong to the build section. If we think in XML, that means we have <build> tags around <plugins> tags and between those, there are two <plugin>. 
+
+The first one ist the compiler-plugin. Searching the Maven repository, you will find out its IDs and possible version-numbers (remember, we stuck to 3.0), so you can take them from there. Additionally, we want to specify a certain Java version. This belongs to a <configuration> environment which contains the tags <source> and <target>
+
+The second one is the war-plugin, which is responsible for creating [WAR-files](http://en.wikipedia.org/wiki/WAR_%28Sun_file_format%29).
+
+```
+<groupId>org.apache.maven.plugins</groupId>
+<artifactId>maven-war-plugin</artifactId>
+<version>2.3</version>
+<configuration>
+    <webResources>
+        <resource>
+        <directory>tomcat/</directory>
+        <targetPath>WEB-INF</targetPath>
+        </resource>
+    </webResources>
+</configuration>
+```
+notice that <directory> contains a path. This is where you will find the war-file after successfull packaging.
+
+Finally, the build-part should look somehow like this:
+
+```
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.0</version>
+            <configuration>
+                <source>1.7</source>
+                <target>1.7</target>
+            </configuration>
+        </plugin>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-war-plugin</artifactId>
+            <version>2.3</version>
+            <configuration>
+                <webResources>
+                    <resource>
+                        <directory>tomcat/</directory>
+                        <targetPath>WEB-INF</targetPath>
+                    </resource>
+                </webResources>
+            </configuration>
+       </plugin>
+    </plugins>
+</build>
+```
 
 ## web.xml
 
