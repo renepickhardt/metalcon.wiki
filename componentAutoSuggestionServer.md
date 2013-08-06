@@ -106,5 +106,7 @@ In order to keep an efficient data structure, the images can be stored apart fro
 This means every entry consists not only of name and priority but also the hash for the image.
 
 e.g.:
-```Metallica, hashkey1, 8
-Ensiferum, hashkey2, 4```
+```
+Metallica, hashkey1, 8
+Ensiferum, hashkey2, 4
+```
