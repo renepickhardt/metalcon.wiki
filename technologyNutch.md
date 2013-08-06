@@ -14,3 +14,5 @@ See [[simpleNutchSolrSetup]] for a sample setup of Nutch.
 
 * [Nutch2Crawling](http://wiki.apache.org/nutch/Nutch2Crawling): describes the nutch crawl jobs: *generate*, *fetch*, *parse*, *updatedb*.
 * [Understanding the columns/fields in Nutch 2.0 Webpage](http://nlp.solutions.asia/?p=232)
+* [How to re-crawl with Nutch](http://pascaldimassimo.com/2010/06/11/how-to-re-crawl-with-nutch/)
+* [NewScoring](http://wiki.apache.org/nutch/NewScoring)
