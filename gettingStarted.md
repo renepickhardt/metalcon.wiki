@@ -6,6 +6,7 @@ In the following articles we describe the requirements of a social network for h
 * [[requirements]]
 * [[components]]
 * [[architecture]]
+* [[technologies]]
 
 ## Version Control System
 
