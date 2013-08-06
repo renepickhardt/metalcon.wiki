@@ -1,4 +1,14 @@
-## Protocol for the auto complete Server
+## Description
+
+The auto suggestion server provides another requesting component with search results, ordered by a semantic priority. The idea is, that when the user starts typing in some kind of search interface, he can already see search results. Since unfinished words only give a vague description of what he/she intends to find, the sorting to priority massively increases the probability of a direct hit.
+
+## Requirements
+
+* The server must react without noticeable delay
+* Different contexts should be treated individually
+ * e.g. a search bar in venues should suggest venues as results and not just anything that matches the letters
+
+## Protocol for the auto suggestion Server
 
 Besides update the typical CRUD operations should be supported.
 
