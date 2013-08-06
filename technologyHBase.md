@@ -1,3 +1,14 @@
+## Help
+
+A good starting place is probably the HBase internal shell help:
+
+    $ /path/to/hbase/bin/hbase shell
+    HBase Shell; enter 'help<RETURN>' for list of supported commands.
+    Type "exit<RETURN>" to leave the HBase Shell
+    Version 0.90.4, r1150278, Sun Jul 24 15:53:29 PDT 2011
+    
+    hbase(main):001:0> help
+
 ## Configuration
 
 See [Apache HBase Configuration](http://hbase.apache.org/book/configuration.html).
