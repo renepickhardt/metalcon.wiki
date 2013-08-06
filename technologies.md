@@ -7,6 +7,7 @@ Here we list all technologies we stumple upon while developing Metalcon.
 * [[technologyNutch]]
 * [[technologySolr]]
 * [[technologyMavenTomcatSetup]]
+* [[technologyTomcat]]
 * [[technologyNeo4j]]
 * [[technologyMySQL]]
 * [[technologyJava]]
