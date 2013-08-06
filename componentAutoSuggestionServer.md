@@ -7,16 +7,25 @@ The auto suggestion server provides another requesting component with search res
 * The server must react without noticeable delay
 * Different contexts should be treated individually
  * e.g. a search bar in venues should suggest venues as results and not just anything that matches the letters
+* Images should be included to the results
+ * small file size suffices (few kb)
+* [Developers] The API and protocols should be re-usable in other plattforms
 
 ## Protocol for the auto suggestion Server
 
 Besides update the typical CRUD operations should be supported.
+**Open Question:** is it really a good idea to work without Update if there are images associated with the items?
 
 ### Create
+Two ways to creat data entries. One is for single entries (or rather small numbers sequentially)
 * addItem (indexName,itemName,score)
+
+The other one is for importing whole databases (so called "bulk import")
 * How does Bulkimport look like (over http or over fileimport in certain directories)
 
 ### Retrieve
+Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. (transferring images is a bit more expensive, so it is efficient to not do this if the image is not used)
+
 **Simple Request**
 HTTP/1.0 GET somedomain/autosuggest/getsuggestions?q=”querystring”&indexName=”bandIndex”&numItems=7
 Accept: text/x-json;
