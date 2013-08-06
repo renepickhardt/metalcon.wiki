@@ -69,8 +69,8 @@ Open `trynutch/apache-nutch-2.2.1/ivy/ivy.xml`. Scroll down to section `Gora art
 
 Now we need to compile Nutch (since 2.x only source archives are available).
 
-    cd trynutch/apache-nutch-2.2.1/
-    ant runtime
+    $ cd trynutch/apache-nutch-2.2.1/
+    $ ant runtime
 
 (This might take a long time for the first time. On my mashine it took 25 minutes.)
 
@@ -82,8 +82,8 @@ Download [this schema](http://pastebin.com/wXkyEacA) and save it as `trynutch/so
 
 Start Solr.
 
-    cd trynutch/solr-4.3.1/example/
-    java -jar start.jar
+    $ cd trynutch/solr-4.3.1/example/
+    $ java -jar start.jar
 
 If Solr is running you should be able to access the following site:
 
@@ -99,18 +99,18 @@ To limit crawl range for this tutorial edit `trynutch/apache-nutch-2.2.1/runtime
 
 Crawl with Nutch.
 
-    cd trynutch/apache-nutch-2.2.1/runtime/local/
-    mkdir urls
-    echo "http://work-at-google.com" > urls/seed.txt
-    bin/nutch inject urls
-    bin/nutch generate -topN 5
-    bin/nutch fetch -all
-    bin/nutch parse -all
-    bin/nutch updatedb
+    $ cd trynutch/apache-nutch-2.2.1/runtime/local/
+    $ mkdir urls
+    $ echo "http://work-at-google.com" > urls/seed.txt
+    $ bin/nutch inject urls
+    $ bin/nutch generate -topN 5
+    $ bin/nutch fetch -all
+    $ bin/nutch parse -all
+    $ bin/nutch updatedb
 
 Now feed this data Solr.
 
-    bin/nutch solrindex http://localhost:8983/solr/ -all
+    $ bin/nutch solrindex http://localhost:8983/solr/ -all
 
 You can now search over you data in Solr under [http://localhost:8983/solr/#/collection1/query](http://localhost:8983/solr/#/collection1/query).
 
