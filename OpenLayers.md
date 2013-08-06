@@ -27,7 +27,7 @@ The last line of this example just shows one of the ways to manipulate the displ
 ### Fun with POIs
 In the next example, we try to work with an external source to bind a list of POIs into our map. First of all the complete working example to copy-paste again.
 
-´´´
+```
 <html><body>
   <div id="mapdiv"></div>
   <script src="http://www.openlayers.org/api/OpenLayers.js"></script>
@@ -89,8 +89,7 @@ In the next example, we try to work with an external source to bind a list of PO
     
   </script>
 </body></html>
-´´´
-
+```
 
 A bit of the code stays the same as before, we create a empty map and add the default OSM map. Next we create a new layer, called "MyPoints" and give him as a parameter the location of a text file, filled with a list of POIs.
 After you're done with that you just add the new layer on top of the old one with `map.addLayer(pois);`
