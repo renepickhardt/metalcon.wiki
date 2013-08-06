@@ -33,7 +33,7 @@ sudo mkdir /usr/local/apache-maven
 sudo mv apache-maven-3.0.5 /usr/local/apache-maven/
 ```
 ## Install tomcat
-
+Follow [Sebastian's Instructions](https://github.com/sebschlicht/Graphity-Server/blob/develop/README.md) at part 7 until the part where you start the empty tomcat server
 ## pom.xml
 In the topmost folder of your Maven project which is named after your project, you will notice a file called "pom.xml". This file contains a lot of information Maven needs to assist you from the compilation of your code until deploying it to your Tomcat server. The syntax is plain XML, so remember to check for proper nesting when editing the file.
 
