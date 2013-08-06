@@ -13,9 +13,7 @@ The auto suggestion server provides another requesting component with search res
 
 ## Protocol for the auto suggestion Server
 
-Besides update the typical CRUD operations should be supported.
-
-**Open Question:** is it really a good idea to work without Update if there are images associated with the items?
+The typical CRUD operations should be supported.
 
 ### Create
 Two ways to creat data entries. One is for single entries (or rather small numbers sequentially)
@@ -91,6 +89,18 @@ This request calls for data concerning the names of available index lists and th
 ```
 {indexList: [{name:name1, size: int}, {name:name2, size: int},...]}
 ```
+
+### Update
+
+The update request is very similar to the one for create. The transmitted image is supposed to replace the existing one. Same for the priority. IndexListName and querystring also has to be transmitted, so the server knows which entry is the one to be updated.
+
+```
+HTTP/1.0 POST somedomain/autosuggest/updateentry
+Accept: image/jpeg
+Content-type: application/x-www-form-urlencoded
+```
+
+**Open Question:** What is a good Error code if the call does not lead to an existing entry?
 
 ### Delete 
 The only unique identifier for entries are the indexNames. Thus a Delete call needs only this parameter
