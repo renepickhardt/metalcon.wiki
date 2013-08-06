@@ -24,29 +24,45 @@ The other one is for importing whole databases (so called "bulk import")
 * How does Bulkimport look like (over http or over fileimport in certain directories)
 
 ### Retrieve
-Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. (transferring images is a bit more expensive, so it is efficient to not do this if the image is not used)
+Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. (transferring images is a bit more expensive, so it is efficient to not do this if the image is not used). The returned data is always in [JSON](https://de.wikipedia.org/wiki/JSON) format.
 
 **Simple Request**
 HTTP/1.0 GET somedomain/autosuggest/getsuggestions?q=”querystring”&indexName=”bandIndex”&numItems=7
 Accept: text/x-json;
 
+Why HTTP 1.0 and not 1.1?
+There seems to be no feature of 1.1 which would improve anything, so backwards compatibility and easier implementation seems reasonable.
+
 http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
+
 
 **Response**
 {suggestions: [item1, item2, item3,...], serverTime: “string in Microseconds”, }
 
+**image request**
+HTTP/1.0 GET somedomain/autosuggest/getsuggestionswithimages?q=”querystring”&indexName=”bandIndex”&numItems=7
+Accept: text/x-json;
+
+_TODO: better name for the URL_
 
 **image Response**
 {suggestions: [{name:item1, image:lkasjdfiojalsfnlsiafjlasldnf}, {name:item2, image:ioweurnjweuihsd, {name:item3, image:jnzsckhsdkfn},...], serverTime: “string in Microseconds”, }
 
-**Request**
+The image binary data is treated as if it was a string in JSON. The image is reconstructed client-side
+
+**Meta Request**
 HTTP/1.0 GET somedomain/autosuggest/getserverinfo?
+
+This request calls for data concerning the names of available index lists and the amounts of entries each one has. This data can be used for example to find out which contexts suggestions are available for and if they are populated well enough to be used. 
 
 **Response**
 {indexList: [{name:name1, size: int}, {name:name2, size: int},...]}
 
 
 ### Delete 
+The only unique identifier for entries are the indexNames. Thus a Delete call needs only this parameter
+
+* deleteItem (indexName)
 
 ## Misc
 ```Metalica, kryptischerkey1, 8
