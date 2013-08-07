@@ -98,9 +98,22 @@ The request has the following three parameters:
 
 **Response**
 
-**comment** The follwong would be an example request but we need response specifics like the request
+Depending on the index, the response may or may not include a key. Same for images.
+Names and Status-Messages are always returned.
+In case no indexName is provided, a default index will be used.
+The status message makes aware of this.
+It is not allowed to ask for more than 7 results.
+The server will provide just 7 and give an appropriate message if more are requested.
+
+Status-Messages are 
+* "ok"
+* "No index name provided. Using default." When index name is missing
+* "too many items requested. Clipping to 7" When more than 7 results are requested
+
+
+**comment** The following would be an example request but we need response specifics like the request
 ```
-{suggestions: [item1, item2, item3,...], serverTime: “string in Microseconds”, }
+{suggestions: [item1, item2, item3,...], serverTime: "string in Microseconds", Status: "ok"}
 ```
 
 **image request**
@@ -110,11 +123,22 @@ HTTP/1.0 GET somedomain/autosuggest/getsuggestionswithimages?q=”querystring”
 Accept: text/x-json;
 ```
 
-**Comment** specify as detailed as the simple request. also the answer
-
 _TODO: better name for the URL_
 
+The request has the same three parameters as simple request:
+* q: the prefix of a string that should match all the suggested items
+* indexName: A string with the identifier of the index that should be used.
+* numItems: the default value will be 7 and we can only set values between 1 and 7.
+
+
+
 **image Response**
+
+Status-Messages are:
+* "ok"
+* "No index name provided. Using default." When index name is missing
+* "too many items requested. Clipping to 7" When more than 7 results are requested
+* "no image found" If the request was made for an entry without image
 
 ```
 {suggestions: [{name:item1, image:lkasjdfiojalsfnlsiafjlasldnf}, {name:item2, image:ioweurnjweuihsd, {name:item3, image:jnzsckhsdkfn},...], serverTime: “string in Microseconds”, }
