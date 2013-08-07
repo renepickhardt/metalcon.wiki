@@ -7,6 +7,8 @@ The server's task is only to provide suggestions as well as images together with
 ## Requirements
 
 ### current Requirements
+* the server should be able to communicate with a jQuery client out of the box. Some basics for the serverside implementation of an auto Suggest Server that is compatible with jQuery are listed at: http://stackoverflow.com/questions/5077409/jquery-ui-autocomplete-server-side-example-what-does-a-request-json-response-lo
+Some jQuery code for calling an autocomplete with several options and parameters (most client side) are given at: http://www.devbridge.com/projects/autocomplete/jquery/
 * The server must be able to handle more than a million Strings for Suggestions
 * The server time for suggestions must be less than 1 Millisecond (such that 1000 concurrent users can use the server)
 * Different contexts should be treated individually
@@ -41,6 +43,11 @@ Two ways to create data entries. One is for single entries (or rather small numb
 HTTP/1.0 POST somedomain/autosuggest/addentry
 Accept: text/x-json
 Content-type: multipart/mixed
+---------metalb0undary---------
+Content-Type: text/x-json
+---------metalb0undary---------
+Content-Type: image/jpeg
+---------metalb0undary---------
 ```
 
 The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. 
