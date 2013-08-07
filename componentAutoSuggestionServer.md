@@ -35,7 +35,7 @@ The server's task is only to provide suggestions as well as images together with
 The typical CRUD operations should be supported.
 
 ### Create
-Two ways to creat data entries. One is for single entries (or rather small numbers sequentially)
+Two ways to create data entries. One is for single entries (or rather small numbers sequentially)
 
 ```
 HTTP/1.0 POST somedomain/autosuggest/addentry
@@ -48,13 +48,8 @@ Content-type: application/x-www-form-urlencoded
 
 **Answer:**: we should define exactly this in our protocol. I would suggest that images have to be less than a few hundred bytes otherwise the image will be rejected (with error message)
 
-**Open Question:** Are the images supposed to be small enough right away or should the server provide some kind of resizing function? (I personally prefer the first option, as it is more lightweight, but I want to be sure.)
 
-**Answer:** I also prefer the first option. As already stated the image size (in bytes) and maybe also the accepted format (jpg, png,...) and the geometry e.g. (64x64 px) has to be defined in the protocol or has to be configurable by the server via a config file
-
-The other one is for importing whole databases (so called "bulk import"). This one expects a perfectly prepared JSON-file. Also, there needs to communicated, in which context this data belongs, so it can either be appended or, in case a context of the given name does not already exist, a new context index will be created accordingly.
-
-**comment**: What is a **perfectly prepared JSON-file** (I am also not to found of making bulk import via JSON. most JSON parsers don't work well if the JSON becomes large and bulk import is usually meant for large files.)
+The other one is for importing whole databases (so called "bulk import"). This allows streaming whole CSV-files instead of every single entry of it separately.
 
 ```
 HTTP/1.0 POST somedomain/autosuggest/addbulk
