@@ -15,6 +15,7 @@ Here we list all technologies we stumple upon while developing Metalcon. As a ve
 
 ## Middleware / Frontend
 * [[technologyJavaScript]]
+* [[Technologyjquery]]
 * [[technologyRubyOnRails]]
 * [[technologyNginx]]
 * [[technologyNodeJs]]
