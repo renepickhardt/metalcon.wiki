@@ -1,4 +1,4 @@
-Here we list all technologies we stumple upon while developing Metalcon.
+Here we list all technologies we stumple upon while developing Metalcon. As a version controll system we use [[technologyGit]] together with some tools which are also described in [[technologyGit]]
 
 ## Backend
 * [[technologyZookeeper]]
