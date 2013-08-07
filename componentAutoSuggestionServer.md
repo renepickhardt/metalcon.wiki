@@ -34,6 +34,8 @@ Some jQuery code for calling an autocomplete with several options and parameters
 
 ## Protocol for the auto suggestion Server
 
+The protocol is called "Auto Suggest Transfer Protocol" or short "ASTP".
+
 The typical **CRUD** operations are supported.
 
 **Status messages** for every operation are human readable, give advice on how to solve the problems and are returned as a list, so in case multiple problems occur, all of them are reported.
