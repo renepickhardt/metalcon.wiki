@@ -100,6 +100,8 @@ The request has the following three parameters:
 * indexName: A string with the identifier of the index that should be used.
 * numItems: the default value will be 7 and we can only set values between 1 and 7.
 
+**Open Question:** Should Servertime (the timespan the server needed for the operation) be optional, so there is a request to activate this for the response?
+
 **Response**
 
 Depending on the index, the response may or may not include a key. Same for images.
@@ -114,10 +116,10 @@ Status-Messages are
 * "No index name provided. Using default." When index name is missing
 * "too many items requested. Clipping to 7" When more than 7 results are requested
 
+The data returned is composed to JSON, so the returned data look like this:
 
-**comment** The following would be an example request but we need response specifics like the request
 ```
-{suggestions: [item1, item2, item3,...], serverTime: "string in Microseconds", Status: "ok"}
+{suggestions: [item1, item2, item3,...], serverTime: "string in Microseconds", Status: "Status-Message"}
 ```
 
 **image request**
@@ -157,6 +159,8 @@ HTTP/1.0 GET somedomain/autosuggest/getserverinfo?
 ```
 
 This request calls for data concerning the names of available index lists and the amounts of entries each one has. This data can be used for example to find out which contexts suggestions are available for and if they are populated well enough to be used. 
+
+**Open Question:** Is it ok to do this without status response or should the server be able to explicitly say "I have no index". There seems to be no other problem worth mentioning and this one should be obvious already, right?
 
 **Response**
 
