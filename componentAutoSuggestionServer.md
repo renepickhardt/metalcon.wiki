@@ -1,15 +1,26 @@
 ## Description
 
-The auto suggestion server provides another requesting component with search results, ordered by a semantic priority. The idea is, that when the user starts typing in some kind of search interface, he can already see search results. Since unfinished words only give a vague description of what he/she intends to find, the sorting to priority massively increases the probability of a direct hit.
+The AutoSuggestionServer provides a REST-Api such that users or other services can request search Strings. This is used to support users for entering search queries correctly.
+The AutoSuggestionServer provides suggestions of a search string given a prefix in a ranked order. The ranking of search terms has to be provided to the server. 
+The server's task is only to provide suggestions as well as images together with the suggestions to the user as fast as possible.
 
 ## Requirements
 
-* The server must react without noticeable delay
+### current Requirements
+* The server must be able to handle more than a million Strings for Suggestions
+* The server time for suggestions must be less than 1 Millisecond (such that 1000 concurrent users can use the server)
 * Different contexts should be treated individually
  * e.g. a search bar in venues should suggest venues as results and not just anything that matches the letters
+ * the server should be highly configurable to individual suggest indices
 * Images should be included to the results
  * small file size suffices (few kb)
 * [Developers] The API and protocols should be re-usable in other plattforms
+* The api must be usable by anybody who is authentificated
+
+* [University] the server should be able to log if suggestions are accepted by a user (is this really a requirement of the suggest server or of the logging component?)
+
+### Future Requirements
+* what about concatenating search strings and suggestions
 
 ## Protocol for the auto suggestion Server
 
@@ -23,12 +34,19 @@ HTTP/1.0 POST somedomain/autosuggest/addentry
 Accept: image/jpeg
 Content-type: application/x-www-form-urlencoded
 ```
+**comment**: with this request you didn't tell me anything about the properties of the entry (just the image in the POST request) what about SuggestString, key, and relevance score and IndexName? 
+
 **Open Question:** I assume servers can refuse a request, if length is greater than a threshold. Is there an error code for that?
+
+**Answer:**: we should define exactly this in our protocol. I would suggest that images have to be less than a few hundred bytes otherwise the image will be rejected (with error message)
 
 **Open Question:** Are the images supposed to be small enough right away or should the server provide some kind of resizing function? (I personally prefer the first option, as it is more lightweight, but I want to be sure.)
 
+**Answer:** I also prefer the first option. As already stated the image size (in bytes) and maybe also the accepted format (jpg, png,...) and the geometry e.g. (64x64 px) has to be defined in the protocol or has to be configurable by the server via a config file
 
 The other one is for importing whole databases (so called "bulk import"). This one expects a perfectly prepared JSON-file. Also, there needs to communicated, in which context this data belongs, so it can either be appended or, in case a context of the given name does not already exist, a new context index will be created accordingly.
+
+**comment**: What is a **perfectly prepared JSON-file** (I am also not to found of making bulk import via JSON. most JSON parsers don't work well if the JSON becomes large and bulk import is usually meant for large files.)
 
 ```
 HTTP/1.0 POST somedomain/autosuggest/addbulk
@@ -37,24 +55,24 @@ Content-type: application/x-www-form-urlencoded
 ```
 
 ### Retrieve
-Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. (transferring images is a bit more expensive, so it is efficient to not do this if the image is of no use). The returned data is always in [JSON](https://de.wikipedia.org/wiki/JSON) format.
+Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. The returned data is always in [JSON](https://de.wikipedia.org/wiki/JSON) format.
+
+Requests are made with HTTP 1.0 since seems to be no feature of 1.1 which would improve anything, so backwards compatibility and easier implementation is reasonable. http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 
 **Simple Request**
 
 ```
-HTTP/1.0 GET somedomain/autosuggest/getsuggestions?q=”querystring”&indexName=”bandIndex”&numItems=7
+HTTP/1.0 GET somedomain/autosuggest/getsuggestions?q=”&indexName=&numItems=
 Accept: text/x-json;
 ```
-
-Why HTTP 1.0 and not 1.1?
-
-* There seems to be no feature of 1.1 which would improve anything, so backwards compatibility and easier implementation is reasonable.
-
-http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
-
+The request has the following three parameters:
+* q: the prefix of a string that should match all the suggested items
+* indexName: A string with the identifier of the index that should be used. **Comment**: What happens if the indexName is not provided or does not exist at the server? Do we return an error message in JSON or do we just use a general index? If so do we provide additional information in the JSON that we did so?
+* numItems: the default value will be 7 and we can only set values between 1 and 7. **Comment**: If another value is chosen do we just set 7 or do we send an error?
 
 **Response**
 
+**comment** The follwong would be an example request but we need response specifics like the request
 ```
 {suggestions: [item1, item2, item3,...], serverTime: “string in Microseconds”, }
 ```
@@ -65,6 +83,8 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 HTTP/1.0 GET somedomain/autosuggest/getsuggestionswithimages?q=”querystring”&indexName=”bandIndex”&numItems=7
 Accept: text/x-json;
 ```
+
+**Comment** specify as detailed as the simple request. also the answer
 
 _TODO: better name for the URL_
 
