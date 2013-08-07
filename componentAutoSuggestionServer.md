@@ -68,7 +68,7 @@ Status messages:
 * "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
 * "No name given. A suggest item always needs a name. Please enter a name for your item." if the request did not include a name.
-* "Missing index name. You need to specify which index the entry should be inserted into."
+* "Missing index name. You need to specify which index the entry should be inserted into." in case the index name was not specified
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
 
