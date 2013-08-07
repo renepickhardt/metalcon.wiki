@@ -16,6 +16,7 @@ The server's task is only to provide suggestions as well as images together with
  * small file size suffices (few kb)
 * [Developers] The API and protocols should be re-usable in other plattforms
 * The api must be usable by anybody who is authentificated
+* The suggestions should include global keys of metalcon entities where applicable
 
 * [University] the server should be able to log if suggestions are accepted by a user (is this really a requirement of the suggest server or of the logging component?)
 
