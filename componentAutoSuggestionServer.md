@@ -52,9 +52,12 @@ Content-Type: image/jpeg
 
 The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. 
 
-Every create request is answered with a status response similar to HTTP
-* In case of an error (unique name/key missing, image missing/inacceptable) an according error code
-* In case of success code 200
+Every create request is answered with a status response in human readable text
+* "ok" if everything succeeded
+* "Image file size too big" if the image file size is greater than the set limit
+* "wrong image scale" if the image does not meet the set pixel size
+* "wrong image type" if the image is not in JPEG
+* "request incomplete" if key, index name or entry name is missing
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
 
@@ -80,12 +83,12 @@ Content-type: text/comma-separated-values
 ### Retrieve
 Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. The returned data is always in [JSON](https://de.wikipedia.org/wiki/JSON) format.
 
-Requests are made with HTTP 1.0 since seems to be no feature of 1.1 which would improve anything, so backwards compatibility and easier implementation is reasonable. http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
+Requests are made with HTTP 1.0 since there seems to be no feature of 1.1 which would improve anything, so backwards compatibility and easier implementation is reasonable. http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 
 **Simple Request**
 
 ```
-HTTP/1.0 GET somedomain/autosuggest/getsuggestions?q=”&indexName=&numItems=
+HTTP/1.0 GET somedomain/autosuggest/getsuggestions?q=&indexName=&numItems=
 Accept: text/x-json;
 ```
 The request has the following three parameters:
