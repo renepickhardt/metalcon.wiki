@@ -57,7 +57,7 @@ Image-Bytestream...
 ---------metalb0undary-----------
 ```
 
-The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. 
+The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. In either case, creating a nameless item is forbidden.
 
 Status messages:
 * "ok" if everything succeeded
@@ -67,6 +67,7 @@ Status messages:
 * "request incomplete. X is missing" if key, index name or entry name is missing (X replaced accordingly)
 * "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
+* "No name given. A suggest item always needs a name. Please enter a name for your item." if the request did not include a name.
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
 
