@@ -34,7 +34,9 @@ Some jQuery code for calling an autocomplete with several options and parameters
 
 ## Protocol for the auto suggestion Server
 
-The typical CRUD operations should be supported.
+The typical **CRUD** operations are supported.
+
+**Status messages** for every operation are human readable, give advice on how to solve the problems and are returned as a list, so in case multiple problems occur, all of them are reported.
 
 ### Create
 Two ways to create data entries. One is for single entries (or rather small numbers sequentially)
@@ -55,7 +57,7 @@ Image-Bytestream...
 
 The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. 
 
-Every create request is answered with a status response in human readable text
+Status messages:
 * "ok" if everything succeeded
 * "Image file size too big. The maximal size is X" if the image file size is greater than the set limit. X is replaced with the value from the config file.
 * "wrong image scale, the right scale should be width=X and height=Y" if the image does not meet the set pixel size. X and Y are replaced by the values set in the config file!
@@ -122,7 +124,9 @@ Status-Messages are
 The data returned is composed to JSON, so the returned data look like this:
 
 ```
-{suggestions: [item1, item2, item3,...], serverTime: "string in Microseconds", Status: "Status-Message"}
+{suggestions: [item1, item2, item3,..., item7], 
+serverTime: "string in Microseconds",
+Status: "Status-Message"}
 ```
 
 **image request**
