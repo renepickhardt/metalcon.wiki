@@ -82,6 +82,8 @@ Accept: text/x-json
 Content-type: text/comma-separated-values
 ```
 
+**Open Question:** Should there be a way for bulk importing images?
+
 ### Retrieve
 Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. The returned data is always in [JSON](https://de.wikipedia.org/wiki/JSON) format.
 
