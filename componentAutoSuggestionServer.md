@@ -47,7 +47,7 @@ Content-type: multipart/mixed
 Content-Type: text/x-json
 ---------metalb0undary---------
 Content-Type: image/jpeg
----------metalb0undary---------
+---------metalb0undary-----------
 ```
 
 The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. 
@@ -181,7 +181,7 @@ Content-type: multipart/mixed
 Content-Type: text/x-json
 ---------metalb0undary---------
 Content-Type: image/jpeg
----------metalb0undary---------
+---------metalb0undary-----------
 ```
 
 And one for indexes without images:
