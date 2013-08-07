@@ -7,8 +7,6 @@ The server's task is only to provide suggestions as well as images together with
 ## Requirements
 
 ### current Requirements
-* the server should be able to communicate with a jQuery client out of the box. Some basics for the serverside implementation of an auto Suggest Server that is compatible with jQuery are listed at: http://stackoverflow.com/questions/5077409/jquery-ui-autocomplete-server-side-example-what-does-a-request-json-response-lo
-Some jQuery code for calling an autocomplete with several options and parameters (most client side) are given at: http://www.devbridge.com/projects/autocomplete/jquery/
 * The server must be able to handle more than a million Strings for Suggestions
 * The server time for suggestions must be less than 1 Millisecond (such that 1000 concurrent users can use the server)
 * Different contexts should be treated individually
@@ -41,14 +39,25 @@ Two ways to create data entries. One is for single entries (or rather small numb
 
 ```
 HTTP/1.0 POST somedomain/autosuggest/addentry
-Accept: image/jpeg
-Content-type: application/x-www-form-urlencoded
+Accept: text/x-json
+Content-type: multipart/mixed
 ```
-**comment**: with this request you didn't tell me anything about the properties of the entry (just the image in the POST request) what about SuggestString, key, and relevance score and IndexName? 
 
-**Open Question:** I assume servers can refuse a request, if length is greater than a threshold. Is there an error code for that?
+The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. 
 
-**Answer:**: we should define exactly this in our protocol. I would suggest that images have to be less than a few hundred bytes otherwise the image will be rejected (with error message)
+Every create request is answered with a status response similar to HTTP
+* In case of an error (unique name/key missing, image missing/inacceptable) an according error code
+* In case of success code 200
+
+If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
+
+Alternatively, if there is no image to transmit for an entry, the request is
+```
+HTTP/1.0 POST somedomain/autosuggest/addentry
+Accept: text/x-json
+Content-type: text/x-json
+``` 
+Everything else this does is similar to the first create call.
 
 
 The other one is for importing whole databases (so called "bulk import"). This allows streaming whole CSV-files instead of every single entry of it separately.
@@ -56,7 +65,7 @@ The other one is for importing whole databases (so called "bulk import"). This a
 ```
 HTTP/1.0 POST somedomain/autosuggest/addbulk
 Accept: text/x-json
-Content-type: application/x-www-form-urlencoded
+Content-type: text/comma-separated-values
 ```
 
 ### Retrieve
