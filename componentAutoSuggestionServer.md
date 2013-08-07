@@ -80,6 +80,12 @@ Content-type: text/x-json
 
 Everything else this does is similar to the first create call.
 
+Both entry methods share the same **response**:
+
+```
+{Suggestion: "item",
+Status: "Status-Message"}
+```
 
 The other one is for importing whole databases (so called "bulk import"). This allows streaming whole CSV-files instead of every single entry of it separately.
 
@@ -90,6 +96,12 @@ Content-type: text/comma-separated-values
 ```
 
 **Open Question:** Should there be a way for bulk importing images?
+
+Bulk import only responds whether the whole import worked or not, so the **response** is:
+
+```
+{Status: "Status-Message"}
+```
 
 ### Retrieve
 Since it might not always be useful (or needed) to transfer an image, there are two ways to request data. The returned data is always in [JSON](https://de.wikipedia.org/wiki/JSON) format.
