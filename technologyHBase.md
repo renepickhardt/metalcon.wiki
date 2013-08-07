@@ -8,7 +8,7 @@ A good starting place is probably the HBase internal shell help:
     Type "exit<RETURN>" to leave the HBase Shell
     Version 0.90.4, r1150278, Sun Jul 24 15:53:29 PDT 2011
     
-    hbase(main):001:0> help
+    hbase(main):001:0> help<Enter>
 
 ## Configuration
 
