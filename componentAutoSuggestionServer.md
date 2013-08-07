@@ -59,11 +59,13 @@ Every create request is answered with a status response similar to HTTP
 If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
 
 Alternatively, if there is no image to transmit for an entry, the request is
+
 ```
 HTTP/1.0 POST somedomain/autosuggest/addentry
 Accept: text/x-json
 Content-type: text/x-json
-``` 
+```
+
 Everything else this does is similar to the first create call.
 
 
