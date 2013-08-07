@@ -162,18 +162,32 @@ This request calls for data concerning the names of available index lists and th
 
 ### Update
 
-The update request is very similar to the one for create. The transmitted image is supposed to replace the existing one. Same for the priority. IndexListName and querystring also has to be transmitted, so the server knows which entry is the one to be updated.
+The update request is very similar to the one for create. Depending on the index the update is requested for, there are two kinds of requests similar to the create function.
+One for indexes with images:
 
 ```
 HTTP/1.0 POST somedomain/autosuggest/updateentry
-Accept: image/jpeg
-Content-type: application/x-www-form-urlencoded
+Accept: text/x-json
+Content-type: multipart/mixed
+---------metalb0undary---------
+Content-Type: text/x-json
+---------metalb0undary---------
+Content-Type: image/jpeg
+---------metalb0undary---------
 ```
 
-**Open Question:** What is a good Error code if the call does not lead to an existing entry?
+And one for indexes without images:
+
+_TODO: request_
+
+Error Codes:
+* "ok" if everything succeeded
+* "Image file size too big" if the image file size is greater than the set limit
+* "wrong image scale" if the image does not meet the set pixel size
+* "wrong image type" if the image is not in JPEG
 
 ### Delete 
-The only unique identifier for entries are the indexNames. Thus a Delete call needs only this parameter
+Delete removes the entire entry including the image associated to it.
 
 ```
 HTTP/1.0 GET somedomain/autosuggest/deletesuggestion?q=”querystring”
