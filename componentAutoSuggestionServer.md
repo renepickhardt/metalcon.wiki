@@ -54,12 +54,12 @@ The server expects a JSON file and an image. Depending on the index the data are
 
 Every create request is answered with a status response in human readable text
 * "ok" if everything succeeded
-* "Image file size too big" if the image file size is greater than the set limit
-* "wrong image scale" if the image does not meet the set pixel size
-* "wrong image type" if the image is not in JPEG
-* "request incomplete" if key, index name or entry name is missing
-* "key duplicate" if the key already exists
-* "name duplicate" if the name already exists and duplicates are not allowed 
+* "Image file size too big. The maximal size is X" if the image file size is greater than the set limit. X is replaced with the value from the config file.
+* "wrong image scale, the right scale should be width=X and height=Y" if the image does not meet the set pixel size. X and Y are replaced by the values set in the config file!
+* "wrong image type. This server only supports JPEG." if the image is not in JPEG
+* "request incomplete. X is missing" if key, index name or entry name is missing (X replaced accordingly)
+* "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
+* "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
 
@@ -114,7 +114,7 @@ The server will provide just 7 and give an appropriate message if more are reque
 Status-Messages are 
 * "ok"
 * "No index name provided. Using default." When index name is missing
-* "too many items requested. Clipping to 7" When more than 7 results are requested
+* "too many items requested. Clipping to 7. This server only allows 7 items at most." When more than 7 results are requested
 
 The data returned is composed to JSON, so the returned data look like this:
 
@@ -143,8 +143,8 @@ The request has the same three parameters as simple request:
 Status-Messages are:
 * "ok"
 * "No index name provided. Using default." When index name is missing
-* "too many items requested. Clipping to 7" When more than 7 results are requested
-* "no image found" If the request was made for an entry without image
+* "too many items requested. Clipping to 7. This server only allows 7 items at most." When more than 7 results are requested
+* "no image found. If there actually is an image, check if the server is allowed to access it!" If the request was made for an entry without image
 
 ```
 {suggestions: [{name:item1, image:lkasjdfiojalsfnlsiafjlasldnf}, {name:item2, image:ioweurnjweuihsd, {name:item3, image:jnzsckhsdkfn},...], serverTime: “string in Microseconds”, }
@@ -190,9 +190,12 @@ _TODO: request_
 
 Error Codes:
 * "ok" if everything succeeded
-* "Image file size too big" if the image file size is greater than the set limit
-* "wrong image scale" if the image does not meet the set pixel size
-* "wrong image type" if the image is not in JPEG
+* "Image file size too big. The maximal size is X" if the image file size is greater than the set limit. X is replaced with the value from the config file.
+* "wrong image scale, the right scale should be width=X and height=Y" if the image does not meet the set pixel size. X and Y are replaced by the values set in the config file!
+* "wrong image type. This server only supports JPEG." if the image is not in JPEG
+* "request incomplete. X is missing" if key, index name or entry name is missing (X replaced accordingly)
+* "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
+* "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
 
 ### Delete 
 Delete removes the entire entry including the image associated to it.
