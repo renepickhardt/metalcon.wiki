@@ -43,10 +43,13 @@ Two ways to create data entries. One is for single entries (or rather small numb
 HTTP/1.0 POST somedomain/autosuggest/addentry
 Accept: text/x-json
 Content-type: multipart/mixed
+
 ---------metalb0undary---------
 Content-Type: text/x-json
+{Dataname: Data}
 ---------metalb0undary---------
 Content-Type: image/jpeg
+Image-Bytestream...
 ---------metalb0undary-----------
 ```
 
@@ -174,13 +177,16 @@ The update request is very similar to the one for create. Depending on the index
 One for indexes with images:
 
 ```
-HTTP/1.0 POST somedomain/autosuggest/updateentry
+HTTP/1.0 POST somedomain/autosuggest/addentry
 Accept: text/x-json
 Content-type: multipart/mixed
+
 ---------metalb0undary---------
 Content-Type: text/x-json
+{Dataname: Data}
 ---------metalb0undary---------
 Content-Type: image/jpeg
+Image-Bytestream...
 ---------metalb0undary-----------
 ```
 
