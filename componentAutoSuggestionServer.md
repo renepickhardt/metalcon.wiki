@@ -58,6 +58,8 @@ Every create request is answered with a status response in human readable text
 * "wrong image scale" if the image does not meet the set pixel size
 * "wrong image type" if the image is not in JPEG
 * "request incomplete" if key, index name or entry name is missing
+* "key duplicate" if the key already exists
+* "name duplicate" if the name already exists and duplicates are not allowed 
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
 
@@ -93,8 +95,8 @@ Accept: text/x-json;
 ```
 The request has the following three parameters:
 * q: the prefix of a string that should match all the suggested items
-* indexName: A string with the identifier of the index that should be used. **Comment**: What happens if the indexName is not provided or does not exist at the server? Do we return an error message in JSON or do we just use a general index? If so do we provide additional information in the JSON that we did so?
-* numItems: the default value will be 7 and we can only set values between 1 and 7. **Comment**: If another value is chosen do we just set 7 or do we send an error?
+* indexName: A string with the identifier of the index that should be used.
+* numItems: the default value will be 7 and we can only set values between 1 and 7.
 
 **Response**
 
