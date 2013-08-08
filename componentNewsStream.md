@@ -44,17 +44,18 @@ So the basic parameters are
 * type: determining the request type (String)
 * user_id: specifying the requesting user's identifier (Long) [will be ommitted when OAuth is supported]
 
-#### User
+#### Create a user
 
 Undefined yet.
 
-#### Follow a user
+#### Create a new follow edge to a user
 
 To create a follow edge to a user pass **"follow"** as the type of the create request.
 In addition you need to specify which user you want to create the edge to.
+The edge will add this user to the social network of the user requesting.
 
 Specific parameters are
-* followed_id: specifying the identifier of the user the new follow edge shall lead to
+* followed_id: specifying the identifier of the user the new follow edge shall lead to (Long)
 
 Example:
 ```
@@ -69,6 +70,37 @@ follow
 content-disposition: form-data; name="followed_id"
 
 123456
+--AaB03x--
+```
+
+#### Create a status update
+
+To create a status update pass **"status_update"** as the type of the create request.
+In addition you need to specify the type of the status update, as there may exist various status update templates registered in the server.
+This template may lead to several other parameters necessary to create the status update.
+For example a simple template for text-only status updates could require a parameter named "message" holding the message that should be displayed.
+
+Specific parameters are
+* status_update_type: specifying the status update template used
+* { ... } various parameters determined by the status update template used
+
+Example:
+```
+HTTP/1.0 POST somedomain/stream/create
+Content-type: multipart/form-data, boundary=AaB03x
+
+--AaB03x
+content-disposition: form-data; name="type"
+
+status_update
+--AaB03x
+content-disposition: form-data; name="status_update_type"
+
+text
+--AaB03x
+content-disposition: form-data; name="message"
+
+Hello World
 --AaB03x--
 ```
 
