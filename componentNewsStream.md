@@ -42,7 +42,7 @@ There are three different types of create requests, therefore each create reques
 
 As long as the server does not support OAuth you need to provide the identifier of the user requesting.
 
-So the basic parameters are
+So the **basic parameters** are
 * type: determining the request type (String)
 * user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
 
@@ -57,17 +57,17 @@ To create a follow edge to a user pass **"follow"** as the type of the create re
 In addition you need to specify which user you want to create the edge to.
 The edge will add this user to the social network of the user requesting.
 
-Specific parameters are
+**Specific parameters**
 * followed_id: specifying the identifier of the user the new follow edge shall lead to (long)
 
-**Status messages**:
+**Status messages**
 * "ok" if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the create type is invalid
 * "followed identifier invalid" if the identifier of the user the edge shall lead to is invalid
 * "already existing" if there is already a follow edge to the user specified
 
-Example:
+**Example**
 ```
 HTTP/1.0 POST somedomain/stream/create
 Content-type: multipart/form-data, boundary=AaB03x
@@ -94,19 +94,19 @@ In addition you need to specify the type of the status update, as there may exis
 This template may lead to several other parameters necessary to create the status update.  
 For example a simple template for text-only status updates could require a parameter named "message" holding the message that should be displayed.
 
-Specific parameters are
+**Specific parameters**
 * status_update_type: specifying the status update template used (String)
 * { ... } various parameters determined by the status update template used
 
 
-**Status messages**:
+**Status messages**
 * status update identifier, if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the create type is invalid
 * "status update type invalid" if the status update template is unknown
 * "status update instantiation failed" if the parameters passed did not match the status update template specified
 
-Example:
+**Example**
 ```
 HTTP/1.0 POST somedomain/stream/create
 Content-type: multipart/form-data, boundary=AaB03x
@@ -137,18 +137,18 @@ As long as the server does not support OAuth you need to provide the identifier 
 You also need to define how many news feed items should be retrieved.
 A flag to switch between the retrieval of status updates **for** the user, from his/her social network, and **from** the user, meaning the update items he/she created.
 
-Parameters are
+**Parameters**
 * user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
 * num_items: defining how many news feed items should be retrieved (int)
 * own_updates: **0** to retrieve status updates **for** the user, **1** to retrieve status updates **from** the user (int)
 
-**Status messages**:
+**Status messages**
 * JSON matching Activitystrea.ms representing the news stream accessed, if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "number of items invalid" if the number of items passed is invalid
 * "retrieval flag invalid" if the flag for own updates is invalid
 
-Example:
+**Example**
 ```
 HTTP/1.0 GET somedomain/stream/read?user_id=12345&num_items=15&own_updates=0
 ```
@@ -163,7 +163,7 @@ There are three different types of delete requests, therefore each delete reques
 
 As long as the server does not support OAuth you need to provide the identifier of the user requesting.
 
-So the basic parameters are
+So the **basic parameters** are
 * type: determining the request type (String)
 * user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
 
@@ -178,17 +178,17 @@ To delete a follow edge to a user pass **"follow"** as the type of the delete re
 In addition you need to specify which user you want to delete the edge from.
 The deletion will remove this user from the social network of the user requesting.
 
-**Status messages**:
+**Specific parameters**
+* followed_id: specifying the identifier of the user the existing follow edge leads to (long)
+
+**Status messages**
 * "ok" if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the delete type is invalid
 * "followed identifier invalid" if the identifier of the user the edge leads to is invalid
 * "edge not existing" if there is no follow edge to the user specified
 
-Specific parameters are
-* followed_id: specifying the identifier of the user the existing follow edge leads to (long)
-
-Example:
+**Example**
 ```
 HTTP/1.0 POST somedomain/stream/delete
 Content-type: multipart/form-data, boundary=AaB03x
@@ -213,17 +213,17 @@ content-disposition: form-data; name="followed_id"
 To delete a status update pass **"status_update"** as the type of the delete request.
 In addition you need to specify the identifier of the status update you want to delete.
 
-Specific parameters are
+**Specific parameters**
 * status_update_id: specifying the identifier of the status update that shall be deleted (long)
 
-**Status messages**:
+**Status messages**
 * "ok" if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the delete type is invalid
 * "status update identifier invalid" if the status update identifier is invalid
 * "status update not owned" if the status update is not owned by the user requesting
 
-Example:
+**Example**
 ```
 HTTP/1.0 POST somedomain/stream/delete
 Content-type: multipart/form-data, boundary=AaB03x
