@@ -29,7 +29,7 @@ The protocol is called "News Stream Server Protocol" or short "NSSP".
 
 The typical **CRUD** operations are supported.
 
-**Status messages**
+**Status messages**  
 For every operation there are human readable status messages naming the problem. In addition a second line includes a detailed description to support to solve the problem.
 In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.
 
