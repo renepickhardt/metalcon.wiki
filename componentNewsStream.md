@@ -21,6 +21,7 @@ There will be various news stream item types allowed.
 * the server should be configurable
  * enable/disable status update types
  * paths for files stored externally
+* as the server depends on Graphity it has to be thread-safe
 
 ## Protocol
 
