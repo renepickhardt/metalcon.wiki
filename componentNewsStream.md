@@ -46,7 +46,8 @@ So the basic parameters are
 
 #### Create a user
 
-Undefined yet.
+To create a follow edge to a user pass **"user"** as the type of the create request.
+Anything else is undefined yet.
 
 #### Create a new follow edge to a user
 
@@ -77,7 +78,7 @@ content-disposition: form-data; name="followed_id"
 
 To create a status update pass **"status_update"** as the type of the create request.
 In addition you need to specify the type of the status update, as there may exist various status update templates registered in the server.
-This template may lead to several other parameters necessary to create the status update.
+This template may lead to several other parameters necessary to create the status update.  
 For example a simple template for text-only status updates could require a parameter named "message" holding the message that should be displayed.
 
 Specific parameters are
