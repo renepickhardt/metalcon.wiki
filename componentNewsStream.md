@@ -100,7 +100,7 @@ Specific parameters are
 
 
 **Status messages**:
-* "ok" if everything succeeded
+* status update identifier, if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the create type is invalid
 * "status update type invalid" if the status update template is unknown
@@ -142,6 +142,12 @@ Parameters are
 * num_items: defining how many news feed items should be retrieved (int)
 * own_updates: **0** to retrieve status updates **for** the user, **1** to retrieve status updates **from** the user (int)
 
+**Status messages**:
+* JSON matching Activitystrea.ms representing the news stream accessed, if everything succeeded
+* "user identifier invalid" if the identifier of the user requesting is invalid
+* "number of items invalid" if the number of items passed is invalid
+* "retrieval flag invalid" if the flag for own updates is invalid
+
 Example:
 ```
 HTTP/1.0 GET somedomain/stream/read?user_id=12345&num_items=15&own_updates=0
@@ -171,6 +177,13 @@ Anything else is undefined yet.
 To delete a follow edge to a user pass **"follow"** as the type of the delete request.  
 In addition you need to specify which user you want to delete the edge from.
 The deletion will remove this user from the social network of the user requesting.
+
+**Status messages**:
+* "ok" if everything succeeded
+* "user identifier invalid" if the identifier of the user requesting is invalid
+* "type invalid" if the delete type is invalid
+* "followed identifier invalid" if the identifier of the user the edge leads to is invalid
+* "edge not existing" if there is no follow edge to the user specified
 
 Specific parameters are
 * followed_id: specifying the identifier of the user the existing follow edge leads to (long)
@@ -203,6 +216,13 @@ In addition you need to specify the identifier of the status update you want to 
 Specific parameters are
 * status_update_id: specifying the identifier of the status update that shall be deleted (long)
 
+**Status messages**:
+* "ok" if everything succeeded
+* "user identifier invalid" if the identifier of the user requesting is invalid
+* "type invalid" if the delete type is invalid
+* "status update identifier invalid" if the status update identifier is invalid
+* "status update not owned" if the status update is not owned by the user requesting
+
 Example:
 ```
 HTTP/1.0 POST somedomain/stream/delete
@@ -229,6 +249,7 @@ content-disposition: form-data; name="status_update_id"
 
 + Java
 + neo4j
++ [Activitystrea.ms](http://activitystrea.ms/specs/json/1.0/)
 
 ## Responsible Developer
 Sebastian
