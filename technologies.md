@@ -14,6 +14,8 @@ Here we list all technologies we stumple upon while developing Metalcon. As a ve
 * [[technologyMemcached]]
 
 ## Middleware / Frontend
+on the front end we want to have robust technologies and frameworks to create smooth designs and visualizations of the data. like http://en.wikipedia.org/wiki/Responsive_web_design 
+
 * [[technologyCss]]
 * [[technologyJavaScript]]
 * [[Technologyjquery]]
