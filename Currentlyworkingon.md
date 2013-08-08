@@ -26,6 +26,7 @@
 ## Marcel
 ### working on
 * CS101
+* learning ruby at codecademy
 * gathering feedback and wishes from the metal community
 * holding contact to the community
 
