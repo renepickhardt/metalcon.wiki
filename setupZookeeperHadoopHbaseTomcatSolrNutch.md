@@ -68,7 +68,7 @@ Set `JAVA_HOME` in `/path/to/techStackSearch/hadoop-1.2.1/conf/hadoop-env.sh`, t
 
 Go to `/path/to/techStackSearch/hadoop-1.2.1/conf` and set the following configuration:
 
-core-site.xml:\
+*core-site.xml*:
 
     <configuration>
       <property>
@@ -86,7 +86,7 @@ core-site.xml:\
     </configuration>
 
 
-hdfs-site.xml:
+*hdfs-site.xml*:
 
     <configuration>
       <property>
@@ -107,7 +107,7 @@ hdfs-site.xml:
       </property>
     </configuration>
 
-mapred-site.xml:
+*mapred-site.xml*:
 
     <configuration>
       <property>
