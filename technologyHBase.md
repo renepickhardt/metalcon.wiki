@@ -21,7 +21,7 @@ Sometimes the usual `./stop-hbase.sh` won't stop all processes (especially if yo
     $ cd /tmp
     $ cat hbase*
     ; will print some PIDs
-    $ kill -9 <pid> ; for evrey PID
+    $ kill -9 <pid> ; for every PID
 
 ## Notes
 
