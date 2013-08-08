@@ -149,9 +149,9 @@ So the basic parameters are
 To delete a user pass **"user"** as the type of the delete request.
 Anything else is undefined yet.
 
-#### Delete a follow edge to a user
+#### Delete a follow edge from a user
 
-To delete a follow edge to a user pass **"follow"** as the type of the delete request.
+To delete a follow edge to a user pass **"follow"** as the type of the delete request.  
 In addition you need to specify which user you want to delete the edge from.
 The deletion will remove this user from the social network of the user requesting.
 
@@ -175,6 +175,34 @@ follow
 content-disposition: form-data; name="followed_id"
 
 815
+--AaB03x--
+```
+
+#### Delete a status update
+
+To delete a status update pass **"status_update"** as the type of the delete request.
+In addition you need to specify the identifier of the status update you want to delete.
+
+Specific parameters are
+* status_update_id: specifying the identifier of the status update that shall be deleted (long)
+
+Example:
+```
+HTTP/1.0 POST somedomain/stream/delete
+Content-type: multipart/form-data, boundary=AaB03x
+
+--AaB03x
+content-disposition: form-data; name="user_id"
+
+12345
+--AaB03x
+content-disposition: form-data; name="type"
+
+status_update
+--AaB03x
+content-disposition: form-data; name="status_update_id"
+
+12345678
 --AaB03x--
 ```
 
