@@ -29,7 +29,8 @@ The protocol is called "News Stream Server Protocol" or short "NSSP".
 
 The typical **CRUD** operations are supported.
 
-**Status messages** for every operation are human readable, give advice on how to solve the problem.
+**Status messages**
+For every operation there are human readable status messages naming the problem. In addition a second line includes a detailed description to support to solve the problem.
 In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.
 
 ### Create
@@ -58,6 +59,13 @@ The edge will add this user to the social network of the user requesting.
 
 Specific parameters are
 * followed_id: specifying the identifier of the user the new follow edge shall lead to (long)
+
+**Status messages**:
+* "ok" if everything succeeded
+* "user identifier invalid" if the identifier of the user requesting is invalid
+* "type invalid" if the create type is invalid
+* "followed identifier invalid" if the identifier of the user the edge shall lead to is invalid
+* "already existing" if there is already a follow edge to the user specified
 
 Example:
 ```
@@ -89,6 +97,14 @@ For example a simple template for text-only status updates could require a param
 Specific parameters are
 * status_update_type: specifying the status update template used (String)
 * { ... } various parameters determined by the status update template used
+
+
+**Status messages**:
+* "ok" if everything succeeded
+* "user identifier invalid" if the identifier of the user requesting is invalid
+* "type invalid" if the create type is invalid
+* "status update type invalid" if the status update template is unknown
+* "status update instantiation failed" if the parameters passed did not match the status update template specified
 
 Example:
 ```
@@ -207,19 +223,12 @@ content-disposition: form-data; name="status_update_id"
 --AaB03x--
 ```
 
-## Open Questions
-
-Do we use Graphity, which is not ready for real usage?
-In fact it would benefit from a development having a use case like metalcon in mind, but it will probably take more time than using an existing product, as authentification, privacy, updates and deletion are not implemented yet.
-
 ## Features
 
 ## Technologies
 
 + Java
 + neo4j
-
-(if we use Graphity)
 
 ## Responsible Developer
 Sebastian
