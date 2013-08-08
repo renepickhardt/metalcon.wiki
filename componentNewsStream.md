@@ -42,21 +42,21 @@ As long as the server does not support OAuth you need to provide the identifier 
 
 So the basic parameters are
 * type: determining the request type (String)
-* user_id: specifying the requesting user's identifier (Long) [will be ommitted when OAuth is supported]
+* user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
 
 #### Create a user
 
-To create a follow edge to a user pass **"user"** as the type of the create request.
+To create a user pass **"user"** as the type of the create request.
 Anything else is undefined yet.
 
-#### Create a new follow edge to a user
+#### Create a follow edge to a user
 
 To create a follow edge to a user pass **"follow"** as the type of the create request.
 In addition you need to specify which user you want to create the edge to.
 The edge will add this user to the social network of the user requesting.
 
 Specific parameters are
-* followed_id: specifying the identifier of the user the new follow edge shall lead to (Long)
+* followed_id: specifying the identifier of the user the new follow edge shall lead to (long)
 
 Example:
 ```
@@ -64,13 +64,17 @@ HTTP/1.0 POST somedomain/stream/create
 Content-type: multipart/form-data, boundary=AaB03x
 
 --AaB03x
+content-disposition: form-data; name="user_id"
+
+12345
+--AaB03x
 content-disposition: form-data; name="type"
 
 follow
 --AaB03x
 content-disposition: form-data; name="followed_id"
 
-123456
+1337
 --AaB03x--
 ```
 
@@ -82,7 +86,7 @@ This template may lead to several other parameters necessary to create the statu
 For example a simple template for text-only status updates could require a parameter named "message" holding the message that should be displayed.
 
 Specific parameters are
-* status_update_type: specifying the status update template used
+* status_update_type: specifying the status update template used (String)
 * { ... } various parameters determined by the status update template used
 
 Example:
@@ -90,6 +94,10 @@ Example:
 HTTP/1.0 POST somedomain/stream/create
 Content-type: multipart/form-data, boundary=AaB03x
 
+--AaB03x
+content-disposition: form-data; name="user_id"
+
+12345
 --AaB03x
 content-disposition: form-data; name="type"
 
@@ -102,6 +110,71 @@ text
 content-disposition: form-data; name="message"
 
 Hello World
+--AaB03x--
+```
+
+## Read
+
+To read status updates you need to pass two parameters.  
+As long as the server does not support OAuth you need to provide the identifier of the user requesting.  
+You also need to define how many news feed items should be retrieved.
+A flag to switch between the retrieval of status updates **for** the user, from his/her social network, and **from** the user, meaning the update items he/she created.
+
+Parameters are
+* user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
+* num_items: defining how many news feed items should be retrieved (int)
+* own_updates: **0** to retrieve status updates **for** the user, **1** to retrieve status updates **from** the user (int)
+
+Example:
+```
+HTTP/1.0 GET somedomain/stream/read?user_id=12345&num_items=15&own_updates=0
+```
+
+## Update
+
+The news stream server does not provide updates yet.
+
+## Delete
+
+There are three different types of delete requests, therefore each delete request has to define the type of the request. You can delete users, delete follow edges to users and delete status updates.
+
+As long as the server does not support OAuth you need to provide the identifier of the user requesting.
+
+So the basic parameters are
+* type: determining the request type (String)
+* user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
+
+#### Delete a user
+
+To delete a user pass **"user"** as the type of the delete request.
+Anything else is undefined yet.
+
+#### Delete a follow edge to a user
+
+To delete a follow edge to a user pass **"follow"** as the type of the delete request.
+In addition you need to specify which user you want to delete the edge from.
+The deletion will remove this user from the social network of the user requesting.
+
+Specific parameters are
+* followed_id: specifying the identifier of the user the existing follow edge leads to (long)
+
+Example:
+```
+HTTP/1.0 POST somedomain/stream/delete
+Content-type: multipart/form-data, boundary=AaB03x
+
+--AaB03x
+content-disposition: form-data; name="user_id"
+
+12345
+--AaB03x
+content-disposition: form-data; name="type"
+
+follow
+--AaB03x
+content-disposition: form-data; name="followed_id"
+
+815
 --AaB03x--
 ```
 
