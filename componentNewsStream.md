@@ -1,13 +1,76 @@
-This component will aggregate various content items and display it to the user in an appropriate manner. The information is time-sensitive.
+## Description
+
+The NewsStreamServer provides a REST-Api such that users or other services can request news feeds. This is used to provide the users within the social network with information.
+The NewsStreamServer provides a news stream sorted ascending by time.
+The server's task is only to provide the news stream and to create new users, friendships and news stream items.
+
+There will be various news stream item types allowed.
 
 ## Requirements
 
-+ [Fans] Information retrieval
-+ [Fans] Filter information type
-+ [Band] Contact with fans
-+ [Band] Self-promotion
-+ [Band] Sell products
-+ [other Websites] Receiving content
+* users should be able to create status updates to reach their social network
+* users should be able to read status updates within their social network to react
+* the news stream has to provide the possibility to filter the news stream items
+* users should be able to comment to status updates from other users within their social network
+* the news stream should support a varity of different status update types to support self publication, promotion and selling
+* the news stream has to use authentification and respect the user's privacy
+* the server has to provide an interface easy to use to enable authentificated, external users to receive content
+* the server has to be highly performant
+ * the social network algorithm should be read optimized
+ * files should be stored at a separate server to relieve the news stream server
+* the server should be configurable
+ * enable/disable status update types
+ * paths for files stored externally
+
+## Protocol
+
+The protocol is called "News Stream Server Protocol" or short "NSSP".
+
+The typical **CRUD** operations are supported.
+
+**Status messages** for every operation are human readable, give advice on how to solve the problem.
+In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.
+
+### Create
+
+Two ways to create data entries. One is for single entries (or rather small numbers sequentially)
+The other one is for importing whole databases (so called "bulk import"). This allows streaming whole CSV-files instead of every single entry of it separately.
+
+There are three different types of create requests, therefore each create request has to define the type of the request. You can create users, add follow edges to users and create status updates.
+
+As long as the server does not support OAuth you need to provide the identifier of the user requesting.
+
+So the basic parameters are
+* type: determining the request type (String)
+* user_id: specifying the requesting user's identifier (Long) [will be ommitted when OAuth is supported]
+
+#### User
+
+Undefined yet.
+
+#### Follow a user
+
+To create a follow edge to a user pass **"follow"** as the type of the create request.
+In addition you need to specify which user you want to create the edge to.
+
+Specific parameters are
+* followed_id: specifying the identifier of the user the new follow edge shall lead to
+
+Example:
+```
+HTTP/1.0 POST somedomain/stream/create
+Content-type: multipart/form-data, boundary=AaB03x
+
+--AaB03x
+content-disposition: form-data; name="type"
+
+follow
+--AaB03x
+content-disposition: form-data; name="followed_id"
+
+123456
+ --AaB03x--
+```
 
 ## Open Questions
 
