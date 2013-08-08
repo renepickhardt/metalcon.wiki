@@ -14,6 +14,15 @@ A good starting place is probably the HBase internal shell help:
 
 See [Apache HBase Configuration](http://hbase.apache.org/book/configuration.html).
 
+## Stopping HBase
+
+Sometimes the usual `./stop-hbase.sh` won't stop all processes (especially if you messed up configuration/dependencies). This is how you can kill all remaining ones:
+
+    $ cd /tmp
+    $ cat hbase*
+    ; will print some PIDs
+    $ kill -9 <pid> ; for evrey PID
+
 ## Notes
 
 * HBase provides a web interface on port `60010` (master) and `60030` (region). So if HBase is running on `localhost` you can access it under [http://localhost:60010](http://localhost:60010) and [http://localhost:60030](http://localhost:60030).
