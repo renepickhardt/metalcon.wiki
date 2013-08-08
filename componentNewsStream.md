@@ -33,7 +33,7 @@ In case multiple errors occurred only the first problem will be reported and the
 
 ### Create
 
-Two ways to create data entries. One is for single entries (or rather small numbers sequentially)
+Two ways to create data entries. One is for single entries (or rather small numbers sequentially).  
 The other one is for importing whole databases (so called "bulk import"). This allows streaming whole CSV-files instead of every single entry of it separately.
 
 There are three different types of create requests, therefore each create request has to define the type of the request. You can create users, add follow edges to users and create status updates.
@@ -69,7 +69,7 @@ follow
 content-disposition: form-data; name="followed_id"
 
 123456
- --AaB03x--
+--AaB03x--
 ```
 
 ## Open Questions
