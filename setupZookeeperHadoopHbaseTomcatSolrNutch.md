@@ -269,4 +269,4 @@ Now we need to compile Nutch (since 2.x only source archives are available).
 * [Running Hadoop on Ubuntu Linux (Single-Node Cluster)](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
 * [Hadoop Single Node Setup](http://hadoop.apache.org/docs/stable/single_node_setup.html)
 * [HBase run modes: Standalone and Distributed](http://hbase.apache.org/book/standalone_dist.html)
-* [Install Apache Tomcat with Solr](https://docs.google.com/file/d/0B9DKVnl1zAbSSUxYZ3RBNTB3azg/edit?pli=1cdc)
+* [Install Apache Tomcat with Solr](http://gregsomers.com/blog/2013/07/30/install-apache-solr-44-on-ubuntu-1204-with-tomcat-7-and-mysql-data-import)
