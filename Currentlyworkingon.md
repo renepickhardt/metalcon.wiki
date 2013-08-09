@@ -14,9 +14,13 @@
 * Create a GEO server ([[componentCityGuide]]) ? (maybe together with Tobias)
 
 ## Lukas
-### working on
+### Currently working on
+* Seting up Nutch for near production crawl.
+* Reading Solr Book.
+
+### Tasks
 * [[componentSearch]]
-* understanding / documenting nutch
+* understanding / documenting Nutch
 * understanding / documenting HBase
 * understanding / documenting Solr
 
