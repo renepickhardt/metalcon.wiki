@@ -1,5 +1,7 @@
 See [[simpleNutchSolrSetup]] for a sample setup of Nutch.
 
+See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
+
 ## Glossary
 
 * **batchId**
