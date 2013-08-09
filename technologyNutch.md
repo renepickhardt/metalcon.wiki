@@ -13,6 +13,10 @@ Since Nutch 2.x is only provided as a source distribution config can be done eit
     $ cd nutchdir/
     $ ant runtime
 
+## operating nutch
+there is a list of nutch commands for the command line in the official nutch wiki:
+* http://wiki.apache.org/nutch/CommandLineOptions
+
 ### metalcon specific crawling
 sites we don't crawl:
 * wikipedia
