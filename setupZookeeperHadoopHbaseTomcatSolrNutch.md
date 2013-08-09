@@ -203,6 +203,11 @@ To check if Hbase is running run `./hbase shell` and type `list` if you don't se
 ```2013-08-09 12:24:32,042 FATAL org.apache.hadoop.hbase.master.HMaster: Unhandled exception. Starting shutdown.
 java.io.IOException: Call to localhost/127.0.0.1:9000 failed on local exception: java.io.EOFException```
 
+we have most probably have forgotten to copy 2 libs from our hadoop directory to our hbase lib directory so change to the lib directory in hbase and run
+`cp ../../hadoop-0.20.204.0/hadoop-core-0.20.204.0.jar ../../hadoop-0.20.204.0/lib/commons-configuration-1.6.jar ./`
+you also need to set the correct file flags so run:
+`chmod +x hadoop-core-0.20.204.0.jar commons-configuration-1.6.jar`
+
 you can consult [[technologyHBase]] for troubleshooting especially for shutting down HBase
 
 You can stop HBase again with `./stop-hbase.sh`.
