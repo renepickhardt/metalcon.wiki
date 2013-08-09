@@ -199,7 +199,11 @@ Make sure Zookeeper and Hadoop are running. Start HBase like this:
     $ cd /path/to/techStackSearch/hbase-0.90.4/bin
     $ ./start-hbase.sh
 
-To check if Hbase is running run `./hbase shell` and type `list` if you don't see any tables with 0 rows displayed look in the hbase logs.
+To check if Hbase is running run `./hbase shell` and type `list` if you don't see any tables with 0 rows displayed look in the hbase logs. if you see the following error message: 
+```2013-08-09 12:24:32,042 FATAL org.apache.hadoop.hbase.master.HMaster: Unhandled exception. Starting shutdown.
+java.io.IOException: Call to localhost/127.0.0.1:9000 failed on local exception: java.io.EOFException```
+
+you can consult [[technologyHBase]] for troubleshooting especially for shutting down HBase
 
 You can stop HBase again with `./stop-hbase.sh`.
 
