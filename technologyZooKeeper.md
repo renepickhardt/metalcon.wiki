@@ -1,3 +1,5 @@
+See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
+
 ## Glossary
 
 * **quorum**
