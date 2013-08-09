@@ -2,6 +2,13 @@ See [[simpleNutchSolrSetup]] for a sample setup of Nutch.
 
 See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
 
+## Configuration
+
+Since Nutch 2.x is only provided as a source distribution config can be done either in `nutchdir/conf` or in `nutchdir/runtime/local/conf`. I'd recommend doing configuration in the former, because else every recompile overwrites settings. But in turn we have to recompile every time configuration changes:
+
+    $ cd nutchdir/
+    $ ant runtime
+
 ## Glossary
 
 * **batchId**
