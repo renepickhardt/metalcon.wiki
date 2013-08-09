@@ -65,7 +65,7 @@ The edge will add this user to the social network of the user requesting.
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the create type is invalid
 * "followed identifier invalid" if the identifier of the user the edge shall lead to is invalid
-* "already existing" if there is already a follow edge to the user specified
+* "follow edge existing" if there is already a follow edge to the user specified
 
 **Example**
 ```
@@ -186,7 +186,7 @@ The deletion will remove this user from the social network of the user requestin
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the delete type is invalid
 * "followed identifier invalid" if the identifier of the user the edge leads to is invalid
-* "edge not existing" if there is no follow edge to the user specified
+* "follow edge not existing" if there is no follow edge to the user specified
 
 **Example**
 ```
