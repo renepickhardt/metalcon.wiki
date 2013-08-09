@@ -62,6 +62,8 @@ We are going to setup Hadoop in *pseudo-distributed operation*.
 
     $ ssh localhost
 
+if you are running an ubuntu system you should be able to install a ssh server by executing: `sudo apt-get install openssh-server` following http://www.cyberciti.biz/faq/ubuntu-linux-openssh-server-installation-and-configuration/
+
 To ssh into localhost without a passphrase, execute (maybe not a good idea for production servers):
 
     $ ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa
