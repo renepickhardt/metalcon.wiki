@@ -49,6 +49,8 @@ To check if ZooKeeper is running you can do simple, file-like operations with
 
 Logging seems to happen in `/path/to/techStackSearch/zookeeper-3.4.5/bin/zookeeper.out`.
 
+**todo:** how do we interact with zookeeper?
+
 * [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
 * [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
 
