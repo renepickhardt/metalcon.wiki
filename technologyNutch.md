@@ -4,6 +4,10 @@ See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
 
 ## Configuration
 
+Default configuration resides in `conf/nutch-default.xml`, but you shouldn't change that. Rather copy relevant settings to `conf/nutch-site.xml`.
+
+`conf/regex-urlfilter.txt` filters urls based on regular expressions. Allow urls with `+<regex>` and disallow with `-<regex>`. Careful default configuration allows anything that isn't disallowd (`+.`).
+
 Since Nutch 2.x is only provided as a source distribution config can be done either in `nutchdir/conf` or in `nutchdir/runtime/local/conf`. I'd recommend doing configuration in the former, because else every recompile overwrites settings. But in turn we have to recompile every time configuration changes:
 
     $ cd nutchdir/
