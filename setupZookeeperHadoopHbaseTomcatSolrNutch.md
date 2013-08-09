@@ -288,9 +288,11 @@ Open `/path/to/techStackSearch/apache-nutch-2.2.1/ivy/ivy.xml`. Scroll down to s
     <dependency org="org.apache.gora" name="gora-hbase" rev="0.3" conf="*->default" />
 
 Now we need to compile Nutch (since 2.x only source archives are available).
-* [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
-* [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
+
     $ cd /path/to/techStackSearch/apache-nutch-2.2.1/
     $ ant runtime
+
+* [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
+* [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
 
 (This might take a long time for the first time. On my mashine it took 25 minutes.)
