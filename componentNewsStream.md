@@ -51,7 +51,7 @@ So the **basic parameters** are
 To create a user pass **"user"** as the type of the create request.
 Anything else is undefined yet.
 
-#### Create a follow edge to a user
+#### Create a follow edge
 
 To create a follow edge to a user pass **"follow"** as the type of the create request.
 In addition you need to specify which user you want to create the edge to.
@@ -172,7 +172,7 @@ So the **basic parameters** are
 To delete a user pass **"user"** as the type of the delete request.
 Anything else is undefined yet.
 
-#### Delete a follow edge from a user
+#### Delete a follow edge
 
 To delete a follow edge to a user pass **"follow"** as the type of the delete request.  
 In addition you need to specify which user you want to delete the edge from.
