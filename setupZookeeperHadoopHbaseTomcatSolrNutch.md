@@ -199,16 +199,19 @@ Make sure Zookeeper and Hadoop are running. Start HBase like this:
     $ cd /path/to/techStackSearch/hbase-0.90.4/bin
     $ ./start-hbase.sh
 
-To check if Hbase is running run `./hbase shell` and type `list` if you don't see any tables with 0 rows displayed look in the hbase logs. if you see the following error message: 
-```2013-08-09 12:24:32,042 FATAL org.apache.hadoop.hbase.master.HMaster: Unhandled exception. Starting shutdown.
-java.io.IOException: Call to localhost/127.0.0.1:9000 failed on local exception: java.io.EOFException```
+To check if HBase is running run `./hbase shell` and type `list`. If HBase is up you should get a response pretty quick (`0 row(s) in 0.2860 in seconds`). If not you might find this message in your logs:
 
-we have most probably have forgotten to copy 2 libs from our hadoop directory to our hbase lib directory so change to the lib directory in hbase and run
-`cp ../../hadoop-0.20.204.0/hadoop-core-0.20.204.0.jar ../../hadoop-0.20.204.0/lib/commons-configuration-1.6.jar ./`
-you also need to set the correct file flags so run:
-`chmod +x hadoop-core-0.20.204.0.jar commons-configuration-1.6.jar`
+    2013-08-09 12:24:32,042 FATAL org.apache.hadoop.hbase.master.HMaster: Unhandled exception. Starting shutdown.
+    java.io.IOException: Call to localhost/127.0.0.1:9000 failed on local exception: java.io.EOFException
 
-you can consult [[technologyHBase]] for troubleshooting especially for shutting down HBase
+This is most likely caused because HBase still uses old Hadoop client library versions. Execute the following.
+
+    $ cd /path/to/techStackSearch/hbase-0.90.4/lib/
+    $ rm hadoop-core*
+    $ cp /path/to/techStackSearch/hadoop-0.20.204.0/hadoop-core* /path/to/techStackSearch/hadoop-0.20.204.0/lib/commons-configuration* ./
+    $ chmod +x hadoop-core* commons-configuration*
+
+You can consult [[technologyHBase]] for troubleshooting, especially if you have trouble shutting down HBase.
 
 You can stop HBase again with `./stop-hbase.sh`.
 
@@ -227,19 +230,25 @@ We need to setup logging for our solr servlet:
     $ cp /path/to/techStackSearch/solr-4.3.1/example/lib/ext/* /usr/share/tomcat7/lib
     $ cp /path/to/techStackSearch/solr-4.3.1/example/ressources/log4j.properties /usr/share/tomcat7/lib
 
-We need to create a new directory to contain our solr servlet. Make sure this direcotry is accessible by the user running your tomcat server!
+We need to create a new directory to contain our solr servlet.
 
     $ mkdir /somewhere/solr
     $ cp -r /path/to/techStackSearch/solr-4.3.1/example/multicore /somewhere/solr/solr
     $ cp /path/to/techStackSearch/solr-4.3.1/example/webapps/solr.war /somewhere/solr
 
-Finally we need to tell Tomcat where our Servlet resides. Create `/usr/share/tomcat7/conf/Catalina/localhost/solr.xml`:
+Make sure this directory is accessible by the user running your tomcat server. So if that is called `tomcat7` and resides in user group `tomcat7` you would do:
+
+    sudo chown tomcat7:tomcat7 /somewhere/solr
+
+Also `/somewhere/solr` sholdn't be under your home-Directory because even if you give a user read access there he won't be able to open those files.
+
+Finally we need to tell Tomcat where our Servlet resides. Create `/usr/share/tomcat7/conf/Catalina/localhost/solr.xml` (depending on your system this might also be `/var/lib/tomcat7/conf/Catalina/localhost/solr.xml` or similar):
 
     <Context docBase="/somewhere/solr/solr.war" debug="0" crossContext="true">
       <Environment name="solr/home" type="java.lang.String" value="/somewhere/solr/solr" override="true" />
     </Context>
 
-Before we continue we need to prepare Solr for Nutch storage. Download [Nutch schema.xml for Solr 4.3](http://pastebin.com/raw.php?i=wXkyEacA) and overwrite `/somewhere/solr/solr/core0/conf/schema.xml`. Lastly creat a few files this schema needs for configuration.
+Before we continue we need to prepare Solr for Nutch storage. Download [Nutch schema.xml](schema.xml) and overwrite `/somewhere/solr/solr/core0/conf/schema.xml`. Lastly creat a few files this schema needs for configuration.
 
     $ cd /somewhere/solr/solr/core0/conf
     $ touch stopwords.txt
