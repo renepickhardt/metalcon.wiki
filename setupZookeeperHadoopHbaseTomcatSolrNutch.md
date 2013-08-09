@@ -270,7 +270,7 @@ We need to setup a name for our web crawler. We also need to tell Nutch that we 
     <configuration>
       <property>
         <name>http.agent.name</name>
-        <value>Metalcon crawler</value>
+        <value>your-crawler-name</value>
       </property>
       <property>
         <name>storage.data.store.class</name>
