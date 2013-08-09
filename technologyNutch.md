@@ -13,6 +13,19 @@ Since Nutch 2.x is only provided as a source distribution config can be done eit
     $ cd nutchdir/
     $ ant runtime
 
+### metalcon specific crawling
+sites we don't crawl:
+* wikipedia
+* facebook
+* myspace
+* youtube
+* last.fm
+* reverbnation
+* bandcamp
+* bandzone.cz
+* soundcloud
+* tape.tv
+
 ## Glossary
 
 * **batchId**
