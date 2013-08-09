@@ -199,6 +199,8 @@ Make sure Zookeeper and Hadoop are running. Start HBase like this:
     $ cd /path/to/techStackSearch/hbase-0.90.4/bin
     $ ./start-hbase.sh
 
+To check if Hbase is running run `./hbase shell` and type `list` if you don't see any tables with 0 rows displayed look in the hbase logs.
+
 You can stop HBase again with `./stop-hbase.sh`.
 
 * [HBase run modes: Standalone and Distributed](http://hbase.apache.org/book/standalone_dist.html)
