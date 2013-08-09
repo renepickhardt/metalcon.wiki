@@ -49,6 +49,9 @@ To check if ZooKeeper is running you can do simple, file-like operations with
 
 Logging seems to happen in `/path/to/techStackSearch/zookeeper-3.4.5/bin/zookeeper.out`.
 
+* [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
+* [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
+
 ## Hadoop
 
 We are going to setup Hadoop in *pseudo-distributed operation*.
@@ -149,7 +152,8 @@ You should be able to browse the web interfaces:
 * JobTracker: [http://localhost:50030/](http://localhost:50030/)
 * TaskTracker: [http://localhost:50060/](http://localhost:50060/)
 
-You can stop the daemons with `./stop_all.sh`.
+* [Running Hadoop on Ubuntu Linux (Single-Node Cluster)](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
+* [Hadoop Single Node Setup](http://hadoop.apache.org/docs/stable/single_node_setup.html)
 
 ## HBase
 
@@ -193,6 +197,8 @@ Make sure Zookeeper and Hadoop are running. Start HBase like this:
 
 You can stop HBase again with `./stop-hbase.sh`.
 
+* [HBase run modes: Standalone and Distributed](http://hbase.apache.org/book/standalone_dist.html)
+
 ## Tomcat
 
 Set up Tomcat however is appropiate for your system.
@@ -231,6 +237,8 @@ You should now be able to start Tomcat and access solr under `http://localhost:8
 
 **TODO**: Set up Solr in cloud mode.
 
+* [Install Apache Tomcat with Solr](http://gregsomers.com/blog/2013/07/30/install-apache-solr-44-on-ubuntu-1204-with-tomcat-7-and-mysql-data-import)
+
 ## Nutch
 
 We need to setup a name for our web crawler. We also need to tell Nutch that we use HBase as a Gora datastore backend. Edit `/path/to/techStackSearch/apache-nutch-2.2.1/conf/nutch-site.xml`.
@@ -256,17 +264,9 @@ Open `/path/to/techStackSearch/apache-nutch-2.2.1/ivy/ivy.xml`. Scroll down to s
     <dependency org="org.apache.gora" name="gora-hbase" rev="0.3" conf="*->default" />
 
 Now we need to compile Nutch (since 2.x only source archives are available).
-
+* [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
+* [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
     $ cd /path/to/techStackSearch/apache-nutch-2.2.1/
     $ ant runtime
 
 (This might take a long time for the first time. On my mashine it took 25 minutes.)
-
-## Sources
-
-* [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
-* [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
-* [Running Hadoop on Ubuntu Linux (Single-Node Cluster)](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
-* [Hadoop Single Node Setup](http://hadoop.apache.org/docs/stable/single_node_setup.html)
-* [HBase run modes: Standalone and Distributed](http://hbase.apache.org/book/standalone_dist.html)
-* [Install Apache Tomcat with Solr](http://gregsomers.com/blog/2013/07/30/install-apache-solr-44-on-ubuntu-1204-with-tomcat-7-and-mysql-data-import)
