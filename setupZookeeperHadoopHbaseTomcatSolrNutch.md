@@ -65,11 +65,11 @@ To ssh into localhost without a passphrase, execute (maybe not a good idea for p
     $ ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa
     $ cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
 
-Set `JAVA_HOME` in `/path/to/techStackSearch/hadoop-1.2.1/conf/hadoop-env.sh`, this is what it looks like for me:
+Set `JAVA_HOME` in `/path/to/techStackSearch/hadoop-0.20.205/conf/hadoop-env.sh`, this is what it looks like for me:
 
     export JAVA_HOME=/usr/lib/jvm/java-7-openjdk
 
-Go to `/path/to/techStackSearch/hadoop-1.2.1/conf` and set the following configuration:
+Go to `/path/to/techStackSearch/hadoop-0.20.205/conf` and set the following configuration:
 
 *core-site.xml*:
 
@@ -133,7 +133,7 @@ Go to `/path/to/techStackSearch/hadoop-1.2.1/conf` and set the following configu
 
 Format a new distributed filesystem:
 
-    $ cd /path/to/techStackSearch/hadoop-1.2.1/bin
+    $ cd /path/to/techStackSearch/hadoop-0.20.205/bin
     $ ./hadoop namenode -format
 
 Start the Hadoop daemons:
@@ -161,7 +161,7 @@ We are going to setup HBase in *pseudo-distributed operation*.
 
 HBase expects the lookback IP address to be `127.0.0.1`. Ubuntu and some other distributions will default to `127.0.1.1`, and this will cause problems for you. For more information see [Why does HBase care about `/etc/hosts`?](http://blog.devving.com/why-does-hbase-care-about-etchosts/).
 
-Edit `/path/to/techStackSearch/hbase-0.94.10/conf/hbase-site.xml`, to tell it its running in pseudo-distributed mode:
+Edit `/path/to/techStackSearch/hbase-0.90.4/conf/hbase-site.xml`, to tell it its running in pseudo-distributed mode:
 
     <configuration>
       <property>
@@ -182,7 +182,7 @@ Edit `/path/to/techStackSearch/hbase-0.94.10/conf/hbase-site.xml`, to tell it it
       </property>
     </configuration>
 
-Also we need to tell HBase that we'd like to manage ZooKeeper ourselves. Edit `/path/to/techStackSearch/hbase-0.94.10/conf/hbase-env.sh`:
+Also we need to tell HBase that we'd like to manage ZooKeeper ourselves. Edit `/path/to/techStackSearch/hbase-0.90.4/conf/hbase-env.sh`:
 
     export HBASE_MANAGES_ZK=false
 
@@ -192,7 +192,7 @@ Similar to ealier with Hadoop we have to set `JAVA_HOME` for HBase. In the same 
 
 Make sure Zookeeper and Hadoop are running. Start HBase like this:
 
-    $ cd /path/to/techStackSearch/hbase-0.94.10/bin
+    $ cd /path/to/techStackSearch/hbase-0.90.4/bin
     $ ./start-hbase.sh
 
 You can stop HBase again with `./stop-hbase.sh`.
