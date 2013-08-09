@@ -1,3 +1,5 @@
+See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
+
 ## Help
 
 A good starting place is probably the HBase internal shell help:
