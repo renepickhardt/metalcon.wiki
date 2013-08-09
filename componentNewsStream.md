@@ -133,18 +133,21 @@ Hello World
 ## Read
 
 To read status updates you need to pass two parameters.  
-As long as the server does not support OAuth you need to provide the identifier of the user requesting.  
+As long as the server does not support OAuth you need to provide the identifier of the user requesting.
+Then pass the identifier of the user whose status update you want to retrieve.
 You also need to define how many news feed items should be retrieved.
 A flag to switch between the retrieval of status updates **for** the user, from his/her social network, and **from** the user, meaning the update items he/she created.
 
 **Parameters**
 * user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
+* poster_id: specifying the identifier of the user whose status update you want to retrieve
 * num_items: defining how many news feed items should be retrieved (int)
-* own_updates: **0** to retrieve status updates **for** the user, **1** to retrieve status updates **from** the user (int)
+* own_updates: **0** to retrieve status updates **for** the user (**notice**: this will also be recognized if the requesting user accesses his own stream), **1** to retrieve status updates **from** the user (int)
 
 **Status messages**
 * JSON matching Activitystrea.ms representing the news stream accessed, if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
+* "poster identifier invalid" if the identifier of the user whose status update you want to retrieve is invalid
 * "number of items invalid" if the number of items passed is invalid
 * "retrieval flag invalid" if the flag for own updates is invalid
 
