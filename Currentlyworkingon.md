@@ -15,7 +15,7 @@
 
 ## Lukas
 ### Currently working on
-* Seting up Nutch for near production crawl.
+* Setting up Nutch for near production crawl.
 * Reading Solr Book.
 
 ### Tasks
@@ -38,11 +38,14 @@
 
 ## Patrik
 ### working on
+* understanding HBase and Zookeeper
 * [[Componentlikebutton]]
 * defining the metalcon architecture
 * dissemination via visionhack.de
 
 ### Future work
+* pen-testing, fuzzing
+* authentication
 
 ## Rene
 ### working on
