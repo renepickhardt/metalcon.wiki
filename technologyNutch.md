@@ -30,6 +30,10 @@ sites we don't crawl:
 * soundcloud
 * tape.tv
 
+## Tutorial
+there is a nice tutorial at:
+* https://today.java.net/pub/a/today/2006/01/10/introduction-to-nutch-1.html
+
 ## Glossary
 
 * **batchId**
