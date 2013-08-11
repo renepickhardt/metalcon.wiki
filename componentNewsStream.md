@@ -90,19 +90,21 @@ content-disposition: form-data; name="followed_id"
 #### Create a status update
 
 To create a status update pass **"status_update"** as the type of the create request.
-In addition you need to specify the type of the status update, as there may exist various status update templates registered in the server.
+In addition you need to specify the identifier and the type of the status update, as there may exist various status update templates registered in the server.
 This template may lead to several other parameters necessary to create the status update.  
 For example a simple template for text-only status updates could require a parameter named "message" holding the message that should be displayed.
 
 **Specific parameters**
+* status_update_id: specifying the status update identifier (String)
 * status_update_type: specifying the status update template used (String)
 * { ... } various parameters determined by the status update template used
 
 
 **Status messages**
-* status update identifier, if everything succeeded
+* "ok" if everything succeeded
 * "user identifier invalid" if the identifier of the user requesting is invalid
 * "type invalid" if the create type is invalid
+* "status update identifier invalid" if the status update identifier is already in use
 * "status update type invalid" if the status update template is unknown
 * "status update instantiation failed" if the parameters passed did not match the status update template specified
 
@@ -247,6 +249,15 @@ content-disposition: form-data; name="status_update_id"
 ```
 
 ## Features
+
+### Status Update Templates
+
+**Example**
+```
+<class name="Plain" version="1.0">
+  <param name="message" type="String" />
+</class>
+```
 
 ## Technologies
 
