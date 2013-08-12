@@ -230,6 +230,10 @@ We need to setup logging for our solr servlet:
     $ cp /path/to/techStackSearch/solr-4.3.1/example/lib/ext/* /usr/share/tomcat7/lib
     $ cp /path/to/techStackSearch/solr-4.3.1/example/ressources/log4j.properties /usr/share/tomcat7/lib
 
+You also need to correct the logging path in the `log4j.properties` file. Change `log4j.appender.file.File` to a file you want Solr to log to (Note: on my system only absolute paths seem to work):
+
+    log4j.appender.file.File=/usr/share/tomcat7/logs/solr.log
+
 We need to create a new directory to contain our solr servlet.
 
     $ mkdir /somewhere/solr
@@ -292,7 +296,7 @@ Now we need to compile Nutch (since 2.x only source archives are available).
     $ cd /path/to/techStackSearch/apache-nutch-2.2.1/
     $ ant runtime
 
+(This might take a long time for the first time. On my mashine it took 25 minutes.)
+
 * [ZooKeeper Getting Started Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html)
 * [ZooKeeper Administrator's Guide](http://zookeeper.apache.org/doc/r3.1.2/zookeeperAdmin.html)
-
-(This might take a long time for the first time. On my mashine it took 25 minutes.)
