@@ -49,7 +49,18 @@ So the **basic parameters** are
 #### Create a user
 
 To create a user pass **"user"** as the type of the create request.
-Anything else is undefined yet.
+In addition you need to specify an identifier for the new user, the display name and the path to the user profile picture.  
+Please notice: The create request uses the basic parameter **user_id** in another way.
+
+**Specific parameters**
+* user_id: specifying the identifier of the new user
+* user_display_name: setting the name to be displayed in status updates of this user
+* user_profile_picture: specifying the path to the user's profile picture
+
+**Status messages**
+* "ok" if everything succeeded
+* "type invalid" if the create type is invalid
+* "user identifier invalid" if the user identifier is already in use
 
 #### Create a follow edge
 
