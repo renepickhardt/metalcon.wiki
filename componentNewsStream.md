@@ -31,7 +31,12 @@ The typical **CRUD** operations are supported.
 
 **Status messages**  
 For every operation there are human readable status messages naming the problem. In addition a second line includes a detailed description to support to solve the problem.
-In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.
+In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.  
+For example the response will be
+```
+{"error":"request incomplete: X is missing","description":"please provide X"}
+```
+if you fail to execute a request according to NSSP, due to a missing parameter.
 
 ### Create
 
