@@ -60,12 +60,36 @@ Please notice: The create user request uses the basic parameter **user_id** in a
 **Specific parameters**
 * user_id: specifying the identifier of the new user
 * user_display_name: setting the name to be displayed in status updates of this user
-* user_profile_picture: specifying the path to the user's profile picture
+* user_profile_picture_path: specifying the path to the user's profile picture
 
 **Status messages**
 * "ok" if everything succeeded
 * "type invalid" if the create type is invalid
 * "user identifier invalid" if the user identifier is already in use
+
+**Example**
+```
+HTTP/1.0 POST somedomain/stream/create
+Content-type: multipart/form-data, boundary=AaB03x
+
+--AaB03x
+content-disposition: form-data; name="type"
+
+user
+--AaB03x
+content-disposition: form-data; name="user_id"
+
+12345
+--AaB03x
+content-disposition: form-data; name="user_display_name"
+
+Testy
+--AaB03x
+content-disposition: form-data; name="user_profile_picture_path"
+
+http://global3.memecdn.com/believe-it-or-not-there-is-a-panda-in-the-picture_o_1314677.jpg
+--AaB03x--
+```
 
 #### Create a follow edge
 
@@ -78,7 +102,7 @@ The edge will add this user to the social network of the user requesting.
 
 **Status messages**
 * "ok" if everything succeeded
-* "user identifier invalid" if the identifier of the user requesting is invalid
+* "user identifier invalid" if there is no user with such identifier
 * "type invalid" if the create type is invalid
 * "followed identifier invalid" if the identifier of the user the edge shall lead to is invalid
 * "follow edge existing" if there is already a follow edge to the user specified
@@ -118,7 +142,7 @@ For example a simple template for text-only status updates could require a param
 
 **Status messages**
 * "ok" if everything succeeded
-* "user identifier invalid" if the identifier of the user requesting is invalid
+* "user identifier invalid" if there is no user with such identifier
 * "type invalid" if the create type is invalid
 * "status update identifier invalid" if the status update identifier is already in use
 * "status update type invalid" if the status update template is unknown
@@ -164,8 +188,8 @@ A flag to switch between the retrieval of status updates **for** the user, from 
 
 **Status messages**
 * JSON matching Activitystrea.ms representing the news stream accessed, if everything succeeded
-* "user identifier invalid" if the identifier of the user requesting is invalid
-* "poster identifier invalid" if the identifier of the user whose status update you want to retrieve is invalid
+* "user identifier invalid" if there is no user with such identifier
+* "poster identifier invalid" if there is no user with such identifier
 * "number of items invalid" if the number of items passed is invalid
 * "retrieval flag invalid" if the flag for own updates is invalid
 
@@ -199,7 +223,23 @@ Please notice: The delete user request uses the basic parameter **user_id** in a
 
 **Status message**
 * "ok" if everything succeeded
-* "user identifier invalid" if the identifier of the user is invalid
+* "user identifier invalid" if there is no user with such identifier
+
+**Example**
+```
+HTTP/1.0 POST somedomain/stream/delete
+Content-type: multipart/form-data, boundary=AaB03x
+
+--AaB03x
+content-disposition: form-data; name="type"
+
+user
+--AaB03x
+content-disposition: form-data; name="user_id"
+
+12345
+--AaB03x--
+```
 
 #### Delete a follow edge
 
@@ -212,9 +252,9 @@ The deletion will remove this user from the social network of the user requestin
 
 **Status messages**
 * "ok" if everything succeeded
-* "user identifier invalid" if the identifier of the user requesting is invalid
+* "user identifier invalid" if there is no user with such identifier
 * "type invalid" if the delete type is invalid
-* "followed identifier invalid" if the identifier of the user the edge leads to is invalid
+* "followed identifier invalid" if there is no user with such identifier
 * "follow edge not existing" if there is no follow edge to the user specified
 
 **Example**
@@ -247,9 +287,9 @@ In addition you need to specify the identifier of the status update you want to 
 
 **Status messages**
 * "ok" if everything succeeded
-* "user identifier invalid" if the identifier of the user requesting is invalid
+* "user identifier invalid" if there is no user with such identifier
 * "type invalid" if the delete type is invalid
-* "status update identifier invalid" if the status update identifier is invalid
+* "status update identifier invalid" if there is no status update with such identifier
 * "status update not owned" if the status update is not owned by the user requesting
 
 **Example**
