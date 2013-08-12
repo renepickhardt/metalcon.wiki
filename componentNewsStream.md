@@ -55,7 +55,7 @@ So the **basic parameters** are
 
 To create a user pass **"user"** as the type of the create request.
 In addition you need to specify an identifier for the new user, the display name and the path to the user profile picture.  
-Please notice: The create request uses the basic parameter **user_id** in another way.
+Please notice: The create user request uses the basic parameter **user_id** in another way.
 
 **Specific parameters**
 * user_id: specifying the identifier of the new user
@@ -191,7 +191,15 @@ So the **basic parameters** are
 #### Delete a user
 
 To delete a user pass **"user"** as the type of the delete request.
-Anything else is undefined yet.
+In addition you need to pass the identifier of the user you want to delete.  
+Please notice: The delete user request uses the basic parameter **user_id** in another way.
+
+**Specific parameters**
+* user_id: specifying the identifier of the user that shall be deleted
+
+**Status message**
+* "ok" if everything succeeded
+* "user identifier invalid" if the identifier of the user is invalid
 
 #### Delete a follow edge
 
