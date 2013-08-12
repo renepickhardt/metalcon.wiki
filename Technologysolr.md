@@ -1,6 +1,7 @@
 See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
 
-* benchmark http://www.hathitrust.org/technical_reports/Large-Scale-Search.pdf
+* [HathiTrust Solr Benchmarking ](http://www.hathitrust.org/technical_reports/Large-Scale-Search.pdf)
+* [Comparison of accuracy and perforce of language detect tools](http://blog.mikemccandless.com/2011/10/accuracy-and-performance-of-googles.html)
 
 ## Documentation
 
