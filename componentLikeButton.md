@@ -28,8 +28,19 @@ The like button can be embedded by other websites. Entities within Metalcon also
 * how many estimated requests will have to be handled (read/write/disk access)
 * what are the different domains/modules/services within this component
 * on which services do the like-button rely on
+* concerning security
+    * what are common attack vectors
+    * how to prevent them
 
 ## Features
+* tracking users on different sites which implemented our metalcon like-button
+* display like button with personal information
+    * obtain User ID
+    * gather context specific information
+
+****If user presses the like-button****
+* assign entity to users "preferences"
+* maybe update newsstream of users friends
 
 ## Technologies
 
