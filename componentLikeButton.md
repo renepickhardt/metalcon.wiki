@@ -19,16 +19,19 @@ The like button can be embedded by other websites. Entities within Metalcon also
 * data storage
 * entry point (load balancer)
 * stupid recommender 
-* (who of my friends likes this entities?)
-* who in general likes this page (how many)
+    * (who of my friends likes this entities?)
+    * who in general likes this page (how many)
 * AI recommender 
-* (you might also like … (friend, band, city, web site,...))
-* 
+    * (you might also like … (friend, band, city, web site,...))
 
 ## open questions
+* how many estimated requests will have to be handled (read/write/disk access)
+* what are the different domains/modules/services within this component
+* on which services do the like-button rely on
 
 ## Features
 
 ## Technologies
 
 ## Responsible Developer
+* Patrik
