@@ -9,5 +9,6 @@ This component provides an interface for research to get various data which will
 ## Features
 
 ## Technologies
+* https://github.com/facebook/scribe
 
 ## Responsible Developer
