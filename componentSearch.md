@@ -41,7 +41,6 @@ Depending on what kind of facet category is detected, this semantic information 
 
 ## Open Questions
 
-* Solr is probably not going to be our only datastore. It will probably be easier and more performant if we get Metalcon internal data out of another datastore ().
 * In order to display accompanying for search results (e.g. semantic information) we could put this information into Solr's database and have them returned with each search query. But it is probably going to be easier and more performant if we use our own datastore for this. What technology would be suitable here? A key/value store should suffice.
 * Not yet clear were language detection will happen. Solr definitly supports it, but I don't know of the performance implications. Language detection should be possible by nutch it's probably a better idea to feed the detected language into Solr.
 
