@@ -7,6 +7,24 @@ The like button can be embedded by other websites. Entities within Metalcon also
 * Band / Venue: Promotion
 * University: usage behavior / high scaling system (handling many http requests is an interesting research question)
 
+## requirements
+* logging http access 
+* interaction with like button (like something retrieve friends who like!) 
+	* retrieval: as often as http logging (only if user cookie is set)
+	* create: vary rare
+* interaction with news feed
+* building a strong (almost realtime) recommender system: http://ssc.io/deploying-a-massively-scalable-recommender-system-with-apache-mahout/
+
+## components
+* data storage
+* entry point (load balancer)
+* stupid recommender 
+* (who of my friends likes this entities?)
+* who in general likes this page (how many)
+* AI recommender 
+* (you might also like … (friend, band, city, web site,...))
+* 
+
 ## open questions
 
 ## Features
