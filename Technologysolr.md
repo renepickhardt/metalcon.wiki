@@ -25,6 +25,25 @@ This is the basic structure of a Solr `schema.xml` file [Solr Ref Guide: Putting
       <copyField>
     </schema>
 
+A schema starts of by defining a set of custom types to be used for a field. Each type definition consists of an identifier and a Solr class name that implements the type. A type definition is completed by defining implementing class specific default attributes for that type.
+
+After that a definition of all fields of the schema follow. A field definition consist of a name, a type, and attributes specific for that field. For each field you can specify if you want to index that field (check for its content when searching) and if you want to store it (make its content retrievable).
+
+## Nutch's "Solr schema.xml"
+
+| Field   | Type         | Description |
+| ------- | ------------ | ----------- |
+| id      | string       | A  unique ID for each document. This is an url with a reversed domain, e.g. `com.example:http/about.html`. |
+| digest  | string       | Nutch internal data used to remove duplicates. |
+| boost   | float        | Nutch internal data used to calculate document score. |
+| host    | url          | The host part of the url of the document, e.g. `http://example.com/`. |
+| url     | url          | The url of the document, e.g. `http://example.com/about.html`. |
+| content | text_general | The parsed contents of the document. |
+| title   | text_general | The title of the document. |
+| cache   | string       | Probably Nutch internal. |
+| tstamp  | date         | The timestamp the document was last fetched by nutch. |
+| text    | text_general | Aggregation field of content, url, title to optimize searching. |
+
 ## Query Syntax
 
 Debug information can be appended to a query by adding `&debugQuery=on` to the request.
