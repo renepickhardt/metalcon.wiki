@@ -18,3 +18,8 @@ Solr can parse Queries with multiple QueryParsers:
 * **Standard Query Parser**: A query syntax enabling more complicated and precise queries. However user input would have to be escaped/parsed heavily to be forwarded to Solr.
 
 Currently I favor *Dismax Query Parser* because it's probably easier to implement. An implementation of *Standard Query Parse* would most likely result in trying to emulate Dismax' syntax, but not reaching its quality.
+
+
+## Open Questions
+
+Solr supports a feature called *MoreLikeThis* which can return all documents similiar to another one. This is different from fuzzy searching. Note: I don't know where we would use this quire yet, but it seems interesting.
