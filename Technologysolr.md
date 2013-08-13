@@ -11,3 +11,10 @@ Starting from release `4.4.0` there will be a *Solr Reference Guide* for every m
 ## Query Syntax
 
 Debug information can be appended to a query by adding `&debugQuery=on` to the request.
+
+Solr can parse Queries with multiple QueryParsers:
+
+* **Dismax Query Parser**: Features a query syntax similar to the one Google uses. Is relatively simple and highly fault tolerant. It is designed, to make it possible to forward user queries directly to Solr.
+* **Standard Query Parser**: A query syntax enabling more complicated and precise queries. However user input would have to be escaped/parsed heavily to be forwarded to Solr.
+
+Currently I favor *Dismax Query Parser* because it's probably easier to implement. An implementation of *Standard Query Parse* would most likely result in trying to emulate Dismax' syntax, but not reaching its quality.
