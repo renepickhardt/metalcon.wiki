@@ -9,5 +9,6 @@ This component provides images and is responsible for all related works like ana
 ## Features
 
 ## Technologies
+* this paper describes facebooks architecture: http://static.usenix.org/event/osdi10/tech/full_papers/Beaver.pdf but their technology is not open sourced: http://www.quora.com/Is-Facebook-going-to-open-source-Haystack
 
 ## Responsible Developer
