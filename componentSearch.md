@@ -21,11 +21,23 @@ Have a look at this UI mockup to get a basic understanding of requirements for t
 * **Intern Search Results**: Search results need to be grouped in two categories. First: Metalcon internal search results. This is all data from metalcons database (Persons, Bands, Venues, etc.). These results need to be displayed in a format that is specific for their content type (e.g. for Persons show number of Friends that know them, for Records show number of Friends that have listened to it, etc.).
 * **Extern Search Results**: The other category are results aggregated from Metalcons crawler of the metalweb.
 * **Faceting**: Users need to be able to filter search results based on certain facet categories (Persons, Bands, Venues, Records, ...). Have a look at Facebook search with faceting at the left for an example of this.
+* **Semantic display**: If a specific facet category is detected for a search result, semantic information from the metalcon database should be displayed. See Section "Semantic Information".
 * **Language Detection**: The language of crawled websites should be deteced and probably displayed. Users should be able to select to display only certain languages. We probably want to boost german pages in these search results.
 * **Highlighting**: When displaying search results, phrases the user explicitly queried need to be highlighted.
 * **Paging** (not shown in mockup): Don't overwhelm users with search results. Search results need to be truncated after a certain amount (probably 10). Further batches need to be displayed if requested by the user.
-* **API**: Search needs to accessable through a public API to extern web pages.
-* **AutoSuggestion**: When entering a search query automatic suggetions should be displayed to the user based on common words, popular queries, past queries, ...
+* **API** (not shown in mockup): Search needs to accessable through a public API to extern web pages.
+* **AutoSuggestion** (not shown in mockup): When entering a search query automatic suggetions should be displayed to the user based on common words, popular queries, past queries, ...
+
+## Semantic Information
+
+Depending on what kind of facet category is detected, this semantic information should be displayed:
+
+* Person: Common Friends
+* Band: Discography, Current Label, Short Bio, Popular Songs
+* Records: Band, Songs, Release Date
+* Song: Band, Record
+* Venue: Upcoming Events
+* Event: Venue, Date
 
 ## Open Questions
 
