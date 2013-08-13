@@ -1,6 +1,8 @@
 ## Description
 A search option enables users to find content they want to find.
 
+Search is realized internally with [[Technologysolr]].
+
 ## Requirements
 * Fans (Information retrieval, fans want to be able to get easy access to informations)
 * Other Websites (recieve services from MetalCon)
@@ -15,4 +17,4 @@ A search option enables users to find content they want to find.
 ## Technologies
 
 ## Responsible Developer
-* Patrik, but I need support
+* Lukas
