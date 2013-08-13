@@ -2,6 +2,8 @@ See [[simpleNutchSolrSetup]] for a sample setup of Nutch.
 
 See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
 
+a general overview can be found in: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.105.5978&rep=rep1&type=pdf
+
 ## Configuration
 
 Default configuration resides in `conf/nutch-default.xml`, but you shouldn't change that. Rather copy relevant settings to `conf/nutch-site.xml`.
