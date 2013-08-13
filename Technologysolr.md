@@ -8,6 +8,23 @@ See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
 Starting from release `4.4.0` there will be a *Solr Reference Guide* for every minor release. We are currently using `4.3.1`. But it should be helpful anyway.
 * [Apache Solr 4.4.0 Reference Guide](http://mirror.serversupportforum.de/apache/lucene/solr/ref-guide/apache-solr-ref-guide-4.4.pdf)
 
+## Overview
+
+Solr's basic unit of information is a *document*. Documents are composed of *fields*. Each field has a *field type* which defines what kind of data a field can contain. It also tells Solr how to interpret the field and how it can be queried. [Solr Ref Guide: Overview of Documents, Fields and Schema Design].
+
+## schema.xml
+
+This is the basic structure of a Solr `schema.xml` file [Solr Ref Guide: Putting the Pieces Together]:
+
+    <schema>
+      <types>
+      <fields>
+      <uniqueKey>
+      <defaultSearchField>
+      <solrQueryParser defaultOperator>
+      <copyField>
+    </schema>
+
 ## Query Syntax
 
 Debug information can be appended to a query by adding `&debugQuery=on` to the request.
