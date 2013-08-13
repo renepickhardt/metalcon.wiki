@@ -28,3 +28,4 @@ Here we list all technologies we stumple upon while developing Metalcon. As a ve
 
 ## Tools and Utilities
 * benchmarking: http://todsul.com/tech/install-and-test-with-apache-bench/
+* facebook uses the following open source software: http://developers.facebook.com/opensource/
