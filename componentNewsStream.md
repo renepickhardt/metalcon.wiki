@@ -29,6 +29,8 @@ The protocol is called "News Stream Server Protocol" or short "NSSP".
 
 The typical **CRUD** operations are supported.
 
+As long as the server does not support OAuth you need to provide the identifier of the user requesting.
+
 **Status messages**  
 For every operation there are human readable status messages naming the problem. In addition a second line says how to solve the problem and may give a more detailed description of the problem.
 These two lines together will compose a JSON object with the field "statusMessage" and the optional field "solution" if the status message is an error.
@@ -45,22 +47,16 @@ The other one is for importing whole databases (so called "bulk import"). This a
 
 There are three different types of create requests, therefore each create request has to define the type of the request. You can create users, add follow edges to users and create status updates.
 
-As long as the server does not support OAuth you need to provide the identifier of the user requesting.
-
-So the **basic parameters** are
-* type: determining the request type (String)
-* user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
-
 #### Create a user
 
 To create a user pass **"user"** as the type of the create request.
 In addition you need to specify an identifier for the new user, the display name and the path to the user profile picture.  
-Please notice: The create user request uses the basic parameter **user_id** in another way.
 
-**Specific parameters**
-* user_id: specifying the identifier of the new user
-* user_display_name: setting the name to be displayed in status updates of this user
-* user_profile_picture_path: specifying the path to the user's profile picture
+**Parameters**
+* type: "user" (String)
+* user_id: specifying the identifier of the new user (String)
+* user_display_name: setting the name to be displayed in status updates of this user (String)
+* user_profile_picture_path: specifying the path to the user's profile picture (String)
 
 **Status messages**
 * "ok" if everything succeeded
@@ -97,14 +93,16 @@ To create a follow edge to a user pass **"follow"** as the type of the create re
 In addition you need to specify which user you want to create the edge to.
 The edge will add this user to the social network of the user requesting.
 
-**Specific parameters**
-* followed_id: specifying the identifier of the user the new follow edge shall lead to (long)
+**Parameters**
+* type: "follow" (String)
+* user_id: specifying the requesting user's identifier (String) [will be ommitted when OAuth is supported]
+* followed_id: specifying the identifier of the user the new follow edge shall lead to (String)
 
 **Status messages**
 * "ok" if everything succeeded
 * "user identifier invalid" if there is no user with such identifier
 * "type invalid" if the create type is invalid
-* "followed identifier invalid" if the identifier of the user the edge shall lead to is invalid
+* "followed identifier invalid" if there is no user with such identifier
 * "follow edge existing" if there is already a follow edge to the user specified
 
 **Example**
@@ -134,7 +132,9 @@ In addition you need to specify the identifier and the type of the status update
 This template may lead to several other parameters necessary to create the status update.  
 For example a simple template for text-only status updates could require a parameter named "message" holding the message that should be displayed.
 
-**Specific parameters**
+**Parameters**
+* type: "status_update" (String)
+* user_id: specifying the requesting user's identifier (String) [will be ommitted when OAuth is supported]
 * status_update_id: specifying the status update identifier (String)
 * status_update_type: specifying the status update template used (String)
 * { ... } various parameters determined by the status update template used
@@ -178,11 +178,11 @@ To read status updates you need to pass two parameters.
 As long as the server does not support OAuth you need to provide the identifier of the user requesting.
 Then pass the identifier of the user whose status update you want to retrieve.
 You also need to define how many news feed items should be retrieved.
-A flag to switch between the retrieval of status updates **for** the user, from his/her social network, and **from** the user, meaning the update items he/she created.
+A flag to switch between the retrieval of status updates **for** the user, from the user's social network, and **from** the user, meaning the update items this user created.
 
 **Parameters**
-* user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
-* poster_id: specifying the identifier of the user whose status update you want to retrieve
+* user_id: specifying the requesting user's identifier (String) [will be ommitted when OAuth is supported]
+* poster_id: specifying the identifier of the user whose status update you want to retrieve (String)
 * num_items: defining how many news feed items should be retrieved (int)
 * own_updates: **0** to retrieve status updates **for** the user (**notice**: this will also be recognized if the requesting user accesses his own stream), **1** to retrieve status updates **from** the user (int)
 
@@ -206,20 +206,15 @@ The news stream server does not provide updates yet.
 
 There are three different types of delete requests, therefore each delete request has to define the type of the request. You can delete users, delete follow edges to users and delete status updates.
 
-As long as the server does not support OAuth you need to provide the identifier of the user requesting.
-
-So the **basic parameters** are
-* type: determining the request type (String)
-* user_id: specifying the requesting user's identifier (long) [will be ommitted when OAuth is supported]
-
 #### Delete a user
 
 To delete a user pass **"user"** as the type of the delete request.
 In addition you need to pass the identifier of the user you want to delete.  
 Please notice: The delete user request uses the basic parameter **user_id** in another way.
 
-**Specific parameters**
-* user_id: specifying the identifier of the user that shall be deleted
+**Parameters**
+* type: "user" (String)
+* user_id: specifying the identifier of the user that shall be deleted (String)
 
 **Status message**
 * "ok" if everything succeeded
@@ -247,8 +242,9 @@ To delete a follow edge to a user pass **"follow"** as the type of the delete re
 In addition you need to specify which user you want to delete the edge from.
 The deletion will remove this user from the social network of the user requesting.
 
-**Specific parameters**
-* followed_id: specifying the identifier of the user the existing follow edge leads to (long)
+**Parameters**
+* user_id: specifying the requesting user's identifier (String) [will be ommitted when OAuth is supported]
+* followed_id: specifying the identifier of the user the existing follow edge leads to (String)
 
 **Status messages**
 * "ok" if everything succeeded
@@ -282,8 +278,9 @@ content-disposition: form-data; name="followed_id"
 To delete a status update pass **"status_update"** as the type of the delete request.
 In addition you need to specify the identifier of the status update you want to delete.
 
-**Specific parameters**
-* status_update_id: specifying the identifier of the status update that shall be deleted (long)
+**Parameters**
+* user_id: specifying the requesting user's identifier (String) [will be ommitted when OAuth is supported]
+* status_update_id: specifying the identifier of the status update that shall be deleted (String)
 
 **Status messages**
 * "ok" if everything succeeded
