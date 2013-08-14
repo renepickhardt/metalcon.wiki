@@ -4,6 +4,9 @@
 * Documenting Maven / Tomcat [[technologyMavenTomcatSetup]]
 * AutosuggestServer
 * Specify a protocol and API for the [Autosuggest Server](https://github.com/renepickhardt/metalcon/wiki/componentAutoSuggestionServer)
+* write an import script for the auto complete server
+* create tests for the autocomplete server
+* make it release ready
 
 ### Future work
 * Define Requirements and Features of Autosuggest Server
@@ -17,6 +20,10 @@
 ### Currently working on
 * Setting up Nutch for near production crawl.
 * Reading Solr Book.
+* working on [[componentSearch]]
+  * defining requirements for search
+  * working on backend and frontend
+  * defining our rest-api
 
 ### Tasks
 * [[componentSearch]]
@@ -29,8 +36,7 @@
 
 ## Marcel
 ### working on
-* CS101
-* learning ruby at codecademy
+* creating [[views]]
 * gathering feedback and wishes from the metal community
 * holding contact to the community
 
@@ -61,6 +67,9 @@
 ## Sebastian
 ### working on
 * Graphity [[componentNewsStream]]
+* creating junit tests for graphity
+* benchmark graphity vs. pump.io
+* clean up protocol of graphity
 
 ### Future work
 * help others specify protocols
@@ -71,8 +80,10 @@
 
 ## Tobias
 ### working on
-* exploring [[technologyJavaScript]] (especially jQuery)
+* exploring [[technologyJavaScript]] (especially [[Technologyjquery]])
 * exploring open street maps and open layers api [[technologyOpenLayers]]
+* building snippets of javascript frond end code (auto complete, ui-elements, maps,...)
+* documenting key parts to understand that one needs when working with jQuery and / or java script.
 
 ### Future work
 * solving Javascript caching (is this possible without web storage in HTML5)
