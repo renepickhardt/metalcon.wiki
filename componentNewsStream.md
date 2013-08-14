@@ -30,13 +30,13 @@ The protocol is called "News Stream Server Protocol" or short "NSSP".
 The typical **CRUD** operations are supported.
 
 **Status messages**  
-For every operation there are human readable status messages naming the problem. In addition a second line includes a detailed description to support to solve the problem.
+For every operation there are human readable status messages naming the problem. In addition a second line says how to solve the problem and may give a more detailed description of the problem.
+These two lines together will compose a JSON object with the field "statusMessage" and the optional field "solution" if the status message is an error.
 In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.  
-For example the response will be
+For example the response for an incomplete request with a missing number X will be
 ```
-{"error":"request incomplete: X is missing","description":"please provide X"}
+{"statusMessage":"request incomplete: X is missing","solution":"Please provide the number X that must be greater than zero."}
 ```
-if you fail to execute a request according to NSSP, due to a missing parameter.
 
 ### Create
 
