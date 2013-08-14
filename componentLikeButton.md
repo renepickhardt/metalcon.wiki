@@ -7,6 +7,15 @@ The like button can be embedded by other websites. Entities within Metalcon also
 * Band / Venue: Promotion
 * University: usage behavior / high scaling system (handling many http requests is an interesting research question)
 
+## Page metrics from other websites
+based on google indices
+
+* metal.de: 368.000
+* metal-hammer.de: 158.000
+* metal-inside.de: 83.000
+* powermetal.de: 437.000
+* metal1.info: 20.000
+
 ## requirements
 * logging http access 
 * interaction with like button (like something retrieve friends who like!) 
