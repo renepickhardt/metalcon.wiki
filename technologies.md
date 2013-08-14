@@ -22,6 +22,7 @@ Here we list all technologies we stumple upon while developing Metalcon. As a ve
 * [[technologyCss]]
 * [[technologyJavaScript]]
 * [[Technologyjquery]]
+* [[technologyOpenLayers]]
 * [[technologyRubyOnRails]]
 * [[technologyNginx]]
 * [[technologyNodeJs]]
