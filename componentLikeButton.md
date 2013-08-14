@@ -1,5 +1,38 @@
 The like button can be embedded by other websites. Entities within Metalcon also have a like button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
 
+## Statistics
+
+10mio uri (big metal site has about 100k URI and we have about 100 metalsites.)
+
+metalhammer has about 100 requests per second
+we assume metal hammer has 2.5% market share ==> 4k request per sec
+
+we assume 1M metalfans in Germany (certainly it won't be more)
+
+150B per request (64Byte cookie +  64Byte uri + timestamp + additional stuff)
+
+HTTP Logging:
+4k req / sec * 3600 s * 24 / day * 150 Byte -->
+330MB logs pro tag --> 120 GB per year
+
+This calculation comes down to 350 requests per user per day
+
+this seems even large taking into consideration that in metal.de a user creates about 10 page views per visit.
+
+Assuming that every metalcon user (see facebook stats on [Wikipedia](http://en.wikipedia.org/wiki/Like_button#Use_on_Facebook)) fires 3 likes per day.
+This leads to following calculation:
+1000M likes per year / (360 days * 24h * 3600s) --> aprox. 50 write requests triggered by likes 
+
+we did not take into consideration: 9k band websites and 2k venue websites
+
+a band website could embed one global like-button or on each of their web pages.
+
+###venue
+
+max. 30 events per month --> aprox. 300 events per year
+--> 1 events (per day) * 2k venues --> 2k requests per day --> 85 requests per hour
+* each event provides a like-button
+
 ## Requirements
 * Fans: share information with social environment
 * Fans: beginner friendly (metalcon already knows what content people surfed on in the past)
