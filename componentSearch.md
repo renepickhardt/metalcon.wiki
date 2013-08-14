@@ -28,6 +28,7 @@ Have a look at this UI mockup to get a basic understanding of requirements for t
 * **AutoSuggestion** (not shown in mockup): When entering a search query automatic suggetions should be displayed to the user based on common words, popular queries, past queries, ...
 * **AutoImLucky**: If we are pretty certain we know what the users wants, we should directly forward the user to a content page, instead of showing search results (e.g. When the user enters a band name "Ensiferum" we forward him directly to the "Ensiferum"-Metalcon-band-page instead of showing search results for the query "Ensiferum"). Facebook also does this. However there needs to be a mechanism for users to force search result display in case he doesn't want to get forwarded (in Facebook this is clicking the "magnifying glass" instead of just pressing "Enter").
 * **API**: Search needs to accessable through a public API to extern web pages.
+
 ### additional thoughts
 * **related queries**: formulating related queries? Google at least offers the: people also search for...
 * **graph search**: facebook nowadays offers the possibility to search for friends who like and do ... (would this be interesting for us?)
