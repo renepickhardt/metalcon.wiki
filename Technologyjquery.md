@@ -4,6 +4,8 @@ There is a powerfull API Documentation of jQuery available: http://api.jquery.co
 ## AJAX
 
 ### AutoCompletion
+http://www.jqueryrain.com/2012/03/35-best-ajax-jquery-autocomplete-tutorial-plugin-with-examples/
+
 I'll try to show some of the functionality of AJAX by the means of our autocompletion. First of all I show the code as a whole, then I'll pick out the AJAX part and describe / explain it in greater detail.
 ```<!doctype html>
  
