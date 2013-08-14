@@ -66,7 +66,7 @@ I'll try to show some of the functionality of AJAX by the means of our autocompl
 
 ```
 
-So our Ajax-request is in our autocompletion, it is the part where we define the origin for our search results. When you override the "source" part of our autocompletion, and want to use an external source, e.g. a server as ours, you can use a function for that, with 2 parameters, '(request, response)'
+So our Ajax-request is in our autocompletion, it is the part where we define the origin for our search results. When you override the "source" part of our autocompletion, and want to use an external source, e.g. a server as ours, you can use a function for that, with 2 parameters, `(request, response)`
 
 * the auto complete suggestions will come from [[componentAutoSuggestionServer]] and follow the protocol specified on [[componentAutoSuggestionServer]]
 * a standard autocomplete example in jQuery http://jqueryui.com/autocomplete/
