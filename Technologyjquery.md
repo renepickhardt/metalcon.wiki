@@ -4,7 +4,7 @@ There is a powerfull API Documentation of jQuery available: http://api.jquery.co
 ## AJAX
 
 ### AutoCompletion
-
+I'll try to show some of the functionality of AJAX by the means of our autocompletion. First of all I show the code as a whole, then I'll pick out the AJAX part and describe / explain it in greater detail.
 ```<!doctype html>
  
 <html lang="en">
@@ -65,6 +65,8 @@ There is a powerfull API Documentation of jQuery available: http://api.jquery.co
 </html>
 
 ```
+
+So our Ajax-request is in our autocompletion, it is the part where we define the origin for our search results. When you override the "source" part of our autocompletion, and want to use an external source, e.g. a server as ours, you can use a function for that, with 2 parameters, '(request, response)'
 
 * the auto complete suggestions will come from [[componentAutoSuggestionServer]] and follow the protocol specified on [[componentAutoSuggestionServer]]
 * a standard autocomplete example in jQuery http://jqueryui.com/autocomplete/
