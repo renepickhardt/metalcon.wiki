@@ -10,8 +10,12 @@ The like button can be embedded by other websites. Entities within Metalcon also
 ## Page metrics from other websites
 based on google indices
 
-* metal.de: 368.000
-* metal-hammer.de: 158.000
+metal.de: 368.000 pages 
+* based on their media [factsheet](http://www.hi-media.de/factsheet_f540b4c54b9e55ad083ed61790a1afe1.html)
+    * 352.000 PageImpressions / month -> 10000 per Day -> 10 per second 
+metal-hammer.de: 158.000 pages
+    * [factsheet])http://www.axelspringer-mediapilot.de/portrait/metal-hammer.de-METAL-HAMMER-Online_673654.html)
+    * 4.918.812 PageImpressions / month -> 170000 per Day -> 120 per second
 * metal-inside.de: 83.000
 * powermetal.de: 437.000
 * metal1.info: 20.000
