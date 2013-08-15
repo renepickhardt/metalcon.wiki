@@ -51,50 +51,65 @@ The typical **CRUD** operations are supported.
 Two ways to create data entries. One is for single entries (or rather small numbers sequentially)
 
 ```
-HTTP/1.0 POST somedomain/autosuggest/addentry
+HTTP/1.0 POST somedomain/autosuggest/insert
 Accept: text/x-json
 Content-type: multipart/mixed
 
----------metalb0undary---------
-Content-Type: text/x-json
-{Dataname: Data}
----------metalb0undary---------
+---------ASTP-boundary---------
+Content-Type: multipart/form-data
+term=SEARCHTERM&key=KEY&indexName=INDEX&weight=WEIGHT
+---------ASTP-boundary---------
 Content-Type: image/jpeg
 Image-Bytestream...
----------metalb0undary-----------
+---------ASTP-boundary-----------
 ```
 
 The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. In either case, creating a nameless item is forbidden. Also, it is always necessary to tell the server which index the new entry is supposed to be inserted into.
 
 Status messages:
-* "ok" if everything succeeded
+* if everything succeded: "OK"
+* "HTTP Content-Type is not multipart. The requests need to be multipart/mixed, which needs to include one "multipart/form-data" for the parameters and optionally "image/jpeg" if the entry should contain an image.
 * "Image file size too big. The maximal size is X" if the image file size is greater than the set limit. X is replaced with the value from the config file.
-* "wrong image scale, the right scale should be width=X and height=Y" if the image does not meet the set pixel size. X and Y are replaced by the values set in the config file!
-* "wrong image type. This server only supports JPEG." if the image is not in JPEG
-* "request incomplete. X is missing" if key, index name or entry name is missing (X replaced accordingly)
+* "Image geometry too big, the maximum scales are width=X and height=Y" if the image hight or width are greater than the set pixel size. X and Y are replaced by the values set in the config file!
+* "wrong image type. This server only supports JPEG." if the image is not delivered in JPEG-encoding
+* "No search term given. A suggest item always needs a term. Please enter a search term for your item." if the request is missing its term
+* "Weight not specified. Every entry needs to have a weight. Please speicify a weight for the suggestion." if there is no weight given.
+* "Weight is not a valid number. Weight may only be a not-negative integer." if weight was specified in another way than a valid integer.
 * "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
 * "No name given. A suggest item always needs a name. Please enter a name for your item." if the request did not include a name.
-* "Missing index name. You need to specify which index the entry should be inserted into." in case the index name was not specified
+* "Missing index name. Using default index." in case the index name was not specified
 
-If an error happens, the data is rejected. Creating incomplete entries is not allowed. Adding images which do not meet the requirements set in the config file is also forbidden.
+If an error happens, the data is rejected. Creating incomplete entries is not allowed.
+Adding images which do not meet the requirements set in the config file is also forbidden. The request will still be accepted in this case but without the image.
 
-Alternatively, if there is no image to transmit for an entry, the request is
+Alternatively, if there is no image to transmit for an entry, the request is the same, just without an image
 
 ```
-HTTP/1.0 POST somedomain/autosuggest/addentry
+HTTP/1.0 POST somedomain/autosuggest/insert
 Accept: text/x-json
-Content-type: text/x-json
+Content-type: multipart/mixed
+
+---------ASTP-boundary---------
+Content-Type: multipart/form-data
+term=SEARCHTERM&key=KEY&indexName=INDEX&weight=WEIGHT
+---------ASTP-boundary-----------
 ```
 
 Everything else this does is similar to the first create call.
 
 Both entry methods share the same **response**:
 
+It is a JSON-file, which has the message type as key and its message as value. Also the search term is included.
+
+Example:
+
 ```
-{Suggestion: "item",
-Status: "Status-Message"}
+{"Warning:suggestionKey":"Suggestion key not given",
+"term":"test"}
 ```
+
+It is possible that multiple warnings occur.  
 
 The other one is for importing whole databases (so called "bulk import"). This allows streaming whole CSV-files instead of every single entry of it separately.
 
