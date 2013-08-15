@@ -1,3 +1,10 @@
+**Current ToDos:**
+
+1. finish specifications
+2. write tests
+3. use tests to improve code
+	* also add comments
+
 ## Description
 
 The AutoSuggestionServer provides a REST-Api such that users or other services can request search Strings. This is used to support users for entering search queries correctly.
