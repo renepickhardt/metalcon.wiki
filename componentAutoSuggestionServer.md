@@ -64,7 +64,8 @@ Image-Bytestream...
 ---------ASTP-boundary-----------
 ```
 
-The server expects a JSON file and an image. Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. In either case, creating a nameless item is forbidden. Also, it is always necessary to tell the server which index the new entry is supposed to be inserted into.
+The server expects HTTP-form in a multipart POST request. GET is not allowed. The image is optional (details below).
+Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. In either case, creating a nameless item is forbidden. Also, it is always necessary to tell the server which index the new entry is supposed to be inserted into.
 
 Status messages:
 * if everything succeded: "OK"
