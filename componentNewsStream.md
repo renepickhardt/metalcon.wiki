@@ -240,6 +240,7 @@ Please notice: The delete user request uses the basic parameter **user_id** in a
 
 **Status message**
 * "ok" if everything succeeded
+* "type invalid" if the delete type is invalid
 * "user identifier invalid" if there is no user with such identifier
 
 **Example**
