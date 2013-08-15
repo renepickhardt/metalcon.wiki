@@ -60,6 +60,15 @@ The other one is for importing whole databases (so called "bulk import"). This a
 
 There are three different types of create requests, therefore each create request has to define the type of the request. You can create users, add follow edges to users and create status updates.
 
+As status updates may contain files all create request have to be **multipart requests**.  
+Otherwise you will get a status message:
+```
+{
+    "statusMessage":"create requests have to be multipart requests",
+    "solution":"Please use a multipart form to execute your request."
+}
+```
+
 #### Create a user
 
 To create a user pass **"user"** as the type of the create request.
@@ -236,17 +245,9 @@ Please notice: The delete user request uses the basic parameter **user_id** in a
 **Example**
 ```
 HTTP/1.0 POST somedomain/stream/delete
-Content-type: multipart/form-data, boundary=AaB03x
+Content-type: application/x-www-form-urlencoded
 
---AaB03x
-content-disposition: form-data; name="type"
-
-user
---AaB03x
-content-disposition: form-data; name="user_id"
-
-12345
---AaB03x--
+type=user&user_id=12345
 ```
 
 #### Delete a follow edge
@@ -269,21 +270,9 @@ The deletion will remove this user from the social network of the user requestin
 **Example**
 ```
 HTTP/1.0 POST somedomain/stream/delete
-Content-type: multipart/form-data, boundary=AaB03x
+Content-type: application/x-www-form-urlencoded
 
---AaB03x
-content-disposition: form-data; name="user_id"
-
-12345
---AaB03x
-content-disposition: form-data; name="type"
-
-follow
---AaB03x
-content-disposition: form-data; name="followed_id"
-
-815
---AaB03x--
+user_id=12345&type=follow&followed_id=815
 ```
 
 #### Delete a status update
@@ -305,21 +294,9 @@ In addition you need to specify the identifier of the status update you want to 
 **Example**
 ```
 HTTP/1.0 POST somedomain/stream/delete
-Content-type: multipart/form-data, boundary=AaB03x
+Content-type: application/x-www-form-urlencoded
 
---AaB03x
-content-disposition: form-data; name="user_id"
-
-12345
---AaB03x
-content-disposition: form-data; name="type"
-
-status_update
---AaB03x
-content-disposition: form-data; name="status_update_id"
-
-12345678
---AaB03x--
+user_id=12345&type=status_update&status_update_id=12345678
 ```
 
 ## Features
