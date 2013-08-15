@@ -1,3 +1,13 @@
+## Progress
+
+* switch from exception handling and plain text to JSON response objects using test-driven development
+* refactor the code after this extensive change
+ * remove exceptions created to fullfil NSSP
+ * use the request object to instantiate commands
+* check given parameters another time when executing the command taken from the queue
+ * add the respond object to the request object
+* use a callback rater than the blocking queue solution to leave the servlet methods (doGet/doPost) when the command has been executed
+
 ## Description
 
 The NewsStreamServer provides a REST-Api such that users or other services can request news feeds. This is used to provide the users within the social network with information.
