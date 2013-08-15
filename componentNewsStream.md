@@ -47,7 +47,7 @@ These two lines together will compose a JSON object with the field "statusMessag
 In case multiple errors occurred only the first problem will be reported and the server will stop handling the request.  
 For example the response for an incomplete request with a missing number X will be
 ```
-{"statusMessage":"request incomplete: X is missing","solution":"Please provide the number X that must be greater than zero."}
+{"statusMessage":"request incomplete: parameter X is missing","solution":"Please provide the number X that must be greater than zero."}
 ```
 
 ### Create
