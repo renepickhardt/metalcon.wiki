@@ -1,12 +1,12 @@
 ## Progress
 
-* switch from exception handling and plain text to JSON response objects using test-driven development
+* switch from exception handling in create requests using test-driven development (read/delete already switched)
 * refactor the code after this extensive change
  * remove exceptions created to fullfil NSSP
  * use the request object to instantiate commands
 * check given parameters another time when executing the command taken from the queue
- * add the respond object to the request object
-* use a callback rater than the blocking queue solution to leave the servlet methods (doGet/doPost) when the command has been executed
+* check if all statements in NSSP are fullfilled
+* extract the form item list to a JAR with JavaDoc
 
 ## Description
 
