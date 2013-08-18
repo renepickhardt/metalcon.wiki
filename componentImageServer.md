@@ -14,3 +14,4 @@ This component provides images and is responsible for all related works like ana
 * http://highscalability.com/flickr-architecture and http://highscalability.com/blog/2012/6/20/ask-highscalability-how-do-i-organize-millions-of-images.html
 
 ## Responsible Developer
+* Christian
