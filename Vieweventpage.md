@@ -20,7 +20,8 @@
 * User can create a threat
 * new photos of the event
 * event data has changed
-* Stuff happening on bandpage (e.g. band uses shout to the crowd feature)?!?
+* Stuff happening on band page (e.g. band uses shout to the crowd feature)?!?
+
 ### for people subscribing to the feed:
 * friends (of friends) going
 * photos (after the event took place)
@@ -30,7 +31,7 @@
 * change data
 * upload picture / add comments (<-- exists in general)
 
-## how will this be realized (which componentns do we need)?
+## how will this be realized (which components do we need)?
 
 ## what will it look like?
 
