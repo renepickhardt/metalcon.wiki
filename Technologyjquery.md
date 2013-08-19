@@ -74,7 +74,10 @@ So our Ajax-request is in our autocompletion, it is the part where we define the
 * a standard autocomplete example in jQuery http://jqueryui.com/autocomplete/
 * autocompletions can work within a textbox: http://forum.jquery.com/topic/hashtag-and-mention-autocomplete
 
-### Loeading Components
+### Activity Stream
+* display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
+
+### Loading Components
 
 ### Event Bus
 
