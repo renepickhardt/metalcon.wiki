@@ -3,6 +3,9 @@ Here we're collecting all types of page views, metalcon will display to the user
 ## ViewList
 In the following list we try to classify the pages, whose view types are different from each other:
 
+* [[viewEventPage]]
+  * displays a listed overview about all existing events at metalcon
+
 * Account registering page
 * Home page (or rather) login page
   * displayed after log out
@@ -21,8 +24,6 @@ In the following list we try to classify the pages, whose view types are differe
      * forums about your favored bands
 * Personal message inbox page
 * Personal message outbox page
-* Event page
-  * displays a listed overview about all existing events at metalcon
 * Albums page
   * displays upcoming albums (optional already released albums) in general or by your favored bands
 * Participate page
