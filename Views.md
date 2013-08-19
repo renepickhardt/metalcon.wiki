@@ -5,15 +5,27 @@ In the following list we try to classify the pages, whose view types are differe
 
 * [[viewEventPage]]
   * displays a listed overview about all existing events at metalcon
+* [[viewProfilePage]]
+  * view own profile (logged in)
+  * view other profile (logged in)
+  * public view (logged out)
+* [[viewCityPage]]
+  * displays information from the city, you set to your place of residence
+* [[viewPersonalMailbox]]
+* [[viewBandPage]]
+* [[viewRecordPage]]
+* [[viewVenuePage]]
+* [[viewFuturePage]]
+  * displays upcoming records / events (optional already released albums) in general or by your favored
+* [[viewNewsFeed]]
+* create / edit content
+
 
 * Account registering page
 * Home page (or rather) login page
   * displayed after log out
 * Personalized home page
   * displayed after log in
-* Profile page
-* City page
-  * displays information from the city, you set to your place of residence
 * Friends list page
 * Photo galleries page
 * Forum main page
@@ -22,10 +34,6 @@ In the following list we try to classify the pages, whose view types are differe
      * forums about cities around your region
      * forums about venues
      * forums about your favored bands
-* Personal message inbox page
-* Personal message outbox page
-* Albums page
-  * displays upcoming albums (optional already released albums) in general or by your favored bands
 * Participate page
   * supporting metalcon e.g. with entering bands, venues, albums, events or different options
 * Account setting page
