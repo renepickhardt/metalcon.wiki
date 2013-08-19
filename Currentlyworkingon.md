@@ -37,6 +37,7 @@
 ## Marcel
 ### working on
 * creating [[views]]
+* finishing Codecademy course in Ruby
 * gathering feedback and wishes from the metal community
 * holding contact to the community
 
