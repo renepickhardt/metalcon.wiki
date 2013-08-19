@@ -38,27 +38,28 @@
 * none
 
 ### Other's profile (inherits all aspects from 'profile's public view')
-* viewShowSimilarities
-* viewShowGallery
-* viewShowFriends
-* viewShowDiscussion
-* (viewShowVenues)
-* (viewShowEvents)
-* viewNewShoutboxEntry
-* viewShowPlaylist
-* (viewShowActivities)
+* [[viewShowSimilarities]]
+* [[viewShowGallery]]
+* [[viewShowFriends]]
+* [[viewShowDiscussion]]
+* ([[viewShowVenues]])
+* ([[viewShowEvents]])
+* [[viewNewShoutboxEntry]]
+* [[viewShowPlaylist]]
+* ([[viewShowActivities]])
 
 ### Own profile (inherits all aspects from 'other's profile')
-* viewChangingAvatar
-* viewChangingProfileData (opportunity to change general and personal data)
-* viewCreateGallery
-* viewEditBands (opportunity to add or delete favored bands)
-* viewEditAlbums (opportunity to add or delete bought albums)
-* viewCreatePlaylist
+* [[viewChangingAvatar]]
+* [[viewChangingProfileData]] (change general and personal data)
+* [[viewCreateGallery]] (add, edit or delete galleries)
+* [[viewEditBands]] (add or delete favored bands)
+* [[viewEditAlbums]] (add or delete bought albums)
+* [[viewEditPlaylist]] (add, edit or delete the single list)
+* [[ViewCommentShoutbox]] (add a comment below other user's post in your own shout box)
 
 ## how will this be realized (which components do we need)?
 
 ## what will it look like?
 
 ## Future features:
-* Visitor counter (available on own profile page)
+* Visitor counter (available for the own profile page)
