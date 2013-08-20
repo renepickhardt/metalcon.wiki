@@ -6,10 +6,9 @@ Metalcon will consist of the following components which will run as stand alone 
 * [[componentAutoSuggestionServer]] (Christian)
 * [[componentNewsStream]] (sebastian)
 * [[componentSearch]] (Lukas)
-* [[componentLikeButton]] (Patrik)
+* [[componentLikeButton]] and [[componentRecommender]] (exploring Mahout)(Patrik)
 
 ## next
-* [[componentRecommender]] (exploring Mahout)
 * [[componentCityGuide]] (exploring Indices and requirements)
 * [[componentImageServer]] (just use some open source CDN? There seems to be almost no appropriate solution)
 * [[componentMusicServer]] (research potential technologies / requirements)
