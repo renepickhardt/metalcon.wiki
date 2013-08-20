@@ -36,11 +36,10 @@
 
 ## Marcel
 ### working on
-* creating [[views]]
-* finishing Codecademy course in Ruby
-* gathering feedback and wishes from the metal community
-* holding contact to the community
-* editing the development-team profile photos
+* Creating [[views]]
+* Gathering feedback and wishes from the metalcon community
+* Holding contact to the community
+* Editing the development-team profile photos in Adobe Photoshop
 
 ### Future work
 
