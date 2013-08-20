@@ -1,7 +1,7 @@
 * Back to Overview? --> [[Views]]
 
 ## What should be accomplished on the profile page?
-* profile's public view (displayed for non-registered user)
+* Profile's public view (displayed for non-registered user)
   * Header (user's nickname)
   * Profile picture
   * Friends list
@@ -20,8 +20,8 @@
   * Appealed events
      * Display all events or maximized number of events? (sub view for showing all events?)
   * Shout box 
-  * user's favorite play list (e.g. ~100 tracks)
-    * separate view page if play list >10 tracks (?)
+  * User's favorite play list (e.g. ~100 tracks)
+    * Separate view page if play list >10 tracks (?)
   * User's last activities (e.g. using 'like button' anywhere on metalcon)
     * How much content will be displayed? (sub view for showing more activities?)
 * Own profile (inherits all aspects from 'other's profile')
@@ -30,23 +30,23 @@
   * Creating a personal favorite play list (e.g. ~100 tracks)
 
 ## Interaction with news feed
-* adding friends to list
-* new 'shout to your crowd' entry
-* updating personal data
-* new favored band
-* new bought album
-* new photo gallery
-* new activities in any discussions
-* new favored venue
-* attending an event
-* user comment your entry in his shout box
-* new/ changes in user's play list
-* new activities (e.g. like button)
+* Adding friends to list
+* New 'shout to your crowd' entry
+* Updating personal data
+* New favored band
+* New bought album
+* New photo gallery
+* New activities in any discussions
+* New favored venue
+* Attending an event
+* User comment your entry in his shout box
+* New/ changes in user's play list
+* New activities (e.g. like button)
 
-## which sub views exist
+## Which sub views exist
 
-* profile's public view (displayed for non-registered user)
-  * none
+* Profile's public view (displayed for non-registered user)
+  * None
 * Other's profile (inherits all aspects from 'profile's public view')
   * [[viewShowAvatar]]
   * [[viewShowFriends]]
@@ -72,9 +72,9 @@
   * [[viewNewShoutboxEntry]] (add a entry in your own shout box)
   * [[viewNewShoutboxComment]] (add a comment below other user's post in your own shout box)
 
-## how will this be realized (which components do we need)?
+## How will this be realized (which components do we need)?
 
-## what will it look like?
+## What will it look like?
 
 ## Future features:
 * Visitor counter (available for the own profile page)
