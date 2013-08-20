@@ -1,6 +1,6 @@
-## What should be accomplished on the profile page?
 * Back to Overview? --> [[Views]]
 
+## What should be accomplished on the profile page?
 * profile's public view (displayed for non-registered user)
   * Header (user's nickname)
   * Profile picture
