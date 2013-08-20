@@ -47,10 +47,13 @@
 ### working on
 * understanding HBase and Zookeeper
 * [[Componentlikebutton]]
+* [[technologyHadoop]]
+* benchmarking Hadoop with some heavy load
 * defining the metalcon architecture
 * dissemination via visionhack.de
 
 ### Future work
+* setup [[componentMahout]]
 * pen-testing, fuzzing
 * authentication
 
