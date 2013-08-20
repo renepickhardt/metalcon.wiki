@@ -78,7 +78,6 @@ Status messages:
 * "Weight is not a valid number. Weight may only be a not-negative integer." if weight was specified in another way than a valid integer.
 * "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
-* "No name given. A suggest item always needs a name. Please enter a name for your item." if the request did not include a name.
 * "Missing index name. Using default index." in case the index name was not specified
 * "No image inserted" if for any reason there was no image inserted to the database.
 
