@@ -16,15 +16,15 @@
 * Receiving a message
 * Sending a message
 
-### while not have opened mailbox page
+### While not have opened mailbox page
 * Notification of received (unread) messages
 * User was added to a group conversation
 
 ## Which sub views exist
-* [[ViewGroupConversation]]
-* [[ViewStartConversation]]
-* [[ViewAddFileInMailbox]]
-* ([[ViewMailboxSettings]])
+* [[viewGroupConversation]]
+* [[viewStartConversation]]
+* [[viewAddFileInMailbox]]
+* ([[viewMailboxSettings]])
 
 ## How will this be realized (which components do we need)?
 
