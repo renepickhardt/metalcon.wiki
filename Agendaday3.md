@@ -4,7 +4,7 @@
 * [[Marcel]]
 * [[Patrik]]
 * [[Sebastian]]
-* [[Lukas]]
+* [[Tobias]]
 
 ## What did we achieve? 
 * [[componentAutoSuggestionServer]]
