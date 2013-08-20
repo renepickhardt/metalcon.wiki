@@ -80,6 +80,7 @@ Status messages:
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
 * "No name given. A suggest item always needs a name. Please enter a name for your item." if the request did not include a name.
 * "Missing index name. Using default index." in case the index name was not specified
+* "No image inserted" if for any reason there was no image inserted to the database.
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed.
 Adding images which do not meet the requirements set in the config file is also forbidden. The request will still be accepted in this case but without the image.
@@ -106,8 +107,7 @@ It is a JSON-file, which has the message type as key and its message as value. A
 Example:
 
 ```
-{"Warning:suggestionKey":"Suggestion key not given",
-"term":"test"}
+{"Warning:suggestionKey":"Suggestion key not given","term":"test"}
 ```
 
 It is possible that multiple warnings occur.  
