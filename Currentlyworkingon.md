@@ -40,6 +40,7 @@
 * finishing Codecademy course in Ruby
 * gathering feedback and wishes from the metal community
 * holding contact to the community
+* editing the development-team profile photos
 
 ### Future work
 
