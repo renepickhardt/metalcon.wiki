@@ -1,4 +1,5 @@
 ## What should be accomplished on the profile page?
+* Back to Overview? --> [[Views]]
 
 * profile's public view (displayed for non-registered user)
   * Header (user's nickname)
@@ -51,11 +52,11 @@
   * [[viewShowFriends]]
   * [[viewShowGallery]]
   * [[viewShowDiscussion]]
-  * ( [[viewShowVenues]] )
-  * ( [[viewShowEvents]] )
+  * ([[viewShowVenues]])
+  * ([[viewShowEvents]])
   * [[viewNewShoutboxEntry]]
   * [[viewShowPlaylist]]
-  * ( [[viewShowActivities]] )
+  * ([[viewShowActivities]])
 * Own profile
   * [[viewEditAvatar]]
   * [[viewEditFriends]]
@@ -67,7 +68,7 @@
   * [[viewEditVenues]]
   * [[viewEditEvents]]
   * [[viewEditPlaylist]] (add, edit or delete the single list)
-  * ( [[viewShowActivities]] )
+  * ([[viewShowActivities]])
   * [[viewNewShoutboxEntry]] (add a entry in your own shout box)
   * [[viewNewShoutboxComment]] (add a comment below other user's post in your own shout box)
 
