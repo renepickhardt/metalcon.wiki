@@ -73,7 +73,7 @@ Set `JAVA_HOME` in `/path/to/techStackSearch/hadoop-0.20.205/conf/hadoop-env.sh`
 
     export JAVA_HOME=/usr/lib/jvm/java-7-openjdk
 
-Go to `/path/to/techStackSearch/hadoop-0.20.205/conf` and set the following configuration:
+Go to `/path/to/techStackSearch/hadoop-0.20.205/conf` and set the following configuration (Make sure to not use `~` (tilde) in any configuration files, replace it with `/home/yourusername`):
 
 *core-site.xml*:
 
