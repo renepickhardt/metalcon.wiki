@@ -1,9 +1,5 @@
 ## Progress
 
-* switch from exception handling in create requests using test-driven development (read/delete already switched)
-* refactor the code after this extensive change
- * remove exceptions created to fullfil NSSP
- * use the request object to instantiate commands
 * check given parameters another time when executing the command taken from the queue
 * check if all statements in NSSP are fullfilled
 * extract the form item list to a JAR with JavaDoc
