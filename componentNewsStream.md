@@ -319,5 +319,6 @@ user_id=12345&type=status_update&status_update_id=12345678
 
 ### Investigation for future technologies
 * [[technologyTitan]] looks very promising.
+
 ## Responsible Developer
 Sebastian
