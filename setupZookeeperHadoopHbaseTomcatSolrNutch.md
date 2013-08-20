@@ -140,6 +140,8 @@ Format a new distributed filesystem:
     $ cd /path/to/techStackSearch/hadoop-0.20.205/bin
     $ ./hadoop namenode -format
 
+**Attention:** If you format an existing namenode, you will be asked, if you are sure to override. Answer with captial **Y** or **N**. Otherwise formatting will fail.
+
 Start the Hadoop daemons:
 
     $ ./start-dfs.sh
