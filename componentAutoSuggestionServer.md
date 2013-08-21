@@ -1,8 +1,6 @@
 **Current ToDos:**
 
 1. finish specifications
-    * seperate Status messages between errors and warnings
-        * warnings when process may continue, else error
 2. write tests
 3. use tests to improve code
     * also add comments
@@ -69,20 +67,24 @@ Image-Bytestream...
 The server expects HTTP-form in a multipart POST request. GET is not allowed. The image is optional (details below).
 Depending on the index the data are inserted in, either a unique key and an arbitrary name are expected or if there are no keys, a unique name is needed. In either case, creating a nameless item is forbidden. Also, it is always necessary to tell the server which index the new entry is supposed to be inserted into.
 
-Status messages:
+**Status messages:**
 * if everything succeded: "OK"
-* "HTTP Content-Type is not multipart. The requests need to be multipart/mixed, which needs to include one "multipart/form-data" for the parameters and optionally "image/jpeg" if the entry should contain an image.
+
+**Warnings:**
 * "Image file size too big. The maximal size is X" if the image file size is greater than the set limit. X is replaced with the value from the config file.
 * "Image geometry too big, the maximum scales are width=X and height=Y" if the image hight or width are greater than the set pixel size. X and Y are replaced by the values set in the config file!
 * "wrong image type. This server only supports JPEG." if the image is not delivered in JPEG-encoding
+* "Missing index name. Using default index." in case the index name was not specified
+* "No image inserted" if for any reason there was no image inserted to the database.
+* "No key given" if no key is specified
+
+**Errors:**
+* "HTTP Content-Type is not multipart. The requests need to be multipart/mixed, which needs to include one "multipart/form-data" for the parameters and optionally "image/jpeg" if the entry should contain an image.
 * "No search term given. A suggest item always needs a term. Please enter a search term for your item." if the request is missing its term
 * "Weight not specified. Every entry needs to have a weight. Please speicify a weight for the suggestion." if there is no weight given.
 * "Weight is not a valid number. Weight may only be a not-negative integer." if weight was specified in another way than a valid integer.
 * "key duplicate. It is not allowed to have the same key twice in an index." if the key already exists
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
-* "Missing index name. Using default index." in case the index name was not specified
-* "No image inserted" if for any reason there was no image inserted to the database.
-* "No key given" if no key is specified
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed.
 Adding images which do not meet the requirements set in the config file is also forbidden. The request will still be accepted in this case but without the image.
