@@ -18,12 +18,10 @@
 
 ## Lukas
 ### Currently working on
-* Setting up Nutch for near production crawl.
-* Reading Solr Book.
-* working on [[componentSearch]]
-  * defining requirements for search
-  * working on backend and frontend
-  * defining our rest-api
+* Working on [[componentSearch]]
+  * Understanding requirements of search.
+  * Designing REST-API for our requirements.
+  * Implementing API as a Java-Servlet.
 
 ### Tasks
 * [[componentSearch]]
