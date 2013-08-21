@@ -59,3 +59,7 @@ Currently I favor *Dismax Query Parser* because it's probably easier to implemen
 ## Open Questions
 
 Solr supports a feature called *MoreLikeThis* which can return all documents similiar to another one. This is different from fuzzy searching. Note: I don't know where we would use this quire yet, but it seems interesting.
+
+## Links
+
+* [[http://www.solrtutorial.com]]: Seems like a good Solr-tutorial for people without zero prior knowledge.
