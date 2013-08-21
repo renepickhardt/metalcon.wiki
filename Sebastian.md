@@ -8,7 +8,7 @@ still working on components news stream server: get it ready for release 1.0
 * finally managed to buy my GamesCom tickets
 * created my developer page
 
-### Day (21.08.13)
+### Evening (21.08.13)
 
 * try to get "mvn test" running
 * open [Rene will help at lunch]
