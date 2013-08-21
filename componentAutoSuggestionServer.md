@@ -53,15 +53,28 @@ Two ways to create data entries. One is for single entries (or rather small numb
 ```
 HTTP/1.0 POST somedomain/autosuggest/insert
 Accept: text/x-json
-Content-type: multipart/mixed
+Content-type: multipart/form-data, boundary=ASTP-boundary
 
----------ASTP-boundary---------
-Content-Type: multipart/form-data
-term=SEARCHTERM&key=KEY&indexName=INDEX&weight=WEIGHT
----------ASTP-boundary---------
-Content-Type: image/jpeg
+--ASTP-boundary
+content-disposition: form-data; name="term"
+
+SEARCHTERM
+--ASTP-boundary
+content-disposition: form-data; name="key"
+
+KEY
+--ASTP-boundary
+content-disposition: form-data; name="indexName"
+
+INDEX
+--ASTP-boundary
+content-disposition: form-data; name="weight"
+
+WEIGHT
+--ASTP-boundary
+content-disposition: form-data; name="image" filename="FILENAME"
 Image-Bytestream...
----------ASTP-boundary-----------
+--ASTP-boundary--
 ```
 
 The server expects HTTP-form in a multipart POST request. GET is not allowed. The image is optional (details below).
