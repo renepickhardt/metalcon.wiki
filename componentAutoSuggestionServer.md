@@ -1,9 +1,11 @@
 **Current ToDos:**
 
 1. finish specifications
+    * seperate Status messages between errors and warnings
+        * warnings when process may continue, else error
 2. write tests
 3. use tests to improve code
-	* also add comments
+    * also add comments
 
 ## Description
 
@@ -80,6 +82,7 @@ Status messages:
 * "name duplicate. Indexes without keys don't allow the same name to exist twice." if the name already exists and duplicates are not allowed 
 * "Missing index name. Using default index." in case the index name was not specified
 * "No image inserted" if for any reason there was no image inserted to the database.
+* "No key given" if no key is specified
 
 If an error happens, the data is rejected. Creating incomplete entries is not allowed.
 Adding images which do not meet the requirements set in the config file is also forbidden. The request will still be accepted in this case but without the image.
