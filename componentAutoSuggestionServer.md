@@ -107,12 +107,25 @@ Alternatively, if there is no image to transmit for an entry, the request is the
 ```
 HTTP/1.0 POST somedomain/autosuggest/insert
 Accept: text/x-json
-Content-type: multipart/mixed
+Content-type: multipart/form-data, boundary=ASTP-boundary
 
----------ASTP-boundary---------
-Content-Type: multipart/form-data
-term=SEARCHTERM&key=KEY&indexName=INDEX&weight=WEIGHT
----------ASTP-boundary-----------
+--ASTP-boundary
+content-disposition: form-data; name="term"
+
+SEARCHTERM
+--ASTP-boundary
+content-disposition: form-data; name="key"
+
+KEY
+--ASTP-boundary
+content-disposition: form-data; name="indexName"
+
+INDEX
+--ASTP-boundary
+content-disposition: form-data; name="weight"
+
+WEIGHT
+--ASTP-boundary--
 ```
 
 Everything else this does is similar to the first create call.
