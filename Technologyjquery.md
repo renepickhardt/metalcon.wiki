@@ -139,15 +139,26 @@ jQuery.fn.buzzReader = function(options){
 ```
 
 The script has the following structure. It basically starts at the end with `jQuery.fn.buzzReader = function(options){...}` In this part we define how we can use the final widget in our html source code. This code checks if the given options are empty and writes the renderTo part of the options to this, which in that part refers to JQuery. After that we instantiate a new Object of our BuzzReader Class.
-In our html part, we can call our widget now with ```$(function(){
-
-	$("#buzz .reader").buzzReader({
-		user	: "nettutsblog",
-		items	: 3
+In our html part, we can call our widget now with: 
+```
+$(function(){
+	$("#metalcon .reader").buzzReader({
+		user	: "sampleUser",
+		items	: 5
 	});
-});```
-
-
+});
+```
+Next step is our constructor for our object. It gets called when we make a "new" instance of our object.
+```
+var BuzzReader = function(options){
+    var url = "http://141.26.71.115:8080/Graphity-Server-0.1/read?user_id=79097&poster_id=79097&num_items=15&own_updates=1";
+	jQuery.extend(this,options || {});
+	if(this.renderTo === "") throw "The 'renderTo' property is required";
+        if(this.url === "")this.url = url;
+	this.read();
+};
+```
+We give our Object a hard coded URL for now from which he takes his JSON data later. Then we have some error handeling if renderTo or url weren't set before but its not used at the moment. THe more important part is that the constructor calls `this.read();` when he is created.
 ### Activity Stream
 * display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
 
