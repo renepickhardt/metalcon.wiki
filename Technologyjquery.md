@@ -74,6 +74,70 @@ So our Ajax-request is in our autocompletion, it is the part where we define the
 * a standard autocomplete example in jQuery http://jqueryui.com/autocomplete/
 * autocompletions can work within a textbox: http://forum.jquery.com/topic/hashtag-and-mention-autocomplete
 
+###Newsfeed Widget
+
+We tried to get a newsfeed widget tutorial to work with a JSON input instead of a xml: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/
+
+The widget was a bit hard to understand, thanks to some weird code that seemed to do nothing at all. Thanks to Rene we streamlined it down to its core and now I try to explain a bit more in detail how it works. First of all, here is our complete js code we need for the widget to work:
+
+```
+var BuzzReader = function(options){
+    //var url = "http://localhost:8080/Graphity-Server-0.0.1-SNAPSHOT/read?user_id=1&poster_id=1&num_items=15&own_updates=0";
+    var url = "https://api.flattr.com/rest/v2/users/voxpelli/things.as";
+	jQuery.extend(this,options || {});
+	
+	if(this.user === "") throw "The 'user' property is required";
+	if(this.renderTo === "") throw "The 'renderTo' property is required";
+	
+        if(this.url === "")this.url = url;
+	
+	this.read();
+};
+
+BuzzReader.prototype = {
+	renderTo: "",
+	user	: "",
+	url		: "",
+	items	: 10,
+	
+	render	: function(element){
+		var html = [];
+		html.push("<ul>");
+		for(var i = 0; i < this.items && i < this.data.length;i++){
+
+			html.push("<li><strong><a href=\""+this.data[i].object.id+"\">"+this.data[i].published+"</a></strong><br><span>"+this.data[i].actor.displayName+": "+this.data[i].title+"</span></li>");
+		}
+		html.push("</ul>");
+		
+		this.el.append(html.join(""));
+	},
+	
+	read	: function(){
+		this.el = jQuery(this.renderTo);
+		this.el.append("<div class=\"buzz-loading\"></div>");
+		jQuery.ajax({
+			url		: this.url,
+			context	: this, // GIVE ME FUCKING CONTEXT SO "THIS" IS WHAT I (<- ME RENE PICKHARDT) expect it to be!
+		    success	: this.parse,
+		});
+	},
+	
+	parse	: function(json_data){
+		this.el.empty();
+		this.data = json_data.items;
+		this.render(this.renderTo);
+	} 
+};
+
+jQuery.fn.buzzReader = function(options){
+	return this.each(function(){
+		var opts = options || {};
+		opts.renderTo = this;
+		new BuzzReader(opts);
+	});
+};
+```
+
 ### Activity Stream
 * display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
 
