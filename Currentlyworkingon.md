@@ -1,5 +1,14 @@
+## got to personal pages of the team:
+* [[Christian]]
+* [[Lukas]]
+* [[Marcel]]
+* [[Patrik]]
+* [[Sebastian]]
+* [[Tobias]]
+
 ## Christian
 ### working on
+* [[Christian]]
 * Understanding Maven / Tomcat / Git
 * Documenting Maven / Tomcat [[technologyMavenTomcatSetup]]
 * AutosuggestServer
@@ -18,6 +27,7 @@
 
 ## Lukas
 ### Currently working on
+* [[Lukas]]
 * Working on [[componentSearch]]
   * Reworking requirements on wiki
   * Understanding requirements of search.
@@ -36,6 +46,7 @@
 
 ## Marcel
 ### working on
+* [[Marcel]]
 * Creating [[views]]
 * Gathering feedback and wishes from the metalcon community
 * Holding contact to the community
@@ -45,6 +56,7 @@
 
 ## Patrik
 ### working on
+* [[Patrik]]
 * understanding HBase and Zookeeper
 * [[Componentlikebutton]]
 * [[technologyHadoop]]
@@ -70,6 +82,7 @@
 
 ## Sebastian
 ### working on
+* [[Sebastian]]
 * Graphity [[componentNewsStream]]
 * creating junit tests for graphity
 * benchmark graphity vs. pump.io
@@ -84,6 +97,7 @@
 
 ## Tobias
 ### working on
+* [[Tobias]]
 * exploring [[technologyJavaScript]] (especially [[Technologyjquery]])
 * exploring open street maps and open layers api [[technologyOpenLayers]]
 * building snippets of javascript frond end code (auto complete, ui-elements, maps,...)
