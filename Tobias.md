@@ -12,3 +12,10 @@
 * Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
 ### Future Work
 * 
+
+Current Tutorials:
+* http://zhapu-road.appspot.com/?p=11001
+* http://coding.smashingmagazine.com/2009/08/01/what-you-need-to-know-about-javascript-scope/
+* http://www.youtube.com/watch?v=6ZBMCWYl4Xk
+* http://javascriptplayground.com/blog/2012/04/javascript-variable-scope-this/
+* http://www.quirksmode.org/js/this.html
