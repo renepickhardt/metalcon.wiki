@@ -25,3 +25,7 @@ Download Mahout `0.8` from http://mirror.synyx.de/apache/mahout/
 ## Configuration
 
 ## Examples
+
+### Data set
+
+Use Movielens data sets available at http://www.grouplens.org/node/73 
