@@ -16,7 +16,7 @@ Create a new directory, download these files and extract them. We will call this
 * [ZooKeeper](http://zookeeper.apache.org/releases.html): `ZooKeeper 3.4.5` in this tutorial.
 * [Hadoop](http://archive.apache.org/dist/hadoop/core/): `Hadoop 0.20.204` in this tutorial. Make sure to grab a binary releasae.
 * [HBase](http://archive.apache.org/dist/hbase/). `HBase 0.90.4` in this tutorial.
-* [Solr](http://lucene.apache.org/solr/downloads.html): `Solr 4.3.1` in this tutorial.
+* [Solr](http://lucene.apache.org/solr/downloads.html): `Solr 4.3.1` in this tutorial. (`Solr 4.4.0` should be installable aswell with the steps described in this tutorial).
 * [Nutch](http://nutch.apache.org/downloads.html): `Nutch 2.2.1` in this tutorial.
 
 Be careful, only certain versions of these programs work together! As of the time of this writing `Nutch 2.2.1` is the most recent stable release, it requires `Solr 4.3.1` and `HBase 0.90.4`, which itself only seems to work with `Hadoop 0.20.204`.
