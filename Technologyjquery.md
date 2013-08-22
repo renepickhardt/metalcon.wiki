@@ -138,6 +138,16 @@ jQuery.fn.buzzReader = function(options){
 };
 ```
 
+The script has the following structure. It basically starts at the end with `jQuery.fn.buzzReader = function(options){...}` In this part we define how we can use the final widget in our html source code. This code checks if the given options are empty and writes the renderTo part of the options to this, which in that part refers to JQuery. After that we instantiate a new Object of our BuzzReader Class.
+In our html part, we can call our widget now with ```$(function(){
+
+	$("#buzz .reader").buzzReader({
+		user	: "nettutsblog",
+		items	: 3
+	});
+});```
+
+
 ### Activity Stream
 * display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
 
