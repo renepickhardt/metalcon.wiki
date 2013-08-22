@@ -14,7 +14,9 @@ Search is realized internally with [[Technologysolr]].
 
 Have a look at this UI mockup to get a basic understanding of requirements for the search component.
 
-![UI mockup for search](mockupSearch.png)
+![UI mockup for search](mockups/search.png)
+
+[Download Pencil Document](mockups/search.ep) | [Download SVG](mockups/search.svg) | [Download PNG](mockups/search.png)
 
 * **Search**: Users need to be able to find search information relevant to their search query. Results must be *precise* (percentage of relevant documents returned) and *recall* (percentage of relevant sites returned out of all relevant sites in the system) should be big. Users should be able formulate complicated search queries (e.g. use AND/OR search, disallow certain phrases, etc.).
 * **Spellchecking**: User entered queries should be spellchecked. If it is likely that the user misspelled his query, one alternative should be displayed.
