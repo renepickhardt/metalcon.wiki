@@ -23,7 +23,10 @@ alter to following representation `userid,itemid,rating`
 
 ### Links
 http://www.ibm.com/developerworks/java/library/j-mahout/
+
 http://girlincomputerscience.blogspot.de/2010/11/apache-mahout.html
+
+[Itembased Collaborative Filtering](https://cwiki.apache.org/confluence/display/MAHOUT/Itembased+Collaborative+Filtering)
 
 ## current objectives
 
