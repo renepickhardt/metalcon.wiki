@@ -19,9 +19,11 @@
 ## Lukas
 ### Currently working on
 * Working on [[componentSearch]]
+  * Reworking requirements on wiki
   * Understanding requirements of search.
   * Designing REST-API for our requirements.
   * Implementing API as a Java-Servlet.
+* Documenting what I have learned about Solr.
 
 ### Tasks
 * [[componentSearch]]
