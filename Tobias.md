@@ -1,3 +1,11 @@
+### Currently Working on
+* Trying to get a newsfeed widget to work, still in the process of understanding AJAX request handling and the data stream
+  * http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/
+* Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
+
+### Future Work
+* 
+
 ### Past work
 * Finished Codeacademy course on Javascript to get more familiar with Javascript syntax
   * http://www.codecademy.com/courses/getting-started-v2/0/1?curriculum_id=506324b3a7dffd00020bf661
@@ -6,12 +14,6 @@
 * Completed a small widget to display the autocompletion from our own server using JSON input
   * http://codeblogging.net/blogs/1/15/
 
-### Currently Working on
-* Trying to get a newsfeed widget to work, still in the process of understanding AJAX request handling and the data stream
-  * http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/
-* Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
-### Future Work
-* 
 
 Current Tutorials:
 * http://zhapu-road.appspot.com/?p=11001
