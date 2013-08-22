@@ -217,6 +217,14 @@ You can consult [[technologyHBase]] for troubleshooting, especially if you have 
 
 You can stop HBase again with `./stop-hbase.sh`.
 
+**ATTENTION:** Often `./stop-hbase.sh` will fail to stop HBase. If this happens consider editing of `stop-hbase.sh`
+
+    while kill -0 `cat $pid` > /dev/null 2>&1; do
+
+becomes
+
+    while kill -9 `cat $pid` > /dev/null 2>&1; do
+
 * [HBase run modes: Standalone and Distributed](http://hbase.apache.org/book/standalone_dist.html)
 
 ## Tomcat
