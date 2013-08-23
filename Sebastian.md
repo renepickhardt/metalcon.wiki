@@ -12,7 +12,7 @@ prepare to start with new components (APIs only, at first)
 
 ### Evening (23.08.13)
 
-* design ~2 APIs 
+* design ~2 APIs together with [Christian](Christian)
 
 ## Future work
 
