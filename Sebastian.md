@@ -1,23 +1,21 @@
 ## Currently
-still working on components news stream server: get it ready for release 1.0
+still working on components news stream server: get it ready for release 1.0  
+prepare to start with new components (APIs only, at first)
 
-### Morning (21.08.13)
+### Morning (23.08.13)
 
-* created and tested the installation script for the server
-* were not able to identify 2 failures in "mvn test" not occurring in Eclipse
-* finally managed to buy my GamesCom tickets
-* created my developer page
+* header access control editable by config
+* extend install script by maven commands
+* publish utility JAR file to public repository/set up an own maven server; publish JavaDoc
+* switch respository for Graphity + evaluation
+* show API video
 
-### Evening (21.08.13)
+### Evening (23.08.13)
 
-* try to get "mvn test" running
-* open [Rene will help at lunch]
-* (maybe start with the next component: messaging)
+* design ~2 APIs 
 
 ## Future work
 
-* put the FormItemList in a separate project and git branch
-* set up a Maven repository for the utilities our development team produces
 * solve open bugs for the news stream server
 
 ## What I've done
