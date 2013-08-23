@@ -16,11 +16,21 @@ Solr's basic unit of information is a *document*. Documents are composed of *fie
 
 Need to restart tomcat after every change to configuration files.
 
+### solr.xml
+
+This file exists once at the Solr root. Historically it was used to defined Solr cores. However as of recent releases Solr detects core itself by searching for `core.properties` files under its `SOLR_HOME` directory.
+
 ### solrconfig.xml
 
-requestHandlers set up functionally accessible via http
-  requestHandler "/select" default search parameters can be set and forced.
-searchComponents can configure specific aspects of search
+This file exists for every Solr core.
+
+`<requestHandlers />` set up functionally accessible via HTTP. For example `<solrurl>/admin` (the admin web interface) is a request handler. Another one would be `<solrurl>/search` (the URL we use for getting search results from Solr).
+  * In the SearchRequestHandler you can set or force certain default values for searching.
+  * I plan to use 2 SearchRequestHandlers for Metalcon:
+    * `/select`: A RequestHandler with settings close to default just printing debug information, for manual use and trying stuff out.
+    * `/search`: The RequestHandler for our searchServer. Most options we are interested in using are set here. This means the searchServer will expect some settings to be set (for example highlighting acitvated). This setup should help use make changes without recompiling and keep code more straighforward.
+
+`<searchComponents />` can configure specific aspects of search.
 
 ### schema.xml
 
