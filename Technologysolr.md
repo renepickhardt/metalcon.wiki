@@ -5,14 +5,24 @@ See [[setupZookeeperHadoopHbaseTomcatSolrNutch]] for an advanced setup.
 
 ## Documentation
 
-Starting from release `4.4.0` there will be a *Solr Reference Guide* for every minor release. We are currently using `4.3.1`. But it should be helpful anyway.
+Starting from release `4.4.0` there will be a *Solr Reference Guide* for every minor release. But it should be helpful anyway.
 * [Apache Solr 4.4.0 Reference Guide](http://mirror.serversupportforum.de/apache/lucene/solr/ref-guide/apache-solr-ref-guide-4.4.pdf)
 
 ## Overview
 
 Solr's basic unit of information is a *document*. Documents are composed of *fields*. Each field has a *field type* which defines what kind of data a field can contain. It also tells Solr how to interpret the field and how it can be queried. [Solr Ref Guide: Overview of Documents, Fields and Schema Design].
 
-## schema.xml
+## Configuration files
+
+Need to restart tomcat after every change to configuration files.
+
+### solrconfig.xml
+
+requestHandlers set up functionally accessible via http
+  requestHandler "/select" default search parameters can be set and forced.
+searchComponents can configure specific aspects of search
+
+### schema.xml
 
 This is the basic structure of a Solr `schema.xml` file [Solr Ref Guide: Putting the Pieces Together]:
 
@@ -29,7 +39,7 @@ A schema starts of by defining a set of custom types to be used for a field. Eac
 
 After that a definition of all fields of the schema follow. A field definition consist of a name, a type, and attributes specific for that field. For each field you can specify if you want to index that field (check for its content when searching) and if you want to store it (make its content retrievable).
 
-## Nutch's "Solr schema.xml"
+### Nutch's "Solr schema.xml"
 
 | Field   | Type         | Description |
 | ------- | ------------ | ----------- |
@@ -51,14 +61,66 @@ Debug information can be appended to a query by adding `&debugQuery=on` to the r
 Solr can parse Queries with multiple QueryParsers:
 
 * **Dismax Query Parser**: Features a query syntax similar to the one Google uses. Is relatively simple and highly fault tolerant. It is designed, to make it possible to forward user queries directly to Solr.
+* **eDismax Query Parser**: Like Dismax but with some extended functionality.
 * **Standard Query Parser**: A query syntax enabling more complicated and precise queries. However user input would have to be escaped/parsed heavily to be forwarded to Solr.
 
 Currently I favor *Dismax Query Parser* because it's probably easier to implement. An implementation of *Standard Query Parse* would most likely result in trying to emulate Dismax' syntax, but not reaching its quality.
 
+Interesting/relevant parameters for search.
+
+| Parameter          | Describtion |
+| ------------------ | ----------- |
+| q                  | Seach query term. |
+| omitHeaders        | Omits response header, which probably not needed for production. |
+| echoParams         | Controls what params are echoed in the response, can probably set this to "none" for production. |
+| defType            | Query parser: standard, dismax, edismax. |
+| fl                 | Which fields from Solr schema to return. |
+| rows               | Number of search results returned. |
+| hl                 | Highlighting of query terms. |
+| hl.fl              | Which fields to highlight. |
+| hl.simple.pre/post | Controls wrapping code around highlighted parts. |
+| hl.snippets        | Count of snippets. |
+| hl.mergeContinous  | Merge continous snippets. |
+
+## reindex
+
+After some operations documentation tells advised you to "reindex" your data. Reindexing is no special Solr functionallity. What is meant, is to restart Solr, clear all data, and refeed all data into Solr as you did before. More information: [[http://wiki.apache.org/solr/HowToReindex]]
 
 ## Open Questions
 
 Solr supports a feature called *MoreLikeThis* which can return all documents similiar to another one. This is different from fuzzy searching. Note: I don't know where we would use this quire yet, but it seems interesting.
+
+It is not possible to truncate the content of fields returned from Solr. This might turn out to be a huge bottleneck since Nutch puts the whole content of pages into the Solr index. So the whole content of each page is returned for every page returned for a search by Solr. A possible solution to this is mark fields in Solr schema as index-only and make them non readable. But this would require us to use our own datastore and do all highlighting by ourselves.
+
+## What we need to find out / research
+
+How does solrCloud / clustering work? We want to do this with an existing ZooKeeper instance. We do not want Solr managing our Zookeeper.
+
+* How does *stemming* work in Solr. More precisely how can we use these configuration files?
+  * `stopwords.txt`
+  * `protwords.txt`
+  * `synonyms.txt`
+
+How does highlighting on stemmed words work? For example "bands" stemm to "band", and we query for "band", what is highlighted?)
+[[http://wiki.apache.org/solr/HighlightingParameters]]
+  * Solr currently doesn't highlight inside words. For example if we query for "kill", the word "killzone" will be matched, but it wont be highlighted, not even parts of it.
+  * Probably look at `<searchComponent name="highlight" />` in `solrconfig.xml`.
+
+How does Spellchecking / Query Suggesting work?
+[[http://wiki.apache.org/solr/SpellCheckComponent]]
+
+How can we insert data into Solr?
+
+How do we efficiently rank our search results from Solr?
+  * Rank by document score.
+  * Rank by query matching.
+  * Score from Nutch or from Solr?
+
+## To-do before release
+
+* Check all settings in `solrconfig.xml`.
+  * Lucene optimzation settings in `<indexConfig/>`.
+  * Query cache optimzation settings in `<query/>`.
 
 ## Links
 
