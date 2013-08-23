@@ -28,12 +28,14 @@
 ## Lukas
 ### Currently working on
 * [[Lukas]]
-* Working on [[componentSearch]]
-  * Reworking requirements on wiki
-  * Understanding requirements of search.
+* Todo for [[componentSearch]]
+  * Designing `schema.xml` for metalcon intern data.
+  * Finding a datastore and learning how to access it for metalcon intern data.
+  * Zipping metalcon intern and extern data.
+  * Implementing query Spellchecking / Suggesting.
+  * Implementing faceting.
   * Designing REST-API for our requirements.
   * Implementing API as a Java-Servlet.
-* Documenting what I have learned about Solr.
 
 ### Tasks
 * [[componentSearch]]
