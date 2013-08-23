@@ -12,6 +12,8 @@ Starting from release `4.4.0` there will be a *Solr Reference Guide* for every m
 
 Solr's basic unit of information is a *document*. Documents are composed of *fields*. Each field has a *field type* which defines what kind of data a field can contain. It also tells Solr how to interpret the field and how it can be queried. [Solr Ref Guide: Overview of Documents, Fields and Schema Design].
 
+Multiple cores let you have a single Solr instance with separate configurations and indexes, with their own config and schema for very different applications, but still have the convenience of unified administration.
+
 ## Configuration files
 
 Need to restart tomcat after every change to configuration files.
