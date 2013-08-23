@@ -46,30 +46,69 @@ Have a look at this UI mockup to get a basic understanding of requirements for t
 * **Graph Search**: Facebook nowadays offers the possibility to search for friends who like and do ... We want something like graph search, but due to its complexity most likely we wont have this in 1.0.
 * **Personalization**: It should be possible for a user to full text search the content that he has created and it should also be possible for him to get results from his interests ranked higher.
 
-## Facets
+## Example Queries
 
-A list of facets we want in Metalcon search:
+Query for
+* Specific Persons: `Lukas`
+* Persons my friends know
+* Persons that share my taste in music
+* Persons by stuff they write on their profile
+* Specific Bands: `Ensiferum`
+* Bands my friends like
+* Bands similar to Bands I like
+* Records: `From Afar`
+* Records I own
+* Records from Bands I like but do not own
+* Records my Friends own
+* Specific Songs: `Deathbringer from the Sky`
+* Songs by lyrics
+* Specific Venues: `Druckluftkammer`
+* Specific Events: `Metalfest`
+* Events / Venues that my friends visit
+* Events close to another Event
+* Events playing similar music like another Event
+* Events playing music I like
+* Events / Venues in radius around a point (my current location).
+* Events in a Venue
+* new Venues
+* Websites: `Metal.de`
+* Websites related to a specific topic
+* Genres: `Melodic Death Metal`
+* Genres I listen to a lot
+* Genres my friends listen to a lot
+* Stuff happening on a date: `23.8.` (different date formats)
+* Specific Reviews
+* Reviews for music I listen to
+* User Forums / Groups
+* Past User Posts
+* Past Private Messages
+* Metalcon functionality: `Hilfe`, `Nachrichten`
+* User settings
+* Merch from a specific band
+* ...
 
-* Person
-* Band
-* Record
-* Song (MP3)
-* Venue
-* Event
-* Website (extern from crawler)
+A list of facets and semantic information we could display for it.
 
-## Semantic Information
+| Facet      | Semantic information |
+| ---------- | -------------------- |
+| *          | Thumbnail, Number of people who like this, Number of friends who like this, friends *close* to you in social graph who like this) |
+| Person     | Common Friends, Number of friends, Favorite Music, Age, Location |
+| Genres     | Popular Bands |
+| Band       | Discography, Current Label, Genres, Short Bio, Popular Songs |
+| Records    | Band, Songs, Release Date, User Rating |
+| Song       | Band, Record, User Rating |
+| Venue      | Upcoming Events, Past Events, User Rating |
+| Event      | Venue, Date, Number of people participating |
+| User Posts | Date, Author, Content |
+| Website    | Link, Content, Language |
 
-For each search result item, depending on what kind of facet category is detected, semantic information relative to the item should be displayed:
+Do we want the user to control result sorting on criteria other then relevancy? These options might differ on facets:
 
-| facet   | semantic information |
-| ------- | -------------------- |
-| Person  | Common Friends |
-| Band    | Discography, Current Label, Short Bio, Popular Songs |
-| Records | Band, Songs, Release Date |
-| Song    | Band, Record |
-| Venue   | Upcoming Events |
-| Event   | Venue, Date |
+| Facet | Sorting |
+| ----- | ------- |
+| Person | Number of common friends |
+| Song  | Length  |
+| Events / Venues | Distance to my location |
 
 ## Open Questions
 
