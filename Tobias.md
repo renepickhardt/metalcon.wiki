@@ -2,6 +2,9 @@
 * Trying to get a newsfeed widget to work, still in the process of understanding AJAX request handling and the data stream
   * http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/
 * Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
+* Adding a button that sends an AJAX request to get a new server update
+  * Possible Solutions:
+     - When user clicks button, we have a loading icon and when server sends its ok that he received data then we render the data he is sending to the server directly in our newsfeed box
 
 ### Future Work
 * 
