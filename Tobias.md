@@ -7,7 +7,12 @@
      - When user clicks button, we have a loading icon and when server sends its ok that he received data then we render the data he is sending to the server directly in our newsfeed box
 
 ### Future Work
-* 
+* animations with jQuery: http://www.w3schools.com/jquery/jquery_slide.asp (and many more examples from this page)
+* responsive design with bootstrap. look at examples at the bottom of the following link and resize the browser window: http://getbootstrap.com/getting-started/
+* make the news stream client to things:
+  * responsive design in its size
+  * animate creation of new content
+  * define a clear API for the build javascript methods
 
 ### Past work
 * Finished Codeacademy course on Javascript to get more familiar with Javascript syntax
