@@ -1,5 +1,28 @@
 ## notes
 
+
+## current objectives
+
++ get in touch with current java development style
+    + build/deployment
++ make familiar with [HBase](technologyHBase) and [Hadoop](technologyHadoop)
+    + find and document performance tweaks
+    + benchmarking
++ get [Mahout](technologyMahout) integrated using HBase as data store
+    + figuring out if it's either better to controll mahout via POJO or invoking via bash
+        + understanding the mahout bash script
+    + do some number crunching based on the wikipedia dataset
+        + writing simple data integration
+        + (sharded) file output
+
+
+
+## future objectives
++ define likebutton protocol
++ implement data queries
++ ...
++ define security tests
+
 ### mahout
 
 example Data set
@@ -27,21 +50,3 @@ http://www.ibm.com/developerworks/java/library/j-mahout/
 http://girlincomputerscience.blogspot.de/2010/11/apache-mahout.html
 
 [Itembased Collaborative Filtering](https://cwiki.apache.org/confluence/display/MAHOUT/Itembased+Collaborative+Filtering)
-
-## current objectives
-
-+ get in touch with current java development style
-    + build/deployment
-+ make familiar with [HBase](technologyHBase) and [Hadoop](technologyHadoop)
-    + find and document performance tweaks
-    + benchmarking
-+ get [Mahout](technologyMahout) integrated using HBase as data store
-
-
-
-## future objectives
-+ define likebutton protocol
-+ implement data queries
-+ ...
-+ define security tests
-
