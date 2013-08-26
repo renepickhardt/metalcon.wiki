@@ -11,7 +11,7 @@ prepare to start with new components (APIs only, at first)
 ### Evening (26.08.13) - TODO
 
 * show API video
-* refactor Graphity to solve (invalid parameters bug)[https://github.com/renepickhardt/metalcon/issues/5] and make it exportable to a JAR file having one API (used via HTTP/JAR)
+* refactor Graphity to solve [invalid parameters bug](https://github.com/renepickhardt/metalcon/issues/5) and make it exportable to a JAR file having one API (used via HTTP/JAR)
 
 ## Future work
 
