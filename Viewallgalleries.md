@@ -9,6 +9,7 @@
     * One row, each gallery shown with one thumbnail
   * Own galleries
     * Displays all galleries, user ever created
+    * (!) automatically generated gallery including photos, user's linked by friends
 
 ## Interaction with news feed 
 * New galleries/ uploads by friends (in page displayed)
