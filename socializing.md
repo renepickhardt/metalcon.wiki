@@ -3,6 +3,10 @@ Don't hesitate to fill in some proposals!
 # Next socialising event
 Tue, 27th Aug - 19pm
 
+##Proposal
++ watching _The social network_
++ i could bring some microwave popcorn
+
 **activity:** pending
 
 **venue:** pending
