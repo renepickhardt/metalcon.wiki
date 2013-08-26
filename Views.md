@@ -18,7 +18,7 @@ In the following list we try to classify the pages, whose view types are differe
 * [[viewFuturePage]]
   * displays upcoming records / events (optional already released albums) in general or by your favored
 * [[viewNewsFeed]]
-* create / edit content
+  * create / edit content
 * [[viewCreateAccount]]
 * [[viewLogin]]
   * displayed after log out
