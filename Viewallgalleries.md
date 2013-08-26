@@ -3,12 +3,12 @@
 ## What should be accomplished here?
 * Header
 * Different galleries
-  * recommended by metalcon
-    * one row, each gallery shown with one thumbnail
-  * last uploads by friends
-    * one row, each gallery shown with one thumbnail
-  * own galleries
-    * displays all galleries, user ever created
+  * Recommended by metalcon
+    * One row, each gallery shown with one thumbnail
+  * Last uploads by friends
+    * One row, each gallery shown with one thumbnail
+  * Own galleries
+    * Displays all galleries, user ever created
 
 ## Interaction with news feed 
 * New galleries/ uploads by friends (in page displayed)
@@ -16,10 +16,10 @@
 
 ## Which sub views exist
 * [[viewEditGallery]]
-  * delete, add or edit text from different photos in one gallery
-  * add a new gallery and upload photos to user's profile
+  * Delete, add or edit text from different photos in one gallery
+  * Add a new gallery and upload photos to user's profile
 * [[viewShowGallery]]
-  * shows recommended or friend's complete gallery
+  * Shows recommended or friend's complete gallery
 
 ## How will this be realized (which components do we need)?
 
