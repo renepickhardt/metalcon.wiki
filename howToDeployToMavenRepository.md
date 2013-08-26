@@ -31,7 +31,7 @@ Secondly you have to make a few changed to the pom file to match the pattern bel
   <modelVersion>4.0.0</modelVersion>
   <groupId>de.metalcon.utils</groupId>
   <artifactId>form-item-list</artifactId>
-  <version>1.0</version>
+  <version>1.0.0-SNAPSHOT</version>
   <packaging>jar</packaging>
   
   <name>FormItemList</name>
@@ -120,7 +120,7 @@ Root group id is "de.metalcon" but you may use a sub-package, e.g. "de.metalcon.
 Use a new unique artifact id matching to the project!
 
 ### version
-Insert the project version here. Determines the repository you will deploy to.
+Insert the project version here. Version **must** end with "-SNAPSHOT".
 
 ### name and description
 Type in the project's name and a short description.
