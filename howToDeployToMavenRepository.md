@@ -138,6 +138,9 @@ Developer's real name
 **email**  
 E-Mail-Address, e.g. from university
 
+### Push changes
+Now commit and push your changes to github.
+
 ## Settings.xml
 In addition you have to change your Maven settings to deploy to the Sonatype repositories.
 Run
