@@ -34,4 +34,4 @@ In the following list we try to classify the pages, whose view types are differe
 * [[viewAllCities]]
   * available for non-registered user
   * displays a alphabetical sorted List of German cities
-  * each listed city has an own city guide page [[viewCity]]
+  * each listed city has an own city guide page [[viewCityPage]]
