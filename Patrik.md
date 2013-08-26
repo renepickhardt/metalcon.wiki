@@ -5,6 +5,7 @@
 
 + get in touch with current java development style
     + build/deployment
+    + TDD
 + make familiar with [HBase](technologyHBase) and [Hadoop](technologyHadoop)
     + find and document performance tweaks
     + benchmarking
@@ -14,6 +15,9 @@
     + do some number crunching based on the wikipedia dataset
         + writing simple data integration
         + (sharded) file output
+        + get data into hadoop and read by recommender engine
+        + perhaps writing the results back to hadoop or eventually into hbase
+
 
 
 
