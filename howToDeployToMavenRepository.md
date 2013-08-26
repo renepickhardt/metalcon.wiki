@@ -1,4 +1,6 @@
-To deploy to our Maven repository at Sonatype.org you need to follow some simple steps mentioned at  https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
+To deploy to our Maven repository at Sonatype.org you need to follow some simple steps mentioned at
+
+https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
 
 This is a summary to spare you reading the document.  
 **Note***: The summary assumes that you are using Ubuntu 12.04+.  If you are not consider to read the document instead.
@@ -14,7 +16,7 @@ You may use your GHRKO identifier as username.
 Run
 `svn --version`
 to check if Subversion is installed yet.  
-If it is not install it via
+If it is not install it via  
 `sudo apt-get install subversion`
 
 ## Pom.xml
@@ -122,13 +124,13 @@ Secondly you have to make a few changed to the pom file to match the pattern bel
 Root group id is "de.metalcon" but you may use a sub-package, e.g. "de.metalcon.utils" for utility projects.
 
 ### artifactId
-Use a new unique artifact id matching to the project!
+Use a new unique artifact id matching to the component!
 
 ### version
-Insert the project version here. Version **must** end with "-SNAPSHOT".
+Insert the artifact version here. Version **must** end with "-SNAPSHOT".
 
 ### name and description
-Type in the project's name and a short description.
+Type in the component's name and a short description.
 
 ### Developer
 Add the developers contributed to the project.
