@@ -178,7 +178,7 @@ Insert the login data of the JIRA account you created in the first step.
 
 ## Deploy
 You may now deploy to our Maven repository.  
-To deploy snapshots run
+To deploy snapshots run  
 `mvn clean deploy`
 
 To deploy releases run
@@ -187,6 +187,7 @@ mvn release:clean
 mvn release:prepare
 mvn release:perform
 ```
+Do not worry if Maven asks for your github login data.
 
 ## Release
 To release your artifact visit https://oss.sonatype.org/ and login.
