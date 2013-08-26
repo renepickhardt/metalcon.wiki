@@ -1,9 +1,24 @@
-To deploy to our Maven repository at Sonatype.org you need to follow some simple steps mentioned at https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
+To deploy to our Maven repository at Sonatype.org you need to follow some simple steps mentioned at  https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
 
-This HowTo is a summary to spare you reading the document.
+This is a summary to spare you reading the document.  
+**Note***: The summary assumes that you are using Ubuntu 12.04+.  If you are not consider to read the document instead.
 
-## pom.xml
-At first you have to make a few changed to the pom file to match the pattern below.
+## Requirements
+At first you need to prepare an account and your computer.
+
+### Create a JIRA account
+Browse to https://issues.sonatype.org/ and sign up.  
+You may use your GHRKO identifier as username.
+
+### Subversion
+Run
+`svn --version`
+to check if Subversion is installed yet.  
+If it is not install it via
+`sudo apt-get install subversion`
+
+## Pom.xml
+Secondly you have to make a few changed to the pom file to match the pattern below.
 
 ```
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -123,4 +138,55 @@ Developer's real name
 **email**  
 E-Mail-Address, e.g. from university
 
-## settings.xml
+## Settings.xml
+In addition you have to change your Maven settings to deploy to the Sonatype repositories.
+Run
+`cp $M2_HOME/conf/settings.xml ~/.m2/`
+on the command line to copy the global settings into your user settings directory.
+
+Then append the Sonatype servers to the servers-tag in the settings.xml:
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" 
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
+  ...
+  <servers>
+    <server>
+      <id>sonatype-nexus-snapshots</id>
+      <username>xxx</username>
+      <password>xxx</password>
+    </server>
+    <server>
+      <id>sonatype-nexus-staging</id>
+      <username>xxx</username>
+      <password>xxx</password>
+    </server>
+  </servers>
+</settings>
+```
+
+### username and password
+Insert the login data of the JIRA account you created in the first step.
+
+## Deploy
+You may now deploy to our Maven repository.  
+To deploy snapshots run
+`mvn clean deploy`
+
+To deploy releases run
+```
+mvn release:clean
+mvn release:prepare
+mvn release:perform
+```
+
+## Release
+To release your artifact visit https://oss.sonatype.org/ and login.
+Click at "Staging repositories", select your repository and click "Close".
+
+After the repository is closed do a manual test before you finally release it.
+Right click at the closed repository and choose "Download".
+
+When this is done choose the repository and click either "Drop" or "Release" depending on your results.
+
+Our repositories will get synchronized to the Central Maven Repository roughly every 2 hours.
