@@ -98,16 +98,21 @@ Secondly you have to make a few changed to the pom file to match the pattern bel
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
-		<artifactId>maven-source-plugin</artifactId>
-		<executions>
-		  <execution>
-		    <id>attach-sources</id>
-			<goals>
-			  <goal>jar</goal>
-			</goals>
-		  </execution>
-		</executions>
-	  </plugin>
+        <artifactId>maven-source-plugin</artifactId>
+	<executions>
+          <execution>
+	    <id>attach-sources</id>
+	    <goals>
+	      <goal>jar</goal>
+	    </goals>
+	  </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-release-plugin</artifactId>
+        <version>2.2.1</version>
+      </plugin>
     </plugins>
   </build>
 </project>
