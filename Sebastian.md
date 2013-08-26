@@ -2,17 +2,16 @@
 still working on components news stream server: get it ready for release 1.0  
 prepare to start with new components (APIs only, at first)
 
-### Morning (23.08.13)
+### Morning (26.08.13) - DONE
 
-* header access control editable by config
-* extend install script by maven commands
-* publish utility JAR file to public repository/set up an own maven server; publish JavaDoc
-* switch respository for Graphity + evaluation
+* figured out how to deploy to our Maven repository
+* staged form item list (release)
+* created a guide how to deploy to our Maven repository
+
+### Evening (26.08.13) - TODO
+
 * show API video
-
-### Evening (23.08.13)
-
-* design ~2 APIs together with [Christian](Christian)
+* refactor Graphity to solve (invalid parameters bug)[https://github.com/renepickhardt/metalcon/issues/5] and make it exportable to a JAR file having one API (used via HTTP/JAR)
 
 ## Future work
 
@@ -28,6 +27,7 @@ prepare to start with new components (APIs only, at first)
  * architecture improved (request/respond in each graph command)
  * several coding style improvements
 * created the FormItemList extracting form items from multipart requests
+* deployed the FormItemList to our Maven repository and requested central Maven repository synchronization
 
 ### Skills and technologies available/earned
 
