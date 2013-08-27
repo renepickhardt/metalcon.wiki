@@ -2,6 +2,17 @@
 
 * [[componentSearch]]
 
+## ToDo
+* Finding and documenting requirements for [[componentSearch]]
+* Designing REST-API for search requirements.
+* Designing Solr `schema.xml` for metalcon intern data.
+* Learning how to create additional (Solr/Lucene) search indices on the fly, testing how performant this is.
+* Finding a datastore and learning how to access it for metalcon intern data.
+* Implementing API as a Java-Servlet.
+* Implementing query Spellchecking / Suggesting.
+* Implementing faceting.
+* Developing a ranking algorithm for sorting search results.
+
 ## Stuff I've done so far
 
 * Installing [[technologyZooKeeper]] + [[technologyHadoop]] + [[technologyHBase]].
