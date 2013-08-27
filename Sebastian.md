@@ -2,16 +2,15 @@
 still working on components news stream server: get it ready for release 1.0  
 prepare to start with new components (APIs only, at first)
 
-### Morning (26.08.13) - DONE
+### Morning (27.08.13) - DONE
 
-* figured out how to deploy to our Maven repository
-* staged form item list (release)
-* created a guide how to deploy to our Maven repository
+* configured Ubuntu on laptop rather than VM
+* created image server project using git flow
+* installed and started Graphity on Tobi's machine
 
-### Evening (26.08.13) - TODO
+### Evening (27.08.13) - TODO
 
-* show API video
-* refactor Graphity to solve [invalid parameters bug](https://github.com/renepickhardt/metalcon/issues/5) and make it exportable to a JAR file having one API (used via HTTP/JAR)
+* create API specification for image server with Christian
 
 ## Future work
 
