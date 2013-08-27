@@ -7,15 +7,15 @@
 * [[Tobias]]
 
 ## Christian
-### working on
+### currently working on
 * [[Christian]]
-* Understanding Maven / Tomcat / Git
-* Documenting Maven / Tomcat [[technologyMavenTomcatSetup]]
 * AutosuggestServer
 * Specify a protocol and API for the [Autosuggest Server](https://github.com/renepickhardt/metalcon/wiki/componentAutoSuggestionServer)
 * write an import script for the auto complete server
 * create tests for the autocomplete server
-* make it release ready
+    * make it release ready
+        * almost done
+* Specify requirements for the [image Server] (https://github.com/renepickhardt/metalcon/wiki/componentImageServer)
 
 ### Future work
 * Define Requirements and Features of Autosuggest Server
