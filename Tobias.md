@@ -5,6 +5,7 @@
 * Adding a button that sends an AJAX request to get a new server update
   * Possible Solutions:
      - When user clicks button, we have a loading icon and when server sends its ok that he received data then we render the data he is sending to the server directly in our newsfeed box
+* Getting familiar with bootstrap
 
 ### Future Work
 * animations with jQuery: http://www.w3schools.com/jquery/jquery_slide.asp (and many more examples from this page)
