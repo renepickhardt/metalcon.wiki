@@ -169,6 +169,7 @@ $(function(){
 		items	: 5
 	});
 });
+That means render the data you get in your ("metal .reader") DOM object, with the parameters user and items.
 ```
 Next step is our constructor for our object. It gets called when we make a "new" instance of our object.
 ```
@@ -190,7 +191,24 @@ jQuery.ajax({
 		    success	: this.parse,  //when you are done with the ajax, call the parse function of my object
 		}); //End AJAX call
 ```
-
+The parsing part that follows is relatively simple. We use our element we defined before as our ("metal .reader") DOM object and first of all clear it with `this.el.empty();` This means our loading giv we had displayed before disappears since our ajax call was successfull. Since we have a function with our data requested from the server, we need to save it to use it later. And last we call our render function, again to be rendered to our DOM object `("metal .reader")`
+```
+render	: function(element){
+		var html = [];
+		var that = this;
+		html.push("<ul id=\"newsstream\">");
+		if (typeof this.data != 'undefined'){
+			for(var i = 0; i < this.items && i < this.data.length;i++){
+				var temp_date = that.createDate(this.data[i].published);
+				html.push("<li><strong><a href=\""+this.data[i].object.id+"\">"+that.format(temp_date)+"</a></strong><br><span>"+this.data[i].actor.id+": "+this.data[i].object.message+"</span></li>");
+			} //End for
+		}//End if
+		html.push("</ul>");
+		this.el.append(html.join(""));
+	}, //End render function
+```
+In the render part we create one long line of html code that we send to our form in the end. We start by creating an <ul> element and write as many <li> as we want to display in our widget. All in the form <li>date user message </li>. After we are done with that, we close the </ul> we started before, and join all our strings together with join, since we wrote our entries in a array before.
+The last part is just to format our data in a more readable way.
 ### Activity Stream
 * display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
 
