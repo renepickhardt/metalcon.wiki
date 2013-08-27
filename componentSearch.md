@@ -194,6 +194,7 @@ Explanation of fields:
 
 ### API Open Questions
 
+* Image ID?
 * Images for suggested queries?
 * How are the facets returned sorted?
     * Fixed sorting order for facets (alphabetic, importance of facets)?
