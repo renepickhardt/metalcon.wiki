@@ -207,7 +207,7 @@ render	: function(element){
 		this.el.append(html.join(""));
 	}, //End render function
 ```
-In the render part we create one long line of html code that we send to our form in the end. We start by creating an <ul> element and write as many <li> as we want to display in our widget. All in the form <li>date user message </li>. After we are done with that, we close the </ul> we started before, and join all our strings together with join, since we wrote our entries in a array before.
+In the render part we create one long line of html code that we send to our form in the end. We start by creating an `<ul>` element and write as many `<li>` as we want to display in our widget. All in the form `<li>`date user message `</li>`. After we are done with that, we close the `</ul>` we started before, and join all our strings together with join, since we wrote our entries in a array before.
 The last part is just to format our data in a more readable way.
 ### Activity Stream
 * display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
