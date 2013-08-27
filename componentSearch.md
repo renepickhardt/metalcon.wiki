@@ -77,6 +77,7 @@ Query for
 * Genres I listen to a lot
 * Genres my friends listen to a lot
 * Stuff happening on a date: `23.8.` (different date formats)
+* Stuff happening on a relative date: `heute`, `morgen`, `dienstag`, `wochenende`
 * Specific Reviews
 * Reviews for music I listen to
 * User Forums / Groups
