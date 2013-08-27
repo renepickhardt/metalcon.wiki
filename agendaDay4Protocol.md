@@ -27,10 +27,8 @@
     * watched
     * extracted informations to Git-Wiki
 * Maven-repoistory
-    * requested
-        * granted
-    *tested
-        *works
+    * requested -> granted
+    * tested -> works
 
 **ToDo:**
 
