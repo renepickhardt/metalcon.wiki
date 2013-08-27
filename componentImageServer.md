@@ -27,19 +27,19 @@ The files will be stored with a semantic pattern and there will be directories f
 So the directory tree will look like:
 * bands
  * original
-  * metallica-id
+       * metallica-id
  * 300x300
-  * metallica-id
+       * metallica-id
 * users
- * original
-  * john-id
- * 150x150
-  * john-id
+   * original
+      * john-id
+   * 150x150
+      * john-id
 * venues
- * original
-  * rar-id
- * 600x200
-  * rar-id
+   * original
+      * rar-id
+   * 600x200
+      * rar-id
 
 In case a directory can get too large we think of sub directories within the entity folders and configuration files pointing to the last sub directory used and the number of files it includes.
 Each create request will store the image file, make changes to the configuration file and may create a new sub directory if the old one got too large.
