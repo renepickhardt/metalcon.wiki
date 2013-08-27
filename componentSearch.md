@@ -111,7 +111,97 @@ Do we want the user to control result sorting on criteria other then relevancy? 
 | Song  | Length  |
 | Events / Venues | Distance to my location |
 
-## Open Questions
+## API
+
+The API takes requests with GET-Parameters and returns a JSON-Response.
+
+### GET-Parameters:
+
+| Parameter Name | Type | Default| Description |
+| -------------- | ---- | ------ | ----------- |
+| query | String | | The query to search for. |
+| docid` | Doc-ID | | In case the user selected a entry from the autocomplete menu, a Document ID can be specified to increase search precision. |
+| page | Int | 0 | Search results are returned in batches of 10. This parameter controls which page to return. |
+| facet | Facet-ID | all | A facet to limit search results to. |
+| pers.user | User-ID | | Personalizes search results for this user. |
+
+### JSON-Response
+
+The response looks something like this. The response will not be pretty-printed like in this example, but rather a be truncated of all unnecessary characters.
+
+    {
+        "suggestedQueries": [
+            {
+                "query": "golf car",
+                "docid": 456,
+                "display": "<em>golf</em> car"
+            },
+            {
+                "query": "golf sea",
+                "docid": 567,
+                "display": "<em>golf</em> sea"
+            },
+            ...
+        ],
+        "facets": {
+            "all": {
+                "id": "all",
+                "num": 123
+            },
+            "band": {
+                "id": "band",
+                "num": 2
+            },
+            ...
+        },
+        "docs": [
+            {
+                "title": "Ensiferum",
+                "image": 23456789876543,
+                "facet": "band",
+                ...
+            },
+            {
+                "title": "Victory Songs",
+                "image": 1283481490342,
+                "facet": "album",
+                ...
+            },
+            ...
+        ]
+    }
+
+Explanation of fields:
+
+| Field name | Type | Description |
+| ---------- | ---- | ----------- |
+| suggestedQueries | Array | A list of alternative queries the user might which to search for. This includes spellcorrected user queries. |
+| suggestedQueries[].query | String | The search query to should be submitted to the searchServer if the users chooses to search for the query. |
+| suggestedQueries[].docid | Doc-ID | A document-id that is not displayed to the user to prevent ambiguity with different search queries. |
+| suggestedQueries[].display | String | The string to display to the user for the suggested query. This might not be the same as `suggestedQueries[].query`, for example because of highlighting. |
+| facets | Array | A list of all facets that contained search results for this query. The facet `all` is always returned, and it is a union of all facets. It is even returned if the search yielded no results. |
+| facets[].id | Facet-ID | An ID for the facet. |
+| facets[].num | Int | Number of documents the search results contained of this facet. |
+| docs | Array | A list of search results returned for the query. One item of this list is called a document. The list returns 10 documents at most, to request more results use the `page`-GET-Parameter. Number of pages available is always `facets.all.num mod 10`. |
+| docs[].title | String | The title of this search result document. |
+| docs[].image | Image-ID | A thumbnail for this document. |
+| docs[].facet | Facet-ID | The facet this document belongs to. |
+| docs[].&lt;other&gt; | ... | Many more attributes are returned for each document. But these are not the same for all documents but rather depending on the document's facet. See below table for possibilities. |
+
+| Facet | Document-Attributes | Description |
+| ----- | ------------------- | ----------- |
+| TODO  | TODO | TODO |
+
+### API Open Questions
+
+* Images for suggested queries?
+* How are the facets returned sorted?
+    * Fixed sorting order for facets (alphabetic, importance of facets)?
+    * Ordered on number of results?
+* Do we have documents that could be part of multiple facets?
+    * Does Solr/Lucene support this?
+
+## Search Open Questions
 
 * In order to display accompanying for search results (e.g. semantic information) we could put this information into Solr's database and have them returned with each search query. But it is probably going to be easier and more performant if we use our own datastore for this. What technology would be suitable here? A key/value store should suffice.
 * Not yet clear were language detection will happen. Solr definitly supports it, but I don't know of the performance implications. Language detection should be possible by nutch it's probably a better idea to feed the detected language into Solr.
