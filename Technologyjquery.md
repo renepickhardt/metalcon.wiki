@@ -181,7 +181,16 @@ var MetalconReader = function(options){
 }; //End constructor
 ```
 In this example we use a server that is located on the same computer as the script,therefore the localhost address. Then we have some error handeling if renderTo or user weren't set before but its not used at the moment. The more important part is that the constructor calls `this.read();` when he is created. This calls his own read method, in which our next step follows. In the read part it gets a bit more complicated.
-In read we call `this.el = jQuery(this.renderTo);` and `this.el.append("<div class=\"metal-loading\"></div>");`
+In read we call `this.el = jQuery(this.renderTo);` and `this.el.append("<div class=\"metal-loading\"></div>");` This basiclly means that we take the element that called our function in the first place, our `$("#metal .reader")` object in our html and render our data into that object. And as a first action of this we append a small giv that appears at the start when our widget loads. This gets removed as soon as our server provides data.
+After that we start a request to our server using AJAX.
+```
+jQuery.ajax({
+			url		: this.url,  //take the URL you got from the start
+			context	: this,   //use the object you had before instead of an JQuery object
+		    success	: this.parse,  //when you are done with the ajax, call the parse function of my object
+		}); //End AJAX call
+```
+
 ### Activity Stream
 * display an activity stream following the activitystrea.ms forma like our graphity can easily be built using jquer: http://net.tutsplus.com/tutorials/javascript-ajax/how-to-build-a-widget-to-display-your-buzzing/ (the example assumes google buzz as a data source and XML as a format instead of JSON but should be possible to fill the gaps)
 
