@@ -36,12 +36,15 @@ This leads to following requests:
 * give me the meta data for all images (maybe with filtering)
 
 ### Create
-To create an image you need to send the image binary to the image server.
+To create an image you need to send the binary data of a valid image file to the image server.
+Valid image files are encoded in JPG, PNG and GIF and have a file size lower than 5MB. (**do we need more/less?**)  
+**You will get an error notification if you pass an invalid file.**
+
 The server stores images using an unique identifier that has to be provided.  
 **You will get an error notification if you pass an identifier that is already used.**
 
-In addition the server will store meta data that is getting extracted from the image itself but that **can** be extended by passing additional information as JSON object.  
-**You will get an error notification if you pass additional meta data that is not a JSON object or the request does not contain all required fields.**
+In addition the server will store meta data that is getting extracted from the image itself but that **can** be extended by passing additional information as JSON object according to our meta data model below.  
+**You will get an error notification if you pass additional meta data that is not according to the model or the request does not contain all required fields.**
 
 The image server does support an **optional** cropping, but as this is a hard task to do fully automatically you need to provide four points to specify the image's new dimension. The cropping information has to be valid within the image's boundary.  
 **You will get an error notification if you pass cropping information that is invalid.**
@@ -63,25 +66,29 @@ You can delete an image by passing the image identifier.
 **You will get an error notification if there is no image with such identifier.**
 
 ### Metadata
-* timestamp of upload
-* numViews
+
+#### To be provided by user (Middleware)
 * rating
 * author
  * name
- * user identifier (optional)
+ * user identifier [optional]
  * timestamp of creation
 * uploader
- * name
  * user identifier
  * IP address
 * license
-* title (optional)
-* description (optional)
-* linked entities
+* title [optional]
+* description [optional]
+* linked entities [optional]
  * venue
  * band
- * user (image coordinates)
-* geo data
+ * user (image coordinates) [optional]
+* geo data passed by user, determined by IP address [optional]
+
+#### Determined at server side
+* timestamp of upload
+* number of views
+* geo data [if GPS tag available]
 
 ### Abuse reporting
 
