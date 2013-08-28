@@ -32,6 +32,22 @@ Independent from the method you choose you **may** specify the dimension of the 
 You can delete an image by passing the image identifier.  
 **You will get an error notification if there is no image with such identifier.**
 
+### Metadata
+* timestamp
+* numViews
+* rating
+* author
+* uploader
+(see wikicommon)
+* geo data
+* description
+* verlinkte entitäten
+ * venue
+ * band
+ * user (image coordinates)
+
+- TODO: report image abuse? album aggregation?
+
 ## Implementation details
 The server stores images in their original version at least. If the image was cropped we will store the cropped version and the cropping information in a database for retrievals.
 Each retrieval that provides an image size that is not existing yet will lead to a new image file having this dimension, as we assume the hard disk space wasted to be less expensive than the CPU time to compute the file to this dimension another time.  
