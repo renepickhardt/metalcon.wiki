@@ -24,6 +24,7 @@ You can read images at two different ways.
 At first you can read a single image by passing one image identifier. In this case the response will be a multi-part response including the image itself and the meta data as JSON object.  
 Secondly you can read a couple of image by passing a list including as many identifiers as you want. The response will be an archive file containing all the images requested then. This second retrieval method is proposed for thumbnails.  
 **You will get an error notification if there is no image for (one of) the identifier(s) passed.**
+
 Independent from the method you choose you **may** specify the dimension of the file(s) you want to retrieve. You can not request a size larger than the size of the original image. In case of a cropped image the cropping information will determine the maximum size.  
 **You will get an error notification if you pass an invalid identifier.**
 
