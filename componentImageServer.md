@@ -28,23 +28,31 @@ Secondly you can read a couple of image by passing a list including as many iden
 Independent from the method you choose you **may** specify the dimension of the file(s) you want to retrieve. You can not request a size larger than the size of the original image. In case of a cropped image the cropping information will determine the maximum size.  
 **You will get an error notification if you pass an invalid identifier.**
 
+**You will get an error notification if the image requested has been reported.**
+
 ### Delete
 You can delete an image by passing the image identifier.  
 **You will get an error notification if there is no image with such identifier.**
 
 ### Metadata
+
+#### public
 * timestamp
 * numViews
 * rating
-* author
-* uploader
-(see wikicommon)
+* author (see wikicommon)
+* uploader (see wikicommon)
+* license
 * geo data
 * description
-* verlinkte entitäten
+* linked entities
  * venue
  * band
  * user (image coordinates)
+
+#### private
+* uploader's IP address
+* reported
 
 - TODO: report image abuse? album aggregation?
 
