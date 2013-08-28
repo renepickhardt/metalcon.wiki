@@ -34,7 +34,7 @@ You can delete an image by passing the image identifier.
 
 ## Implementation details
 The server stores images in their original version at least. If the image was cropped we will store the cropped version and the cropping information in a database for retrievals.
-Each retrieval that provides an image size that is not existing yet will lead to a new image file having this dimension, as we assume the hard disk space wasted to be less expansive than the CPU time to compute the file to this dimension another time.  
+Each retrieval that provides an image size that is not existing yet will lead to a new image file having this dimension, as we assume the hard disk space wasted to be less expensive than the CPU time to compute the file to this dimension another time.  
 In case of a cropped image we will use the original file and the cropping information from the database to compute the new version.  
 The files will be stored with a semantic pattern and there will be directories for each size containing folders for the entities band, user, venue.
 
