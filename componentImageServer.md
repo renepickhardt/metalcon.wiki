@@ -8,13 +8,40 @@ This component provides images and is responsible for all related works like ana
 
 ## API specification
 
+Either the image server or any other component has to compute and/or store:
+* profile pictures (original)
+ * fan
+ * band
+ * venue
+* user pictures that **must** be in an album (original)
+ * sub albums?
+* different preview sizes
+ * profile page (thumbnail, medium preview)
+     * profile picture
+     * user pictures in albums
+ * news stream
+     * profile picture (thumbnail)
+     * content preview (medium preview)
+ * auto completion
+     * profile picture (small thumbnail)
+
+This leads to following requests:
+* give me image Z (original resolution)
+* give me an image Z in X x Y
+* give me an image Z with meta data
+* give me the meta data for image Z (**do we really need this?**)
+* give me multiple images in X x Y
+ * providing an image identifier list Z1..ZN
+ * providing an album identifier, a start index and the number of images to retrieve
+* give me the meta data for all images (maybe with filtering)
+
 ### Create
 To create an image you need to send the image binary to the image server.
 The server stores images using an unique identifier that has to be provided.  
 **You will get an error notification if you pass an identifier that is already used.**
 
 In addition the server will store meta data that is getting extracted from the image itself but that **can** be extended by passing additional information as JSON object.  
-**You will get an error notification if you pass additional meta data that is not a JSON object.**
+**You will get an error notification if you pass additional meta data that is not a JSON object or the request does not contain all required fields.**
 
 The image server does support an **optional** cropping, but as this is a hard task to do fully automatically you need to provide four points to specify the image's new dimension. The cropping information has to be valid within the image's boundary.  
 **You will get an error notification if you pass cropping information that is invalid.**
@@ -28,34 +55,49 @@ Secondly you can read a couple of image by passing a list including as many iden
 Independent from the method you choose you **may** specify the dimension of the file(s) you want to retrieve. You can not request a size larger than the size of the original image. In case of a cropped image the cropping information will determine the maximum size.  
 **You will get an error notification if you pass an invalid identifier.**
 
-**You will get an error notification if the image requested has been reported.**
+### Update
+You can not update an image but you can update the meta data.  
 
 ### Delete
 You can delete an image by passing the image identifier.  
 **You will get an error notification if there is no image with such identifier.**
 
 ### Metadata
-
-#### public
-* timestamp
+* timestamp of upload
 * numViews
 * rating
-* author (see wikicommon)
-* uploader (see wikicommon)
+* author
+ * name
+ * user identifier (optional)
+ * timestamp of creation
+* uploader
+ * name
+ * user identifier
+ * IP address
 * license
-* geo data
-* description
+* title (optional)
+* description (optional)
 * linked entities
  * venue
  * band
  * user (image coordinates)
+* geo data
 
-#### private
-* uploader's IP address
-* reported
+### Abuse reporting
 
+#### Create
+You can report the abusing of an image by passing the identifier of the user reporting, the identifier of the image and a reason.
 
-- TODO: report image abuse? album aggregation?
+#### Read
+You can retrieve a list containing the identifiers of all images reported.  
+You can also retrieve further report information for a reported image by passing its identifier.
+
+Report information does include:
+* number of reports
+* list with report entities
+ * timestamp of the report
+ * identifier of the user who reported
+ * reason
 
 ## Implementation details
 The server stores images in their original version at least. If the image was cropped we will store the cropped version and the cropping information in a database for retrievals.
