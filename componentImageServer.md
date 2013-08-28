@@ -54,6 +54,7 @@ You can delete an image by passing the image identifier.
 * uploader's IP address
 * reported
 
+
 - TODO: report image abuse? album aggregation?
 
 ## Implementation details
