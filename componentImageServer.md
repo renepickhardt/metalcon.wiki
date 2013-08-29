@@ -14,7 +14,8 @@ This leads to following requests:
 ### Create
 
 #### Image
-To create an image you need to either send the binary data of a valid image file to the image server or pass an URL to a picture somewhere on the internet. Valid image files are encoded in JPG, PNG, GIF or WEBP.
+To create an image you need to either send the binary data of a valid image file to the image server or pass an URL to a picture somewhere on the internet. Valid image files are encoded in any format ImageMagick supports such as JPG, PNG, GIF or WEBP.  
+http://www.imagemagick.com/www/formats.html
 
 The server stores images using an unique identifier and each image **must** be part of an album, so the identifiers of the image and the album have to be passed.
 
