@@ -84,7 +84,7 @@ You can delete an image by passing the image identifier.
 
 #### Album
 * title
-* description
+* description [optional]
 * owner identifier
 * list containing the identifiers of all images in the album
 
