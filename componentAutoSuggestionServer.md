@@ -1,9 +1,6 @@
 **Current ToDos:**
 
-1. finish specifications
-2. write tests
-3. use tests to improve code
-    * also add comments
+* Add a possibility to create new indices
 
 ## Description
 
