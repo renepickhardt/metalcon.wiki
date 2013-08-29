@@ -26,18 +26,18 @@ Either the image server or any other component has to compute and/or store:
      * profile picture (small thumbnail)
 
 This leads to following requests:
-* give me image Z (original resolution)
+* give me the original image Z
 * give me an image Z in X x Y
 * give me an image Z with meta data
-* give me the meta data for image Z (**do we really need this?**)
 * give me multiple images in X x Y
  * providing an image identifier list Z1..ZN
- * providing an album identifier, a start index and the number of images to retrieve
-* give me the meta data for all images (maybe with filtering)
+* give me all image identifiers within the album A
 
 ### Create
-To create an image you need to send the binary data of a valid image file to the image server.
-Valid image files are encoded in JPG, PNG and GIF and have a file size lower than 5MB. (**do we need more/less?**)  
+
+#### Image
+To create an image you need to either send the binary data of a valid image file to the image server or pass an URL to a picture somewhere on the internet.
+Valid image files are encoded in JPG, PNG, GIF or WEBP.
 **You will get an error notification if you pass an invalid file.**
 
 The server stores images using an unique identifier that has to be provided.  
@@ -49,6 +49,12 @@ In addition the server will store meta data that is getting extracted from the i
 The image server does support an **optional** cropping, but as this is a hard task to do fully automatically you need to provide four points to specify the image's new dimension. The cropping information has to be valid within the image's boundary.  
 **You will get an error notification if you pass cropping information that is invalid.**
 
+The server does rotate images automatically if you pass the rotation flag.
+
+#### Album
+To create an album you need to pass the album title.  
+The album will then be empty and images can be inserted separately.
+
 ### Read
 You can read images at two different ways.  
 At first you can read a single image by passing one image identifier. In this case the response will be a multi-part response including the image itself and the meta data as JSON object.  
@@ -59,7 +65,8 @@ Independent from the method you choose you **may** specify the dimension of the 
 **You will get an error notification if you pass an invalid identifier.**
 
 ### Update
-You can not update an image but you can update the meta data.  
+You can not update an image but you can update the meta data.
+e.g. linking entities  
 
 ### Delete
 You can delete an image by passing the image identifier.  
@@ -113,21 +120,15 @@ In case of a cropped image we will use the original file and the cropping inform
 The files will be stored with a semantic pattern and there will be directories for each size containing folders for the entities band, user, venue.
 
 So the directory tree will look like:
-* bands
- * original
-       * metallica-id
- * 300x300
-       * metallica-id
-* users
-   * original
-      * john-id
-   * 150x150
-      * john-id
-* venues
-   * original
-      * rar-id
-   * 600x200
-      * rar-id
+
+* hash(image-id)[0]
+ * hash(image-id)[1]
+     * 
+* originals
+ * year of upload
+     * day of upload
+        * hash(user-id)[0..n]
+           * user-id
 
 In case a directory can get too large we think of sub directories within the entity folders and configuration files pointing to the last sub directory used and the number of files it includes.
 Each create request will store the image file, make changes to the configuration file and may create a new sub directory if the old one got too large.
