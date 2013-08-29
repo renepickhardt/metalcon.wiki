@@ -8,65 +8,48 @@ This component provides images and is responsible for all related works like ana
 
 ## API specification
 
-Either the image server or any other component has to compute and/or store:
-* profile pictures (original)
- * fan
- * band
- * venue
-* user pictures that **must** be in an album (original)
- * sub albums?
-* different preview sizes
- * profile page (thumbnail, medium preview)
-     * profile picture
-     * user pictures in albums
- * news stream
-     * profile picture (thumbnail)
-     * content preview (medium preview)
- * auto completion
-     * profile picture (small thumbnail)
-
 This leads to following requests:
 * give me the original image Z
-* give me an image Z in X x Y
-* give me an image Z with meta data
-* give me multiple images in X x Y
- * providing an image identifier list Z1..ZN
-* give me all image identifiers within the album A
 
 ### Create
 
 #### Image
-To create an image you need to either send the binary data of a valid image file to the image server or pass an URL to a picture somewhere on the internet.
-Valid image files are encoded in JPG, PNG, GIF or WEBP.
-**You will get an error notification if you pass an invalid file.**
+To create an image you need to either send the binary data of a valid image file to the image server or pass an URL to a picture somewhere on the internet. Valid image files are encoded in JPG, PNG, GIF or WEBP.
 
-The server stores images using an unique identifier that has to be provided.  
-**You will get an error notification if you pass an identifier that is already used.**
+The server stores images using an unique identifier and each image **must** be part of an album, so the identifiers of the image and the album have to be passed.
 
 In addition the server will store meta data that is getting extracted from the image itself but that **can** be extended by passing additional information as JSON object according to our meta data model below.  
 **You will get an error notification if you pass additional meta data that is not according to the model or the request does not contain all required fields.**
 
-The image server does support an **optional** cropping, but as this is a hard task to do fully automatically you need to provide four points to specify the image's new dimension. The cropping information has to be valid within the image's boundary.  
-**You will get an error notification if you pass cropping information that is invalid.**
+The image server does support an **optional** cropping, but as this is a hard task to do fully automatically you need to provide four points to specify the image's new dimension. The cropping information has to be valid within the image's boundary.
 
-The server does rotate images automatically if you pass the rotation flag.
+The server rotates images automatically if you pass the rotation flag and a rotation is necessary according to the EXIF data.
+
+The first image of an album gets the album cover automatically.
 
 #### Album
-To create an album you need to pass the album title.  
+To create an album you need to pass the album title and may pass a description. In addition you need to pass the identifier of the user owning the album.   
 The album will then be empty and images can be inserted separately.
 
 ### Read
+
+#### Image
 You can read images at two different ways.  
 At first you can read a single image by passing one image identifier. In this case the response will be a multi-part response including the image itself and the meta data as JSON object.  
-Secondly you can read a couple of image by passing a list including as many identifiers as you want. The response will be an archive file containing all the images requested then. This second retrieval method is proposed for thumbnails.  
-**You will get an error notification if there is no image for (one of) the identifier(s) passed.**
+Secondly you can read a couple of image by passing a list including as many identifiers as you want. The response will be an archive file containing all the images requested then. This second retrieval method is proposed for thumbnails.
 
-Independent from the method you choose you **may** specify the dimension of the file(s) you want to retrieve. You can not request a size larger than the size of the original image. In case of a cropped image the cropping information will determine the maximum size.  
-**You will get an error notification if you pass an invalid identifier.**
+Independent from the method you choose you must specify either the dimension of the file(s) you want to retrieve or pass the original image flag to retrieve the original image. You can not request a size larger than the size of the original image. In case of a cropped image the cropping information will determine the maximum size.
+
+#### Album
+You can read the album information by passing the album identifier. The response will be a JSON object according to the album meta data model.
 
 ### Update
+
+#### Image
 You can not update an image but you can update the meta data.
-e.g. linking entities  
+
+#### Album
+You can update the album's title, description and the image identifier being the cover.
 
 ### Delete
 You can delete an image by passing the image identifier.  
@@ -74,7 +57,8 @@ You can delete an image by passing the image identifier.
 
 ### Metadata
 
-#### To be provided by user (Middleware)
+#### Image
+**To be provided by user (Middleware)**
 * rating
 * author
  * name
@@ -92,10 +76,16 @@ You can delete an image by passing the image identifier.
  * user (image coordinates) [optional]
 * geo data passed by user, determined by IP address [optional]
 
-#### Determined at server side
+**Determined at server side**
 * timestamp of upload
 * number of views
 * geo data [if GPS tag available]
+
+#### Album
+* title
+* description
+* owner identifier
+* list containing the identifiers of all images in the album
 
 ### Abuse reporting
 
