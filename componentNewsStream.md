@@ -41,5 +41,14 @@ There will be various news stream item types allowed.
 ### Investigation for future technologies
 * [[technologyTitan]] looks very promising.
 
+## Frontend
+* autocomplete suggestions for users while typing(like twitter/google+ , "@mention")
+* feed should be able to auto detect links (AJAX)
+* foto sharing(different AJAX request) 
+* animations when posting new messages / selecting message box (like google+)
+* hover effects (for example display buttons only when hovering over the box you need the buttons for)
+* social interactions (comments/shares/likes)
+* formatting the message box(picture on left side / name on top/ etc)
+
 ## Responsible Developer
 Sebastian
