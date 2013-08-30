@@ -109,7 +109,7 @@ The API takes requests with GET-Parameters and returns a JSON-Response.
 | Parameter Name | Type | Default| Description |
 | -------------- | ---- | ------ | ----------- |
 | query | String | | The query to search for. |
-| docid` | Doc-ID | | In case the user selected a entry from the autocomplete menu, a Document ID can be specified to increase search precision. |
+| itemid | Item-ID | | In case the user selected a entry from the autocomplete menu, a Document ID can be specified to increase search precision. |
 | page | Int | 0 | Search results are returned in batches of 10. This parameter controls which page to return. |
 | facet | Facet-ID | all | A facet to limit search results to. |
 | pers.user | User-ID | | Personalizes search results for this user. |
@@ -122,12 +122,12 @@ The response looks something like this. The response will not be pretty-printed 
         "suggestedQueries": [
             {
                 "query": "golf car",
-                "docid": 456,
+                "itemid": 456,
                 "display": "<em>golf</em> car"
             },
             {
                 "query": "golf sea",
-                "docid": 567,
+                "itemid": 567,
                 "display": "<em>golf</em> sea"
             },
             ...
@@ -166,7 +166,7 @@ Explanation of fields:
 | ---------- | ---- | ----------- |
 | suggestedQueries | Array | A list of alternative queries the user might which to search for. This includes spellcorrected user queries. |
 | suggestedQueries[].query | String | The search query to should be submitted to the searchServer if the users chooses to search for the query. |
-| suggestedQueries[].docid | Doc-ID | A document-id that is not displayed to the user to prevent ambiguity with different search queries. |
+| suggestedQueries[].itemid | Item-ID | An Item-ID to prevent ambiguity between similar queries, only used internally and not displayed to the user. |
 | suggestedQueries[].display | String | The string to display to the user for the suggested query. This might not be the same as `suggestedQueries[].query`, for example because of highlighting. |
 | facets | Array | A list of all facets that contained search results for this query. The facet `all` is always returned, and it is a union of all facets. It is even returned if the search yielded no results. |
 | facets[].id | Facet-ID | An ID for the facet. |
