@@ -94,6 +94,13 @@ Interesting/relevant parameters for search.
 | hl.snippets        | Count of snippets. |
 | hl.mergeContinous  | Merge continous snippets. |
 
+## Many Cores / Indices (created dynamically)
+
+Interseting Wiki pages:
+* [Solr Wiki CoreAdmin](http://wiki.apache.org/solr/CoreAdmin)
+* [Solr Wiki MultipleIndexes](http://wiki.apache.org/solr/MultipleIndexes)
+* [Solr Wiki LotsOfCores](http://wiki.apache.org/solr/LotsOfCores)
+
 ## reindex
 
 After some operations documentation tells advised you to "reindex" your data. Reindexing is no special Solr functionallity. What is meant, is to restart Solr, clear all data, and refeed all data into Solr as you did before. More information: [[http://wiki.apache.org/solr/HowToReindex]]
