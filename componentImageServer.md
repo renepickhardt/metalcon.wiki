@@ -48,10 +48,10 @@ You can read the album information by passing the album identifier. The response
 ### Update
 
 #### Image
-You can not update an image but you can update some of the meta data if you pass a JSON object according to the editable part of the image meta data model.
+You can not update an image but you can update some of the meta data if you pass its identifier and a JSON object according to the editable part of the image meta data model.
 
 #### Album
-You can update some of the meta data of an album by passing a JSON object according to the editable part of the album meta data model.
+You can update some of the meta data of an album by passing its identifier and a JSON object according to the editable part of the album meta data model.
 
 
 
