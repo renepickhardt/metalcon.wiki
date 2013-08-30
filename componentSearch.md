@@ -1,14 +1,3 @@
-## Feedback: 
-* are these all facets? (we might have video, picture, status update (forum discussions...))
-* I am still not too happy about standard auto I am lucky. I strongly suggest semantic results
-* We have not specified the degree of personalization and what we expect from it
-* how is search integrated with our news feed (not only needs the feed to be indexed) but also is there interaction with the feed?
-* what about similar queries?
-* discuss semantic information table (this is also related to integration of news feed)
-* open questions:
-  * language detection is a feature and we can put it to the indexer. 
-  * for searching our own data store we currently don't have to think about how to index the data. we are more in the requirement collecting phase.
-
 ## Description
 A search option enables users to find content they want to find.
 
