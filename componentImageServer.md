@@ -8,9 +8,6 @@ This component provides images and is responsible for all related works like ana
 
 ## API specification
 
-This leads to following requests:
-* give me the original image Z
-
 ### Create
 
 #### Image
