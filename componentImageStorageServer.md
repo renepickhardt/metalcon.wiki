@@ -68,7 +68,6 @@ You can delete an album by passing an album identifier.
 
 #### Image
 **To be provided by user when creating (Middleware)**
-* [editable] rating
 * author
  * name
  * user identifier [optional]
