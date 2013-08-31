@@ -3,6 +3,9 @@ There is a powerfull API Documentation of jQuery available: http://api.jquery.co
 
 ## AJAX
 
+### Link Detection
+https://github.com/stephan-fischer/jQuery-LiveUrl/
+
 ### AutoCompletion
 http://www.jqueryrain.com/2012/03/35-best-ajax-jquery-autocomplete-tutorial-plugin-with-examples/
 
