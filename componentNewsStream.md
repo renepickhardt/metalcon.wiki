@@ -55,6 +55,8 @@ There will be various news stream item types allowed.
 * for the Link detection as used by Google+:
  * https://github.com/stephan-fischer/jQuery-LiveUrl/
  * http://html2canvas.hertzen.com/  / https://github.com/niklasvh/html2canvas
+* shrinking too long text in news box
+ * https://github.com/kswedberg/jquery-expander
 
 ## Responsible Developer
 Sebastian
