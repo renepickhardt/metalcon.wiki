@@ -6,7 +6,6 @@ Profile Page: https://github.com/CSchowalter
     * review specifications
 * finish the AutoSuggest-Server
     * Create must be able to add new indices
-    * Fix Retrieve Tests
     * finish specifications
     * write tests
         * verify observance of protocol specifications
