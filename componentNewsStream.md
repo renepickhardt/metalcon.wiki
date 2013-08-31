@@ -53,8 +53,8 @@ There will be various news stream item types allowed.
 
 ### Possible Technology Solutions
 * for the Link detection as used by Google+:
-** https://github.com/stephan-fischer/jQuery-LiveUrl/
-** http://html2canvas.hertzen.com/  / https://github.com/niklasvh/html2canvas
+ * https://github.com/stephan-fischer/jQuery-LiveUrl/
+ * http://html2canvas.hertzen.com/  / https://github.com/niklasvh/html2canvas
 
 ## Responsible Developer
 Sebastian
