@@ -57,6 +57,7 @@ There will be various news stream item types allowed.
  * http://html2canvas.hertzen.com/  / https://github.com/niklasvh/html2canvas
 * shrinking too long text in news box
  * https://github.com/kswedberg/jquery-expander
+* http://david-carmona.com/development/collapsible-div-with-javascript
 
 ## Responsible Developer
 Sebastian
