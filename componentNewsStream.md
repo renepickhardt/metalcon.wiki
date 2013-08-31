@@ -42,6 +42,7 @@ There will be various news stream item types allowed.
 * [[technologyTitan]] looks very promising.
 
 ## Frontend
+### Features
 * autocomplete suggestions for users while typing(like twitter/google+ , "@mention")
 * feed should be able to auto detect links (AJAX)
 * foto sharing(different AJAX request) 
@@ -49,6 +50,11 @@ There will be various news stream item types allowed.
 * hover effects (for example display buttons only when hovering over the box you need the buttons for)
 * social interactions (comments/shares/likes)
 * formatting the message box(picture on left side / name on top/ etc)
+
+### Possible Technology Solutions
+* for the Link detection as used by Google+:
+** https://github.com/stephan-fischer/jQuery-LiveUrl/
+** http://html2canvas.hertzen.com/  / https://github.com/niklasvh/html2canvas
 
 ## Responsible Developer
 Sebastian
