@@ -3,7 +3,7 @@ Mahout will be used to do the heavy-lifting regarding to recommendation.
 
 ### Description
 
-![overview](architecture_mahout.svg)
+![overview](mahout_architecture.svg)
 
 One possible task for mahout is the computation of item-based recommendation. To do this, mahout needs data including `userid`, `itemid` and an optional `rating` for the designated item. Each line of a dataset describes the preference between each user and a entity.
 
