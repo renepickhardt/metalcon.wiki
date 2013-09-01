@@ -14,6 +14,7 @@ Mahout can read plain `cvs` files and will run on top of a hadoop cluster and us
 
 + How will the data (preferences) be stored inside HDFS?
    + HBase (schema has to be defined, data provider neccessary)
-   + "plain" HDFS files
+   + "plain" HDFS files (data provider neccessary)
+   + How will be data be streamed to Mahout, if it's stored within HDFS (see [here](https://github.com/renepickhardt/metalcon/wiki/technologyHadoop#interaction)) .
 + How to ensure, that Mahout runs on top of a preconfigured Hadoop installation.
 + What metrics will be used to calculate the recommendations
