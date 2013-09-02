@@ -1,19 +1,42 @@
 * Back to Overview? --> [[Views]]
 
 ## What should be accomplished here?
-* Header
-* Input blanks (user's data input)
-  * User name (or email)
-  * Password
-* Login button
-* Forwarding user to his [[viewHome]] after successfully logging in
+* header
+  * Metalcon logo, crowd-picture, 
+* registration button
+* login input blanks (user's data input)
+  * user name (or email)
+  * password
+* login button
+* link "You forgot your password?" --> [[viewMailConfirmation]]
+* representing text, what Metalcon is
+  * [[viewAbout]]-link 
+     * for people, who want to know more about Metalcon
+  * show categories (venues, bands, albums, news feed...)
+     * each category with a small text about it
+* forwarding user to his [[viewHome]] after successfully logging in
+* [[viewPageBottom]]
+  * Shows hyperlinks to necessary pages e.g. [[viewFAQ]]
+
+### What about wrong input (during login)?
+* same error message after different wrong input
+  * "The user name or the password you entered is wrong! Please try again."
+  * new try for login with emptied blanks
+* multiple wrong inputs (e.g. 5 tries) --> Suggestion to register
+  * e.g.: "Are you sure that you're registered on Metalcon? Maybe you want to register a new account?"
+  * registration button --> linked to [[viewCreateAccount]]
+  * still possible to get more tries to login
 
 ## Interaction with news feed 
-  * After logging in
-     * List user on [[viewNewsFeed]] category "users online"
+* after logging in
+  * list user on [[viewNewsFeed]] category "users online"
 
 ## Which sub views exist
-  * none
+* [[viewCreateAccount]]
+* [[viewAbout]]
+* [[viewHome]]
+* [[viewMailConfirmation]]
+* [[viewPageBottom]]
 
 ## How will this be realized (which components do we need)?
 
