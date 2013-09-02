@@ -80,3 +80,4 @@ A database will hold the meta data of an image.
 
 ## Responsible Developer
 * Christian
+* Sebastian
