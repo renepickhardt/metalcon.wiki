@@ -8,7 +8,6 @@
 * Completed Ruby Course at Codecademy
   * http://www.codecademy.com/tracks/ruby
 * Gathering feedback and wishes from Metalheads, I met at Wolfszeit Festival
-  * [[CommunityWishes]]
 
 ### Currently working on
 * Creating/ extending [[Views]]
@@ -20,3 +19,4 @@
 * Refreshing Ruby knowledge with RubyWarrior
   * https://www.bloc.io/ruby-warrior/#/
 * Listing feedback and wishes from Metal communities (Metalcon & Festival)
+  * Results: [[CommunityWishes]]
