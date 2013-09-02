@@ -122,12 +122,12 @@ The response looks something like this. The response will not be pretty-printed 
         "suggestedQueries": [
             {
                 "query": "golf car",
-                "itemid": 456,
+                "itemid":  "ed78d5fe-e404-415d-8c3a-8f0b43c44b9e",
                 "display": "<em>golf</em> car"
             },
             {
                 "query": "golf sea",
-                "itemid": 567,
+                "itemid": " ed78d5fe-e404-415d-8c3a-8f0b43c44b9e",
                 "display": "<em>golf</em> sea"
             },
             ...
@@ -145,14 +145,12 @@ The response looks something like this. The response will not be pretty-printed 
         },
         "docs": [
             {
-                "title": "Ensiferum",
-                "image": 23456789876543,
+                "id": "9213d4b8-08c6-4d5d-a0da-e506f11cac89",
                 "facet": "band",
                 ...
             },
             {
-                "title": "Victory Songs",
-                "image": 1283481490342,
+                "id": "ed78d5fe-e404-415d-8c3a-8f0b43c44b9e",
                 "facet": "album",
                 ...
             },
@@ -172,10 +170,8 @@ Explanation of fields:
 | facets[].id | Facet-ID | An ID for the facet. |
 | facets[].num | Int | Number of documents the search results contained of this facet. |
 | docs | Array | A list of search results returned for the query. One item of this list is called a document. The list returns 10 documents at most, to request more results use the `page`-GET-Parameter. Number of pages available is always `facets.all.num mod 10`. |
-| docs[].title | String | The title of this search result document. |
-| docs[].image | Image-ID | A thumbnail for this document. |
+| docs[].id | Entity-ID | ID unique to this document for reference with [[componentStaticDataDelivery]].
 | docs[].facet | Facet-ID | The facet this document belongs to. |
-| docs[].&lt;other&gt; | ... | Many more attributes are returned for each document. But these are not the same for all documents but rather depending on the document's facet. See below table for possibilities. |
 
 | Facet | Document-Attributes | Description |
 | ----- | ------------------- | ----------- |
@@ -183,7 +179,6 @@ Explanation of fields:
 
 ### API Open Questions
 
-* Image ID?
 * Images for suggested queries?
 * How are the facets returned sorted?
     * Fixed sorting order for facets (alphabetic, importance of facets)?
