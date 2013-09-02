@@ -109,9 +109,9 @@ The API takes requests with GET-Parameters and returns a JSON-Response.
 | Parameter Name | Type | Default| Description |
 | -------------- | ---- | ------ | ----------- |
 | query | String | | The query to search for. |
-| itemid | Item-ID | | In case the user selected a entry from the autocomplete menu, a Document ID can be specified to increase search precision. |
-| page | Int | 0 | Search results are returned in batches of 10. This parameter controls which page to return. |
-| facet | Facet-ID | all | A facet to limit search results to. |
+| itemid | Item-ID | `""` | In case the user selected a entry from the autocomplete menu, a Document ID can be specified to increase search precision. |
+| page | Int | `0` | Search results are returned in batches of 10. This parameter controls which page to return. |
+| facet | Facet-ID | `"all"` | A facet to limit search results to. |
 | pers.user | User-ID | | Personalizes search results for this user. |
 
 ### JSON-Response
@@ -119,15 +119,22 @@ The API takes requests with GET-Parameters and returns a JSON-Response.
 The response looks something like this. The response will not be pretty-printed like in this example, but rather a be truncated of all unnecessary characters.
 
     {
+        "request": {
+            "query": "golf",
+            "itemid": "",
+            "page": 0,
+            "facet": "all",
+            "pers.user": "68fafdde-1427-4a2b-bf03-22d852a3b6c9",
+        },
         "suggestedQueries": [
             {
                 "query": "golf car",
-                "itemid":  "ed78d5fe-e404-415d-8c3a-8f0b43c44b9e",
+                "itemid":  "12428535-4744-48d3-9cd1-bc43a7b11fdb",
                 "display": "<em>golf</em> car"
             },
             {
                 "query": "golf sea",
-                "itemid": " ed78d5fe-e404-415d-8c3a-8f0b43c44b9e",
+                "itemid": " 6cae52c3-ab6d-413c-b45c-f428fec88a6f",
                 "display": "<em>golf</em> sea"
             },
             ...
@@ -162,6 +169,7 @@ Explanation of fields:
 
 | Field name | Type | Description |
 | ---------- | ---- | ----------- |
+| request | Object | Mirrors the request the server recieved. |
 | suggestedQueries | Array | A list of alternative queries the user might which to search for. This includes spellcorrected user queries. |
 | suggestedQueries[].query | String | The search query to should be submitted to the searchServer if the users chooses to search for the query. |
 | suggestedQueries[].itemid | Item-ID | An Item-ID to prevent ambiguity between similar queries, only used internally and not displayed to the user. |
