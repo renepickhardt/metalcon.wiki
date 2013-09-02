@@ -57,15 +57,69 @@ Explanation of this response:
 
 Use the following table for easier navigation:
 
-| type/detail | Band | Record | Song | Town |
-| :---------: | ---- | ------ | ---- | ---- |
-| **symbol** | [band/symbol](#band-symbol) | [record/symbol](#record-symbol) | TODO | TODO |
-| **line** | [band/line](#band-line) | [record/symbol](#record-line) | TODO | TODO |
-| **paragraph** | [band/paragraph](#band-paragraph) | [record/symbol](#record-paragraph) | TODO | TODO |
-| **profile** | [band/profile](#band-profile) | [record/symbol](#record-profile) | TODO | TODO |
-| **tooltip** |  [band/tooltip](#band-tooltip) | [record/symbol](#record-tooltip) | TODO | TODO |
-| **search_entry** | [band/search_entry](#band-search_entry) | [record/symbol](#record-search_entry) | TODO | TODO |
-| **search_detailed** | [band/search_detailed](#band-search_detailed) | [record/symbol](#record-seach_detailed) | TODO | TODO |
+| type/detail | Person | Band | Record | Song | Genre | Town | Venue | Event |
+| :---------: | ------ | ---- | ------ | ---- | ----- | ---- | ----- | ----- |
+| **symbol** | [person/symbol](#person-symbol) | [band/symbol](#band-symbol) | [record/symbol](#record-symbol) | [song/symbol](#song-symbol) | [genre/symbol](#genre-symbol) | [town/symbol](#town-symbol) | [venue/symbol](#venue-symbol) | [event/symbol](#event-symbol) |
+| **line** | [person/line](#person-line) | [band/line](#band-line) | [record/line](#record-line) | [song/line](#song-line) | [genre/line](#genre-line) | [town/line](#town-line) | [venue/line](#venue-line) | [event/line](#event-line) |
+| **paragraph** | [person/paragraph](#person-paragraph) | [band/paragraph](#band-paragraph) | [record/paragraph](#record-paragraph) |[song/paragraph](#song-paragraph) | [genre/paragraph](#genre-paragraph) | [town/paragraph](#town-paragraph) | [venue/paragraph](#venue-paragraph) | [event/paragraph](#event-paragraph) |
+| **profile** | [person/profile](#person-profile) | [band/profile](#band-profile) | [record/profile](#record-profile) |[song/profile](#song-profile) | [genre/profile](#genre-profile) | [town/profile](#town-profile) | [venue/profile](#venue-profile) | [event/profile](#event-profile) |
+| **tooltip** | [person/tooltip](#person-tooltip) | [band/tooltip](#band-tooltip) | [record/tooltip](#record-tooltip) |[song/tooltip](#song-tooltip) | [genre/tooltip](#genre-tooltip) | [town/tooltip](#town-tooltip) | [venue/tooltip](#venue-tooltip) | [event/tooltip](#event-tooltip) |
+| **search_entry** | [person/search_entry](#person-search_entry) | [band/search_entry](#band-search_entry) | [record/search_entry](#record-search_entry) |[song/search_entry](#song-search_entry) | [genre/search_entry](#genre-search_entry) | [town/search_entry](#town-search_entry) | [venue/search_entry](#venue-search_entry) | [event/search_entry](#event-search_entry) |
+| **search_detailed** | [person/search_detailed](#person-search_detailed) | [band/search_detailed](#band-search_detailed) | [record/search_detailed](#record-search_detailed) |[song/search_detailed](#song-search_detailed) | [genre/search_detailed](#genre-search_detailed) | [town/search_detailed](#town-search_detailed) | [venue/search_detailed](#venue-search_detailed) | [event/search_detailed](#event-search_detailed) |
+
+#### type="person"
+
+##### <a id="person-symbol"></a>detail="symbol"
+
+    {
+        "name": "Schmelzeisen",
+        "prename": "Lukas",
+        "url": "/user/Lukas+Schmelzeisen"
+    }
+
+##### <a id="person-line"></a>detail="line"
+
+    {
+        "name": "Schmelzeisen",
+        "prename": "Lukas",
+        "url": "/user/Lukas+Schmelzeisen",
+        "town": like type="town" detail="symbol",
+        "birthday": "1993-01-14"
+    }
+
+##### <a id="person-paragraph"></a>detail="paragraph"
+
+    {
+        "name": "Schmelzeisen",
+        "prename": "Lukas",
+        "url": "/user/Lukas+Schmelzeisen",
+        "town": like type="town" detail="symbol",
+        "birthday": "1993-01-14",
+        "genres": [
+            like type="genre" detail="symbol",
+            ...
+        ],
+        "bands": [
+            like type="bands" detail="symbol",
+            ...
+        ]
+    }
+
+##### <a id="person-profile"></a>detail="profile"
+
+    TODO
+
+##### <a id="person-tooltip"></a>detail="tooltip"
+
+    TODO
+
+##### <a id="person-search_entry"></a>detail="search_entry"
+
+    TODO
+
+##### <a id="person-search_detailed"></a>detail="search_detailed"
+
+    TODO
 
 #### type="band"
 
@@ -78,7 +132,12 @@ Use the following table for easier navigation:
 
 ##### <a id="band-line"></a>detail="line"
 
-    TODO
+    {
+        "name": "Ensiferum",
+        "url": "/music/Ensiferum",
+        "foundation": "1995",
+        "genre": like type="genre" detail="symbol"
+    }
 
 ##### <a id="band-paragraph"></a>detail="paragraph"
 
@@ -97,7 +156,7 @@ Use the following table for easier navigation:
     {
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
-        "foudation": "1995",
+        "foundation": "1995",
         "town": like type="town" detail="symbol",
         "genre": [
             like type="genre" detail="symbol",
@@ -138,49 +197,221 @@ Use the following table for easier navigation:
 
 #### type="record"
 
-##### detail="symbol"
+##### <a id="record-symbol"></a>detail="symbol"
 
     {
         "name": "Victory Songs",
         "url": "/record/Victory+Songs",
     }
 
-##### <a id="band-line"></a>detail="line"
+##### <a id="record-line"></a>detail="line"
+
+    {
+        "name": "Victory Songs",
+        "url": "/record/Victory+Songs",
+        "release": "2007-03-28"
+    }
+
+##### <a id="record-paragraph"></a>detail="paragraph"
 
     TODO
 
-##### <a id="band-paragraph"></a>detail="paragraph"
+##### <a id="record-profile"></a>detail="profile"
 
     TODO
 
-##### <a id="band-profile"></a>detail="profile"
+##### <a id="record-tooltip"></a>detail="tooltip"
 
     TODO
 
-##### <a id="band-tooltip"></a>detail="tooltip"
+##### <a id="record-search_entry"></a>detail="search_entry"
 
     TODO
 
-##### <a id="band-search_entry"></a>detail="search_entry"
+##### <a id="record-search_detailed"></a>detail="search_detailed"
 
     TODO
 
-##### <a id="band-search_detailed"></a>detail="search_detailed"
+#### type="song"
+
+##### <a id="song-symbol"></a>detail="symbol"
+
+    {
+        "name": "Lai Lai Hei",
+        "url": "/song/Lai+Lai+Hei"
+    }
+
+##### <a id="song-line"></a>detail="line"
+
+    {
+        "name": "Lai Lai Hei",
+        "url": "/song/Lai+Lai+Hei",
+        "length": "7:16",
+        "record": like type="record" detail="symbol"
+    }
+##### <a id="song-paragraph"></a>detail="paragraph"
 
     TODO
 
-##### type="song"
+##### <a id="song-profile"></a>detail="profile"
 
-TODO
+    TODO
+
+##### <a id="song-tooltip"></a>detail="tooltip"
+
+    TODO
+
+##### <a id="song-search_entry"></a>detail="search_entry"
+
+    TODO
+
+##### <a id="song-search_detailed"></a>detail="search_detailed"
+
+    TODO
+
+#### type="genre"
+
+##### <a id="genre-symbol"></a>detail="symbol"
+
+    {
+        "name": "Pagan Metal",
+        "genre": "/genre/Pagan+Metal"
+    }
+
+##### <a id="genre-line"></a>detail="line"
+
+    TODO
+
+##### <a id="genre-paragraph"></a>detail="paragraph"
+
+    TODO
+
+##### <a id="genre-profile"></a>detail="profile"
+
+    TODO
+
+##### <a id="genre-tooltip"></a>detail="tooltip"
+
+    TODO
+
+##### <a id="genre-search_entry"></a>detail="search_entry"
+
+    TODO
+
+##### <a id="genre-search_detailed"></a>detail="search_detailed"
+
+    TODO
 
 #### type="town"
 
-##### detail="symbol"
+##### <a id="town-symbol"></a>detail="symbol"
 
     {
         "name": "Helsinki",
         "url": "/town/helsinki"
     }
+
+##### <a id="town-line"></a>detail="line"
+
+    {
+        "name": "Helsinki",
+        "url": "/town/helsinki",
+        "country": "Finnland"
+    }
+
+##### <a id="town-paragraph"></a>detail="paragraph"
+
+    TODO
+
+##### <a id="town-profile"></a>detail="profile"
+
+    TODO
+
+##### <a id="town-tooltip"></a>detail="tooltip"
+
+    TODO
+
+##### <a id="town-search_entry"></a>detail="search_entry"
+
+    TODO
+
+##### <a id="town-search_detailed"></a>detail="search_detailed"
+
+    TODO
+
+#### type="venue"
+
+##### <a id="venue-symbol"></a>detail="symbol"
+
+    {
+        "name": "Druckluftkammer",
+        "url": "/venue/druckluftkammer"
+    }
+
+##### <a id="venue-line"></a>detail="line"
+
+    {
+        "name": "Druckluftkammer",
+        "url": "/venue/druckluftkammer",
+        "town": like type="town" detail="symbol"
+    }
+
+##### <a id="venue-paragraph"></a>detail="paragraph"
+
+    TODO
+
+##### <a id="venue-profile"></a>detail="profile"
+
+    TODO
+
+##### <a id="venue-tooltip"></a>detail="tooltip"
+
+    TODO
+
+##### <a id="venue-search_entry"></a>detail="search_entry"
+
+    TODO
+
+##### <a id="venue-search_detailed"></a>detail="search_detailed"
+
+    TODO
+
+#### type="event"
+
+##### <a id="event-symbol"></a>detail="symbol"
+
+    {
+        "name": "Metalfest Loreley",
+        "url": "/event/metalfest"
+    }
+
+##### <a id="event-line"></a>detail="line"
+
+    {
+        "name": "Metalfest Loreley",
+        "url": "/event/metalfest",
+        "venue": like type="venue" detail="symbol"
+    }
+
+##### <a id="event-paragraph"></a>detail="paragraph"
+
+    TODO
+
+##### <a id="event-profile"></a>detail="profile"
+
+    TODO
+
+##### <a id="event-tooltip"></a>detail="tooltip"
+
+    TODO
+
+##### <a id="event-search_entry"></a>detail="search_entry"
+
+    TODO
+
+##### <a id="event-search_detailed"></a>detail="search_detailed"
+
+    TODO
 
 ## Open Questions
 
