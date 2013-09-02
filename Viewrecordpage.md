@@ -19,21 +19,11 @@
   * change data
      * request for changing any data which will be validated by an admin
      * track list, release date, label
-* button "I have this album"
-  * adding this record to user's bought albums' list
-* like button
-  * add this album to user's list of albums, the user likes
-  * display number of like button clicks
-  * shows around max. 6-8 friends if they've this album
-  * hyper-link "Show all friends" if more than 6-8 friends have this album
-  * "unlike" button, if already liked this album
-     * remove this album from user's list of albums, the user likes
+* [[viewLikeButton]]
 * sharing this record page
-  * open a new [[viewShareAlbum]] with automatically copied album-link in a text panel
-  * sending a message to a friend (metalcon intern)
-  * user name, typed in as message's receiver, doesn't exist?
-     * error message to user "Your friend doesn't exist! Try again!"
-     * new try for typing receiver's name with emptied blanks
+  * open a new [[viewShareAlbum]] with blanks to paste a comment
+  * a hyper link to the album page will be shown below
+  * post will be shown in news feeds from user's friends
 * track list
   * add a track list or edit an existing track list --> [[viewEditAlbum]]
 * rate this album (1 to 5 stars)
@@ -53,6 +43,8 @@
 ## Interaction with news feed 
 * new interaction in attending discussions
 * user (un)likes an album
+* sharing an album to friends' news feeds (similar to 'shout to your crowd')
+  * discussion below
 
 ## Which sub views exist
 * [[viewFriendFans]]
