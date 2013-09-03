@@ -72,16 +72,18 @@ Use the following table for easier navigation:
 ##### <a id="person-symbol"></a>detail="symbol"
 
     {
+        "id": "22344d66-004a-4e1e-a7ef-2c37c82d777c",
         "name": "Schmelzeisen",
-        "prename": "Lukas",
+        "firstname": "Lukas",
         "url": "/user/Lukas+Schmelzeisen"
     }
 
 ##### <a id="person-line"></a>detail="line"
 
     {
+        "id": "22344d66-004a-4e1e-a7ef-2c37c82d777c",
         "name": "Schmelzeisen",
-        "prename": "Lukas",
+        "firstname": "Lukas",
         "url": "/user/Lukas+Schmelzeisen",
         "town": like type="town" detail="symbol",
         "birthday": "1993-01-14"
@@ -90,8 +92,9 @@ Use the following table for easier navigation:
 ##### <a id="person-paragraph"></a>detail="paragraph"
 
     {
+        "id": "22344d66-004a-4e1e-a7ef-2c37c82d777c",
         "name": "Schmelzeisen",
-        "prename": "Lukas",
+        "firstname": "Lukas",
         "url": "/user/Lukas+Schmelzeisen",
         "town": like type="town" detail="symbol",
         "birthday": "1993-01-14",
@@ -126,6 +129,7 @@ Use the following table for easier navigation:
 ##### <a id="band-symbol"></a>detail="symbol"
 
     {
+        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
         "name": "Ensiferum",
         "url": "/music/Ensiferum"
     }
@@ -133,6 +137,7 @@ Use the following table for easier navigation:
 ##### <a id="band-line"></a>detail="line"
 
     {
+        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
         "name": "Ensiferum",
         "url": "/music/Ensiferum",
         "foundation": "1995",
@@ -154,6 +159,7 @@ Use the following table for easier navigation:
 ##### <a id="band-search_entry"></a>detail="search_entry"
 
     {
+        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
         "foundation": "1995",
@@ -171,6 +177,7 @@ Use the following table for easier navigation:
 ##### <a id="band-search_detailed"></a>detail="search_detailed"
 
     {
+        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
         "foudation": "1995",
@@ -200,6 +207,7 @@ Use the following table for easier navigation:
 ##### <a id="record-symbol"></a>detail="symbol"
 
     {
+        "id": "8156e753-4706-4611-848b-761d3ea1ddd6",
         "name": "Victory Songs",
         "url": "/record/Victory+Songs",
     }
@@ -207,6 +215,7 @@ Use the following table for easier navigation:
 ##### <a id="record-line"></a>detail="line"
 
     {
+        "id": "8156e753-4706-4611-848b-761d3ea1ddd6",
         "name": "Victory Songs",
         "url": "/record/Victory+Songs",
         "release": "2007-03-28"
@@ -237,6 +246,7 @@ Use the following table for easier navigation:
 ##### <a id="song-symbol"></a>detail="symbol"
 
     {
+        "id": "24868dd2-9a0e-4be4-8bb3-67ce916ba44c",
         "name": "Lai Lai Hei",
         "url": "/song/Lai+Lai+Hei"
     }
@@ -244,6 +254,7 @@ Use the following table for easier navigation:
 ##### <a id="song-line"></a>detail="line"
 
     {
+        "id": "24868dd2-9a0e-4be4-8bb3-67ce916ba44c",
         "name": "Lai Lai Hei",
         "url": "/song/Lai+Lai+Hei",
         "length": "7:16",
@@ -274,6 +285,7 @@ Use the following table for easier navigation:
 ##### <a id="genre-symbol"></a>detail="symbol"
 
     {
+        "id": "526179b7-46bf-42c1-8e46-7fbb50dedcf3",
         "name": "Pagan Metal",
         "genre": "/genre/Pagan+Metal"
     }
@@ -307,6 +319,7 @@ Use the following table for easier navigation:
 ##### <a id="town-symbol"></a>detail="symbol"
 
     {
+        "id": "234ea28f-8d7b-4eca-8525-ce486180350b",
         "name": "Helsinki",
         "url": "/town/helsinki"
     }
@@ -314,6 +327,7 @@ Use the following table for easier navigation:
 ##### <a id="town-line"></a>detail="line"
 
     {
+        "id": "234ea28f-8d7b-4eca-8525-ce486180350b",
         "name": "Helsinki",
         "url": "/town/helsinki",
         "country": "Finnland"
@@ -344,6 +358,7 @@ Use the following table for easier navigation:
 ##### <a id="venue-symbol"></a>detail="symbol"
 
     {
+        "id": "f2bdf428-0128-4c07-9c03-366c5a3fa288",
         "name": "Druckluftkammer",
         "url": "/venue/druckluftkammer"
     }
@@ -351,6 +366,7 @@ Use the following table for easier navigation:
 ##### <a id="venue-line"></a>detail="line"
 
     {
+        "id": "f2bdf428-0128-4c07-9c03-366c5a3fa288",
         "name": "Druckluftkammer",
         "url": "/venue/druckluftkammer",
         "town": like type="town" detail="symbol"
@@ -381,6 +397,7 @@ Use the following table for easier navigation:
 ##### <a id="event-symbol"></a>detail="symbol"
 
     {
+        "id": "6a7653d1-c277-48f2-80d9-87f1d7e21eb2",
         "name": "Metalfest Loreley",
         "url": "/event/metalfest"
     }
@@ -388,6 +405,7 @@ Use the following table for easier navigation:
 ##### <a id="event-line"></a>detail="line"
 
     {
+        "id": "6a7653d1-c277-48f2-80d9-87f1d7e21eb2",
         "name": "Metalfest Loreley",
         "url": "/event/metalfest",
         "venue": like type="venue" detail="symbol"
