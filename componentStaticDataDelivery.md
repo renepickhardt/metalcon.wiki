@@ -15,12 +15,17 @@ This component serves as a data store to provide content that will be edited rar
 
 ## API
 
-### Read
+* [Read](#api-read)
+* [Create] (#api-create)
+* [Update] (#api-update)
+* [Delete] (#api-delete)
+
+### <a id="api-read"></a>Read
 
 SDD delivers data for a specific Entity-ID. Data can be requested by a GET-Request:
 
-| Parameter Name | Type | Default| Description |
-| -------------- | ---- | ------ | ----------- |
+| Parameter Name | Type | Default | Description |
+| -------------- | ---- | ------- | ----------- |
 | id | Entity-ID | | The ID to return data for. |
 | detail | Enum | | Determines what type of information should be returned. See the following table for a list of possibilities. |
 
@@ -57,7 +62,7 @@ Explanation of this response:
 
 Use the following table for easier navigation:
 
-| type/detail | Person | Band | Record | Song | Genre | Town | Venue | Event |
+| type/detail | person | band | record | song | genre | town | venue | event |
 | :---------: | ------ | ---- | ------ | ---- | ----- | ---- | ----- | ----- |
 | **symbol** | [person/symbol](#person-symbol) | [band/symbol](#band-symbol) | [record/symbol](#record-symbol) | [song/symbol](#song-symbol) | [genre/symbol](#genre-symbol) | [town/symbol](#town-symbol) | [venue/symbol](#venue-symbol) | [event/symbol](#event-symbol) |
 | **line** | [person/line](#person-line) | [band/line](#band-line) | [record/line](#record-line) | [song/line](#song-line) | [genre/line](#genre-line) | [town/line](#town-line) | [venue/line](#venue-line) | [event/line](#event-line) |
@@ -411,7 +416,7 @@ Use the following table for easier navigation:
         "venue": like type="venue" detail="symbol"
     }
 
-##### <a id="event-paragraph"></a>detail="paragraph"
+##### <a id="event-paragraph"></a>detail="paragraph"This depen
 
     TODO
 
@@ -431,10 +436,97 @@ Use the following table for easier navigation:
 
     TODO
 
+### <a id="api-create"></a>Create
+
+New Entities can be created by sending a Create-Request are sent via POST.
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| id | Entity-ID | The ID for the new Entity. |
+| type | Enum | The type for the new Entity can be either: `person`, `band`, `record`, `song`, `genre`, `town`, `venue`, `event`. |
+
+Remaining fields depend on the `type` specified.
+
+#### type="person"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The person's surname. |
+| firstname | String | The person's first name. |
+| birthday | Date | The person's birthday. |
+| profile | String | A string displayed in the person's profile. |
+
+#### type="band"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The band's name. |
+| foundation | Date | The official band foundation date. |
+| town | Town-ID | The town the band was formed in / is currently located in. |
+| members | Person-ID[] | Comma separated list of Person-IDs of the members in the band. |
+| genres | Genre-ID[] | Comma separated list of Genre-IDs of the genres the band plays. |
+| bio | String | The biography of the band to be displayed in the profile |
+
+#### type="record"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The record's name. |
+| band | Band-ID[] | Comma separated list of Band-IDs of the bands that released this record. |
+| release | Date | The date the record was released. |
+
+#### type="song"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The song's name. |
+| file | File? | TODO |
+| length | Integers | Length of the song in seconds. |
+| records | Records-ID[] | Comma separated list of Record-IDs of the records that contained this song. |
+| bands | Bands-ID[] | Comma separated list of Band-IDs that participated in the songs creation. |
+
+#### type="genre"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The genre's name. |
+| description | String | Description of the genre. |
+
+#### type="town"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The town's name. |
+| position | Position? | TODO |
+
+#### type="venue"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The venue's name. |
+| position | Position? | TODO |
+| town | Town-ID | The Town-ID of the town the band is located in. |
+
+#### type="event"
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| name | String | The event's name. |
+| venue | Venue-ID | The Venue-ID of the venue the event is held at. |
+| bands | Band-ID[] | Comma separated list of Band-IDs of the bands playing at this event. |
+
+### <a id="api-update"></a>Update
+
+### <a id="api-delete"></a>Delete
+
 ## Open Questions
 
 * Images?
+* Is SDD enough? Suppose we need a list of all towns in the database (for example this might be needed for autocompletion when the user selects his home town). Can and should SDD be able to do this?
+* How do URLs work? Do we just assign a unique string identifier?
+* For example a town has a list of all bands in it. Realistically we want that sorted by rating. Which components are responsible?
+* Format for profile/bio/description? Maybe Markdown? Or Wiki-Style?
 * [[componentSearch]] usually doesn't want to show band biographies. However if a keyword of the seach query would match on the band bio, it would then be nice to display a highlighted snippet of the bio. However if SDD doesn't returned bios because most of the time they aren't needed, Search can't do highlighting, requiring SDD to do it. Should highlighting be part of SDD?
 
 ## Responsible Developers
-* Lukas
+* [[Lukas]]
