@@ -16,7 +16,7 @@ This component provides images and is responsible for all related works like ana
 There are two ways to create an image:  
 Firstly you can upload a binary image file of any image type supported by ImageMagick such as JPG, PNG, GIF or WEBP. (http://www.imagemagick.com/www/formats.html)  
 You **may** pass cropping information for manual cropping then.
-The server **may** rotate the image automatically using the EXIF data of the image.
+The server **may** rotate the image automatically using the EXIF data of the image **if you do not use cropping**.
 
 Secondly you can pass an URL referring to an existing image.
 
@@ -59,13 +59,14 @@ So the directory tree will look like:
 * hash(image-id)[0..n]
  * basis [JPEG, may be cropped and/or rotated]
  * 150x150
+     * <hash>
  * 300x150
  * ...
 * originals
  * year of upload
      * day of upload
         * hash(user-id)[0..n]
-           * user-id
+           * <hash>
 
 A database will hold the meta data of an image.
 
