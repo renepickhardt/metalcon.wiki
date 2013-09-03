@@ -527,6 +527,7 @@ Remaining fields depend on the `type` specified.
 * For example a town has a list of all bands in it. Realistically we want that sorted by rating. Which components are responsible?
 * Format for profile/bio/description? Maybe Markdown? Or Wiki-Style?
 * [[componentSearch]] usually doesn't want to show band biographies. However if a keyword of the seach query would match on the band bio, it would then be nice to display a highlighted snippet of the bio. However if SDD doesn't returned bios because most of the time they aren't needed, Search can't do highlighting, requiring SDD to do it. Should highlighting be part of SDD?
+* What happens when a Entity (for example a Band) is deleted? Do we delete all relating Entities (Songs) or do we keep them? Do we delete at all or just mark as no longer visible?
 
 ## Responsible Developers
 * [[Lukas]]
