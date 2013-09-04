@@ -16,9 +16,9 @@
   * Photo gallery
   * Discussions, the user started or participates
   * Favored venues
-     * Display all venues or maximized number of venues? (sub view for showing all venues?)
+     * Display all venues or maximized number of venues?
   * Appealed events
-     * Display all events or maximized number of events? (sub view for showing all events?)
+     * Display events maximized number of 5!
   * Shout box 
   * User's favorite play list (e.g. ~100 tracks)
     * Separate view page if play list >10 tracks (?)
@@ -50,25 +50,26 @@
 * Other's profile (inherits all aspects from 'profile's public view')
   * [[viewShowAvatar]]
   * [[viewShowFriends]]
-  * [[viewShowGallery]]
+  * [[viewShowGallery]] (shows a special album and including photos)
+  * [[viewShowGalleries]] (shows all galleries from a user)
   * [[viewShowDiscussion]]
-  * ([[viewShowVenues]])
-  * ([[viewShowEvents]])
   * [[viewNewShoutboxEntry]]
   * [[viewShowPlaylist]]
   * ([[viewShowActivities]])
 * Own profile
-  * [[viewEditAvatar]]
-  * [[viewEditFriends]]
-  * [[viewChangingProfileData]] (change general and personal data)
-  * [[viewEditGallery]] (add, edit or delete galleries)
-  * [[viewShowDiscussion]]
-  * [[viewEditBands]] (add or delete favored bands)
-  * [[viewEditAlbums]] (add or delete bought albums)
-  * [[viewEditVenues]]
-  * [[viewEditEvents]]
-  * [[viewEditPlaylist]] (add, edit or delete the single list)
+  * [[viewSettingsProfile]]
+     * change general and personal data
+     * new profile picture/ photo
+     * add or delete favored bands
+     * add or delete bought albums
+     * add, edit or delete the play list
+     * delete venues
+  * [[viewSettingsGalleries]] (shows all galleries from user and 5 newest galleries from friends)
+  * [[viewSettingsEvents]]
+     * disclaiming this event
+  * [[viewSettingsFriends]]
   * ([[viewShowActivities]])
+  * [[viewShowDiscussion]]
   * [[viewNewShoutboxEntry]] (add a entry in your own shout box)
   * [[viewNewShoutboxComment]] (add a comment below other user's post in your own shout box)
 
