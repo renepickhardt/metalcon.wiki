@@ -6,8 +6,10 @@
   * Metalcon logo, search function, logout button
 * a horizontal menu bar
   * showing setting categories e.g. privacy, notifications etc. (watch next chapter below)
+  * below the menu bar will be shown, what category is chosen by user
+  * if nothing is chosen yet, default view will be [[viewSettingsGeneral]]
 
-### What setting categories should be available?
+### A distinction is made by what categories? (rough summary)
 * general settings --> [[viewSettingsGeneral]]
   * showing user's shown name & profile page hyperlink --> metalcon.de/user
   * changing password
