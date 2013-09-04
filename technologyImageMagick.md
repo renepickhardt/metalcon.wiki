@@ -64,3 +64,4 @@ For Eclipse you can do this in the run configuration. Just add
 >-Djava.library.path=/usr/local/lib/  
 
 to the VM arguments field in the tab 'Arguments'.
+Source: http://stackoverflow.com/questions/3553415/jmagick-error-when-trying-to-load-a-file-unsatisfiedlink
