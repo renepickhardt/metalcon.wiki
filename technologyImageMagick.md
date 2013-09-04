@@ -1,6 +1,8 @@
 ## Prerequisites
 As we need JMagick which is currently released in version 6.4.0 we have to use the legacy version 6.4.0 of ImageMagick also. So we have to download the source code and compile it.
 
+Download [JMagick 6.4.0](http://downloads.jmagick.org/6.4.0/jmagick-linux-6.4.0-Q8.tar.gz) including the JAR file and library files.
+
 Make sure to install the libraries for the image formats you want to support:
 * JPEG: libjpeg8-dev
 * PNG: libpng12-dev
