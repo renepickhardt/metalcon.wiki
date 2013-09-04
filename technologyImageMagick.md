@@ -31,7 +31,7 @@ Verify a proper installation via
 `identify -version`
 
 You should see
->Version: ImageMagick 6.4.0 09/04/13 Q8 http://www.imagemagick.org
+>Version: ImageMagick 6.4.0 09/04/13 Q8 http://www.imagemagick.org  
 >Copyright: Copyright (C) 1999-2008 ImageMagick Studio LLC
 
 Now you have to make the JMagick libraries available on your system:
