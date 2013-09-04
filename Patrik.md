@@ -1,11 +1,21 @@
+## TODOS (05.09)
+
++ Review implementation of lucene indexing of common preferences (like-button)
++ Implement persistence using MongoDB
++ Implement diagnosis (time, maybe diskhits)
+
 ## notes
 
 
 ## current objectives
-
++ define likebutton protocol
++ implement data queries
 + get in touch with current java development style
     + build/deployment
     + TDD
+
+## future objectives
+
 + make familiar with [HBase](technologyHBase) and [Hadoop](technologyHadoop)
     + find and document performance tweaks
     + benchmarking
@@ -17,14 +27,6 @@
         + (sharded) file output
         + get data into hadoop and read by recommender engine
         + perhaps writing the results back to hadoop or eventually into hbase
-
-
-
-
-## future objectives
-+ define likebutton protocol
-+ implement data queries
-+ ...
 + define security tests
 
 ## mahout
