@@ -14,12 +14,12 @@ found in the [blog post of Sree](http://srijiths.wordpress.com/2012/02/17/instal
 extract the source archive and switch to the directory extracted.
 
 ## Installation
-In the source directory run
-```./configure --with-quantum-depth=8```
+In the source directory run  
+`./configure --with-quantum-depth=8`  
 to configure ImageMagick using 8 bit per pixel
 
 Call  
-```make```
-to compile ImageMagick and then
-```sudo make install```
+`make`  
+to compile ImageMagick and then  
+`sudo make install`  
 to install it on your system.
