@@ -45,6 +45,7 @@ as your next step.
 
 To make Eclipse aware of JMagick you can either import the JAR file that has been created during the installation of JMagick and can be found in:  
 >/usr/local/lib/jmagick-6.4.0.jar  
+
 or you can use Maven.
 
 To include JMagick via Maven use the following dependency:  
@@ -58,8 +59,8 @@ To include JMagick via Maven use the following dependency:
 
 If you do so please notice that the version numbers do not match and some functions shown in Eclipse are not available on your system in the legacy version of ImageMagick that you have installed.
 
-In addition you have to add JMagick to the java library path.
-You can do this in Eclipse in the run configuration. Just add  
+In addition you have to add JMagick to the java library path.  
+For Eclipse you can do this in the run configuration. Just add  
 >-Djava.library.path=/usr/local/lib/  
 
 to the VM arguments field in the tab 'Arguments'.
