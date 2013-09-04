@@ -75,6 +75,8 @@ A database will hold the meta data of an image.
 ## Features
 
 ## Technologies
+* [ImageMagick](technologyImageMagick)
+
 * this paper describes facebooks architecture: http://static.usenix.org/event/osdi10/tech/full_papers/Beaver.pdf but their technology is not open sourced: http://www.quora.com/Is-Facebook-going-to-open-source-Haystack
 
 * http://highscalability.com/flickr-architecture and http://highscalability.com/blog/2012/6/20/ask-highscalability-how-do-i-organize-millions-of-images.html
