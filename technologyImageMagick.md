@@ -9,6 +9,7 @@ Make sure to install the libraries for the image formats you want to support:
 and also some additional libraries
 * compression: zlib1g-dev
 * c routines: libglib2.0-dev
+* Magick core: libMagickCore4
 
 found in the [blog post of Sree](http://srijiths.wordpress.com/2012/02/17/installing-imagemagick-in-ubuntu-11-04/).
 extract the source archive and switch to the directory extracted.
@@ -23,3 +24,14 @@ Call
 to compile ImageMagick and then  
 `sudo make install`  
 to install it on your system.
+
+Verify a proper installation via  
+`identify -version`
+
+You should see
+>Version: ImageMagick 6.4.0 09/04/13 Q8 http://www.imagemagick.org
+>Copyright: Copyright (C) 1999-2008 ImageMagick Studio LLC
+
+Now you have to make the JMagick libraries available on your system:
+Copy the extract files into '/usr/local/lib/' via  
+`sudo cp *.so /usr/local/lib/`
