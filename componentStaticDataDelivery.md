@@ -62,15 +62,15 @@ Explanation of this response:
 
 Use the following table for easier navigation:
 
-| type/detail | person | band | record | song | genre | town | venue | event |
+| type/detail | person | band | record | song | genre | city | venue | event |
 | :---------: | ------ | ---- | ------ | ---- | ----- | ---- | ----- | ----- |
-| **symbol** | [person/symbol](#person-symbol) | [band/symbol](#band-symbol) | [record/symbol](#record-symbol) | [song/symbol](#song-symbol) | [genre/symbol](#genre-symbol) | [town/symbol](#town-symbol) | [venue/symbol](#venue-symbol) | [event/symbol](#event-symbol) |
-| **line** | [person/line](#person-line) | [band/line](#band-line) | [record/line](#record-line) | [song/line](#song-line) | [genre/line](#genre-line) | [town/line](#town-line) | [venue/line](#venue-line) | [event/line](#event-line) |
-| **paragraph** | [person/paragraph](#person-paragraph) | [band/paragraph](#band-paragraph) | [record/paragraph](#record-paragraph) |[song/paragraph](#song-paragraph) | [genre/paragraph](#genre-paragraph) | [town/paragraph](#town-paragraph) | [venue/paragraph](#venue-paragraph) | [event/paragraph](#event-paragraph) |
-| **profile** | [person/profile](#person-profile) | [band/profile](#band-profile) | [record/profile](#record-profile) |[song/profile](#song-profile) | [genre/profile](#genre-profile) | [town/profile](#town-profile) | [venue/profile](#venue-profile) | [event/profile](#event-profile) |
-| **tooltip** | [person/tooltip](#person-tooltip) | [band/tooltip](#band-tooltip) | [record/tooltip](#record-tooltip) |[song/tooltip](#song-tooltip) | [genre/tooltip](#genre-tooltip) | [town/tooltip](#town-tooltip) | [venue/tooltip](#venue-tooltip) | [event/tooltip](#event-tooltip) |
-| **search_entry** | [person/search_entry](#person-search_entry) | [band/search_entry](#band-search_entry) | [record/search_entry](#record-search_entry) |[song/search_entry](#song-search_entry) | [genre/search_entry](#genre-search_entry) | [town/search_entry](#town-search_entry) | [venue/search_entry](#venue-search_entry) | [event/search_entry](#event-search_entry) |
-| **search_detailed** | [person/search_detailed](#person-search_detailed) | [band/search_detailed](#band-search_detailed) | [record/search_detailed](#record-search_detailed) |[song/search_detailed](#song-search_detailed) | [genre/search_detailed](#genre-search_detailed) | [town/search_detailed](#town-search_detailed) | [venue/search_detailed](#venue-search_detailed) | [event/search_detailed](#event-search_detailed) |
+| **symbol** | [person/symbol](#person-symbol) | [band/symbol](#band-symbol) | [record/symbol](#record-symbol) | [song/symbol](#song-symbol) | [genre/symbol](#genre-symbol) | [city/symbol](#city-symbol) | [venue/symbol](#venue-symbol) | [event/symbol](#event-symbol) |
+| **line** | [person/line](#person-line) | [band/line](#band-line) | [record/line](#record-line) | [song/line](#song-line) | [genre/line](#genre-line) | [city/line](#city-line) | [venue/line](#venue-line) | [event/line](#event-line) |
+| **paragraph** | [person/paragraph](#person-paragraph) | [band/paragraph](#band-paragraph) | [record/paragraph](#record-paragraph) |[song/paragraph](#song-paragraph) | [genre/paragraph](#genre-paragraph) | [city/paragraph](#city-paragraph) | [venue/paragraph](#venue-paragraph) | [event/paragraph](#event-paragraph) |
+| **profile** | [person/profile](#person-profile) | [band/profile](#band-profile) | [record/profile](#record-profile) |[song/profile](#song-profile) | [genre/profile](#genre-profile) | [city/profile](#city-profile) | [venue/profile](#venue-profile) | [event/profile](#event-profile) |
+| **tooltip** | [person/tooltip](#person-tooltip) | [band/tooltip](#band-tooltip) | [record/tooltip](#record-tooltip) |[song/tooltip](#song-tooltip) | [genre/tooltip](#genre-tooltip) | [city/tooltip](#city-tooltip) | [venue/tooltip](#venue-tooltip) | [event/tooltip](#event-tooltip) |
+| **search_entry** | [person/search_entry](#person-search_entry) | [band/search_entry](#band-search_entry) | [record/search_entry](#record-search_entry) |[song/search_entry](#song-search_entry) | [genre/search_entry](#genre-search_entry) | [city/search_entry](#city-search_entry) | [venue/search_entry](#venue-search_entry) | [event/search_entry](#event-search_entry) |
+| **search_detailed** | [person/search_detailed](#person-search_detailed) | [band/search_detailed](#band-search_detailed) | [record/search_detailed](#record-search_detailed) |[song/search_detailed](#song-search_detailed) | [genre/search_detailed](#genre-search_detailed) | [city/search_detailed](#city-search_detailed) | [venue/search_detailed](#venue-search_detailed) | [event/search_detailed](#event-search_detailed) |
 
 #### type="person"
 
@@ -90,7 +90,7 @@ Use the following table for easier navigation:
         "name": "Schmelzeisen",
         "firstname": "Lukas",
         "url": "/user/Lukas+Schmelzeisen",
-        "town": like type="town" detail="symbol",
+        "city": like type="city" detail="symbol",
         "birthday": "1993-01-14"
     }
 
@@ -101,7 +101,7 @@ Use the following table for easier navigation:
         "name": "Schmelzeisen",
         "firstname": "Lukas",
         "url": "/user/Lukas+Schmelzeisen",
-        "town": like type="town" detail="symbol",
+        "city": like type="city" detail="symbol",
         "birthday": "1993-01-14",
         "genres": [
             like type="genre" detail="symbol",
@@ -168,7 +168,7 @@ Use the following table for easier navigation:
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
         "foundation": "1995",
-        "town": like type="town" detail="symbol",
+        "city": like type="city" detail="symbol",
         "genre": [
             like type="genre" detail="symbol",
             ...
@@ -186,7 +186,7 @@ Use the following table for easier navigation:
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
         "foudation": "1995",
-        "town": like type="town" detail="symbol",
+        "city": like type="city" detail="symbol",
         "webpage": like type="webpage" detail="symbol"
         "genre": [
             like type="genre" detail="symbol",
@@ -319,42 +319,42 @@ Use the following table for easier navigation:
 
     TODO
 
-#### type="town"
+#### type="city"
 
-##### <a id="town-symbol"></a>detail="symbol"
+##### <a id="city-symbol"></a>detail="symbol"
 
     {
         "id": "234ea28f-8d7b-4eca-8525-ce486180350b",
         "name": "Helsinki",
-        "url": "/town/helsinki"
+        "url": "/city/helsinki"
     }
 
-##### <a id="town-line"></a>detail="line"
+##### <a id="city-line"></a>detail="line"
 
     {
         "id": "234ea28f-8d7b-4eca-8525-ce486180350b",
         "name": "Helsinki",
-        "url": "/town/helsinki",
+        "url": "/city/helsinki",
         "country": "Finnland"
     }
 
-##### <a id="town-paragraph"></a>detail="paragraph"
+##### <a id="city-paragraph"></a>detail="paragraph"
 
     TODO
 
-##### <a id="town-profile"></a>detail="profile"
+##### <a id="city-profile"></a>detail="profile"
 
     TODO
 
-##### <a id="town-tooltip"></a>detail="tooltip"
+##### <a id="city-tooltip"></a>detail="tooltip"
 
     TODO
 
-##### <a id="town-search_entry"></a>detail="search_entry"
+##### <a id="city-search_entry"></a>detail="search_entry"
 
     TODO
 
-##### <a id="town-search_detailed"></a>detail="search_detailed"
+##### <a id="city-search_detailed"></a>detail="search_detailed"
 
     TODO
 
@@ -374,7 +374,7 @@ Use the following table for easier navigation:
         "id": "f2bdf428-0128-4c07-9c03-366c5a3fa288",
         "name": "Druckluftkammer",
         "url": "/venue/druckluftkammer",
-        "town": like type="town" detail="symbol"
+        "city": like type="city" detail="symbol"
     }
 
 ##### <a id="venue-paragraph"></a>detail="paragraph"
@@ -443,7 +443,7 @@ New Entities can be created by sending a Create-Request are sent via POST.
 | Parameter Name | Type | Description |
 | -------------- | ---- | ----------- |
 | id | Entity-ID | The ID for the new Entity. |
-| type | Enum | The type for the new Entity can be either: `person`, `band`, `record`, `song`, `genre`, `town`, `venue`, `event`. |
+| type | Enum | The type for the new Entity can be either: `person`, `band`, `record`, `song`, `genre`, `city`, `venue`, `event`. |
 
 Remaining fields depend on the `type` specified.
 
@@ -462,7 +462,7 @@ Remaining fields depend on the `type` specified.
 | -------------- | ---- | ----------- |
 | name | String | The band's name. |
 | foundation | Date | The official band foundation date. |
-| town | Town-ID | The town the band was formed in / is currently located in. |
+| city | City-ID | The city the band was formed in / is currently located in. |
 | members | Person-ID[] | Comma separated list of Person-IDs of the members in the band. |
 | genres | Genre-ID[] | Comma separated list of Genre-IDs of the genres the band plays. |
 | bio | String | The biography of the band to be displayed in the profile |
@@ -492,11 +492,11 @@ Remaining fields depend on the `type` specified.
 | name | String | The genre's name. |
 | description | String | Description of the genre. |
 
-#### type="town"
+#### type="city"
 
 | Parameter Name | Type | Description |
 | -------------- | ---- | ----------- |
-| name | String | The town's name. |
+| name | String | The city's name. |
 | position | Position? | TODO |
 
 #### type="venue"
@@ -505,7 +505,7 @@ Remaining fields depend on the `type` specified.
 | -------------- | ---- | ----------- |
 | name | String | The venue's name. |
 | position | Position? | TODO |
-| town | Town-ID | The Town-ID of the town the band is located in. |
+| city | City-ID | The City-ID of the city the band is located in. |
 
 #### type="event"
 
@@ -522,9 +522,9 @@ Remaining fields depend on the `type` specified.
 ## Open Questions
 
 * Images?
-* Is SDD enough? Suppose we need a list of all towns in the database (for example this might be needed for autocompletion when the user selects his home town). Can and should SDD be able to do this?
+* Is SDD enough? Suppose we need a list of all citys in the database (for example this might be needed for autocompletion when the user selects his home city). Can and should SDD be able to do this?
 * How do URLs work? Do we just assign a unique string identifier?
-* For example a town has a list of all bands in it. Realistically we want that sorted by rating. Which components are responsible?
+* For example a city has a list of all bands in it. Realistically we want that sorted by rating. Which components are responsible?
 * Format for profile/bio/description? Maybe Markdown? Or Wiki-Style?
 * [[componentSearch]] usually doesn't want to show band biographies. However if a keyword of the seach query would match on the band bio, it would then be nice to display a highlighted snippet of the bio. However if SDD doesn't returned bios because most of the time they aren't needed, Search can't do highlighting, requiring SDD to do it. Should highlighting be part of SDD?
 * What happens when a Entity (for example a Band) is deleted? Do we delete all relating Entities (Songs) or do we keep them? Do we delete at all or just mark as no longer visible?
