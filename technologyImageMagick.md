@@ -63,5 +63,10 @@ In addition you have to add JMagick to the java library path.
 For Eclipse you can do this in the run configuration. Just add  
 >-Djava.library.path=/usr/local/lib/  
 
-to the VM arguments field in the tab 'Arguments'.
+to the VM arguments field in the tab 'Arguments'.  
 Source: http://stackoverflow.com/questions/3553415/jmagick-error-when-trying-to-load-a-file-unsatisfiedlink
+
+In any other use case you will have to set the environment variable `LD_LIBRARY_PATH` e.g. by appending  
+>LD_LIBRARY_PATH DEFAULT=/usr/local/lib/  
+to your '.pam_environment' file.  
+**Do not forget to relog after that.**
