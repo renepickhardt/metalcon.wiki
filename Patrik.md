@@ -1,11 +1,15 @@
-## TODOS (05.09)
+## TODOS (06.09 - 09.09)
+
++ Implement graph indexing with Lucene
++ Implement persistence using MongoDB
+   + define JSON
+   + add JSON dependencies
++ Implement diagnosis (time, maybe diskhits)
++ Implement JUnit tests
+
+## DONE
 
 + Review implementation of lucene indexing of common preferences (like-button)
-+ Implement persistence using MongoDB
-+ Implement diagnosis (time, maybe diskhits)
-
-## notes
-
 
 ## current objectives
 + define likebutton protocol
@@ -29,11 +33,53 @@
         + perhaps writing the results back to hadoop or eventually into hbase
 + define security tests
 
-## mahout
+## notes
 
-example Data set
+### lucene
+
+**Combining lucene queries with logical AND to build intersections** 
+
+    public static double wikipediaDistance(String term0, String term1) throws ParseException, IOException {
+
+		Query query0 = parser.parse(term0);
+		Query query1 = parser.parse(term1);
+
+		BooleanQuery combiQuery0 = new BooleanQuery();
+		combiQuery0.add(query0, BooleanClause.Occur.MUST);
+		TopDocs results0 = searcher.search(combiQuery0, 1);
+
+		BooleanQuery combiQuery1 = new BooleanQuery();
+		combiQuery1.add(query1, BooleanClause.Occur.MUST);
+		TopDocs results1 = searcher.search(combiQuery1, 1);
+
+		BooleanQuery query0AND1 = new BooleanQuery();
+		query0AND1.add(combiQuery0, BooleanClause.Occur.MUST);
+		query0AND1.add(combiQuery1, BooleanClause.Occur.MUST);
+
+		TopDocs results0AND1 = searcher.search(query0AND1, 1);
+
+		if(results0.totalHits < 1 || results1.totalHits < 1|| results0AND1.totalHits < 1) {
+			return 0;
+		}
+
+		double log0, log1 , logCommon, maxlog, minlog;
+		log0 = Math.log(results0.totalHits);
+		log1 = Math.log(results1.totalHits);
+		logCommon = Math.log(results0AND1.totalHits);
+		maxlog = Math.max(log0, log1);
+		minlog = Math.min(log0, log1);
+
+		return 1 - 0.5 * (maxlog - logCommon) / (Math.log(reader.numDocs()) - minlog); 
+
+	}
+
+
+### mahout
+
+#### example Data set
 http://www.grouplens.org/node/73
 
+#### interaction
 format of **rating.dat** `UserID::MovieID::Rating::Timestamp`
 
 alter to following representation `userid,itemid,rating`
@@ -50,9 +96,9 @@ alter to following representation `userid,itemid,rating`
     Recommender cachingRecommender = new
     CachingRecommender(recommender);
 
-## Hadoop
+### Hadoop
 
-### interaction
+#### interaction
 
     import java.io.File;
     import java.io.IOException;
