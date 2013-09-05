@@ -22,14 +22,15 @@ This component serves as a data store to provide content that will be edited rar
 
 ### <a id="api-read"></a>Read
 
-SDD delivers data for a specific Entity-ID. Data can be requested by a GET-Request:
+SDD delivers data for specific Entity-IDs. SDD returns content for a specific purpose. You can 
 
-| Parameter Name | Type | Default | Description |
-| -------------- | ---- | ------- | ----------- |
-| id | Entity-ID | | The ID to return data for. |
-| detail | Enum | | Determines what type of information should be returned. See the following table for a list of possibilities. |
+You request data from SDD by submitting comma-separated `id:detail` pairs. An example request might look like this:
 
-Values for field `detail`:
+     http://sdd.domain/read?E8CFBCD86A523406:search_entry,E8CFBCD86A523406:search_detailed,2F17A7D011F9640F:symbol
+
+An `id` is a specific Entity-ID you wish to get recieve information about.
+
+The `detail` field controls the amount of information that is returned. Possible values:
 
 | detail | Description |
 | ------ | ----------- |
@@ -41,74 +42,68 @@ Values for field `detail`:
 | search_entry | One entry in returned search results. |
 | search_detailed | Big "semantic display" at the search side. |
 
-The format of the response is highly dependent on the type of entity requested. The response is always in JSON though. It looks like this:
+The JSON-Response would look like this:
 
     {
-        "request": {
-            "id": "a67cc250-13d6-11e3-8ffd-0800200c9a66",
-            "detail": "profile"
-        },
-        "type": "band",
-        "entity": ...
+        "E8CFBCD86A523406:search_entry": { ... },
+        "E8CFBCD86A523406:search_detailed": { ... },
+        "2F17A7D011F9640F:symbol": { ... }
     }
 
-Explanation of this response:
+The response is a JSON-Object that assings each requested `id:detail` pair to a JSON-Object. The format of that object depends on the Entity-Type of the submitted `id` and the `detail`. See the following section for details.
 
-| Field name | Type | Description |
-| ---------- | ---- | ----------- |
-| request | Object | Mirrors the request the server recieved. |
-| type | Enum | Stores what type the entity requested is. |
-| entity | Object | This depends strongly on the `detail`-Request-Parameter and the entity type, see the sections following this for more information. |
+Use this table for easier navigation:
 
-Use the following table for easier navigation:
-
-| type/detail | person | band | record | song | genre | city | venue | event |
+| type:detail | person | band | record | song | genre | city | venue | event |
 | :---------: | ------ | ---- | ------ | ---- | ----- | ---- | ----- | ----- |
-| **symbol** | [person/symbol](#person-symbol) | [band/symbol](#band-symbol) | [record/symbol](#record-symbol) | [song/symbol](#song-symbol) | [genre/symbol](#genre-symbol) | [city/symbol](#city-symbol) | [venue/symbol](#venue-symbol) | [event/symbol](#event-symbol) |
-| **line** | [person/line](#person-line) | [band/line](#band-line) | [record/line](#record-line) | [song/line](#song-line) | [genre/line](#genre-line) | [city/line](#city-line) | [venue/line](#venue-line) | [event/line](#event-line) |
-| **paragraph** | [person/paragraph](#person-paragraph) | [band/paragraph](#band-paragraph) | [record/paragraph](#record-paragraph) |[song/paragraph](#song-paragraph) | [genre/paragraph](#genre-paragraph) | [city/paragraph](#city-paragraph) | [venue/paragraph](#venue-paragraph) | [event/paragraph](#event-paragraph) |
-| **profile** | [person/profile](#person-profile) | [band/profile](#band-profile) | [record/profile](#record-profile) |[song/profile](#song-profile) | [genre/profile](#genre-profile) | [city/profile](#city-profile) | [venue/profile](#venue-profile) | [event/profile](#event-profile) |
-| **tooltip** | [person/tooltip](#person-tooltip) | [band/tooltip](#band-tooltip) | [record/tooltip](#record-tooltip) |[song/tooltip](#song-tooltip) | [genre/tooltip](#genre-tooltip) | [city/tooltip](#city-tooltip) | [venue/tooltip](#venue-tooltip) | [event/tooltip](#event-tooltip) |
-| **search_entry** | [person/search_entry](#person-search_entry) | [band/search_entry](#band-search_entry) | [record/search_entry](#record-search_entry) |[song/search_entry](#song-search_entry) | [genre/search_entry](#genre-search_entry) | [city/search_entry](#city-search_entry) | [venue/search_entry](#venue-search_entry) | [event/search_entry](#event-search_entry) |
-| **search_detailed** | [person/search_detailed](#person-search_detailed) | [band/search_detailed](#band-search_detailed) | [record/search_detailed](#record-search_detailed) |[song/search_detailed](#song-search_detailed) | [genre/search_detailed](#genre-search_detailed) | [city/search_detailed](#city-search_detailed) | [venue/search_detailed](#venue-search_detailed) | [event/search_detailed](#event-search_detailed) |
+| **symbol** | [person:symbol](#person-symbol) | [band:symbol](#band-symbol) | [record:symbol](#record-symbol) | [song:symbol](#song-symbol) | [genre:symbol](#genre-symbol) | [city:symbol](#city-symbol) | [venue:symbol](#venue-symbol) | [event:symbol](#event-symbol) |
+| **line** | [person:line](#person-line) | [band:line](#band-line) | [record:line](#record-line) | [song:line](#song-line) | [genre:line](#genre-line) | [city:line](#city-line) | [venue:line](#venue-line) | [event:line](#event-line) |
+| **paragraph** | [person:paragraph](#person-paragraph) | [band:paragraph](#band-paragraph) | [record:paragraph](#record-paragraph) |[song:paragraph](#song-paragraph) | [genre:paragraph](#genre-paragraph) | [city:paragraph](#city-paragraph) | [venue:paragraph](#venue-paragraph) | [event:paragraph](#event-paragraph) |
+| **profile** | [person:profile](#person-profile) | [band:profile](#band-profile) | [record:profile](#record-profile) |[song:profile](#song-profile) | [genre:profile](#genre-profile) | [city:profile](#city-profile) | [venue:profile](#venue-profile) | [event:profile](#event-profile) |
+| **tooltip** | [person:tooltip](#person-tooltip) | [band:tooltip](#band-tooltip) | [record:tooltip](#record-tooltip) |[song:tooltip](#song-tooltip) | [genre:tooltip](#genre-tooltip) | [city:tooltip](#city-tooltip) | [venue:tooltip](#venue-tooltip) | [event:tooltip](#event-tooltip) |
+| **search_entry** | [person:search_entry](#person-search_entry) | [band:search_entry](#band-search_entry) | [record:search_entry](#record-search_entry) |[song:search_entry](#song-search_entry) | [genre:search_entry](#genre-search_entry) | [city:search_entry](#city-search_entry) | [venue:search_entry](#venue-search_entry) | [event:search_entry](#event-search_entry) |
+| **search_detailed** | [person:search_detailed](#person-search_detailed) | [band:search_detailed](#band-search_detailed) | [record:search_detailed](#record-search_detailed) |[song:search_detailed](#song-search_detailed) | [genre:search_detailed](#genre-search_detailed) | [city:search_detailed](#city-search_detailed) | [venue:search_detailed](#venue-search_detailed) | [event:search_detailed](#event-search_detailed) |
 
 #### type="person"
 
 ##### <a id="person-symbol"></a>detail="symbol"
 
     {
-        "id": "22344d66-004a-4e1e-a7ef-2c37c82d777c",
-        "name": "Schmelzeisen",
+        "id": "A07521C1B63678C0",
         "firstname": "Lukas",
+        "lastname": "Schmelzeisen",
+        "name": "Lukas Schmelzeisen",
         "url": "/user/Lukas+Schmelzeisen"
     }
 
 ##### <a id="person-line"></a>detail="line"
 
     {
-        "id": "22344d66-004a-4e1e-a7ef-2c37c82d777c",
-        "name": "Schmelzeisen",
+        "id": "2ED1F235685F5701",
         "firstname": "Lukas",
+        "lastname": "Schmelzeisen",
+        "name": "Lukas Schmelzeisen",
         "url": "/user/Lukas+Schmelzeisen",
-        "city": like type="city" detail="symbol",
+        "city": like city:symbol,
         "birthday": "1993-01-14"
     }
 
 ##### <a id="person-paragraph"></a>detail="paragraph"
 
     {
-        "id": "22344d66-004a-4e1e-a7ef-2c37c82d777c",
-        "name": "Schmelzeisen",
+        "id": "3753AC9EC13333F6",
         "firstname": "Lukas",
+        "lastname": "Schmelzeisen",
+        "name": "Lukas Schmelzeisen",
         "url": "/user/Lukas+Schmelzeisen",
-        "city": like type="city" detail="symbol",
+        "city": like city:symbol,
         "birthday": "1993-01-14",
         "genres": [
-            like type="genre" detail="symbol",
+            like genre:symbol,
             ...
         ],
         "bands": [
-            like type="bands" detail="symbol",
+            like bands:symbol,
             ...
         ]
     }
@@ -134,7 +129,7 @@ Use the following table for easier navigation:
 ##### <a id="band-symbol"></a>detail="symbol"
 
     {
-        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
+        "id": "3455421F8999E5AA",
         "name": "Ensiferum",
         "url": "/music/Ensiferum"
     }
@@ -142,11 +137,11 @@ Use the following table for easier navigation:
 ##### <a id="band-line"></a>detail="line"
 
     {
-        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
+        "id": "92E20B5A2745CC94",
         "name": "Ensiferum",
         "url": "/music/Ensiferum",
         "foundation": "1995",
-        "genre": like type="genre" detail="symbol"
+        "genre": like genre:symbol
     }
 
 ##### <a id="band-paragraph"></a>detail="paragraph"
@@ -164,17 +159,17 @@ Use the following table for easier navigation:
 ##### <a id="band-search_entry"></a>detail="search_entry"
 
     {
-        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
+        "id": "030E686B416416CD",
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
         "foundation": "1995",
-        "city": like type="city" detail="symbol",
+        "city": like city:symbol,
         "genre": [
-            like type="genre" detail="symbol",
+            like genre:symbol,
             ...
         ],
         "records: [
-            like type="record" detail="symbol",
+            like record:symbol,
             ...
         ]
     }
@@ -182,27 +177,27 @@ Use the following table for easier navigation:
 ##### <a id="band-search_detailed"></a>detail="search_detailed"
 
     {
-        "id": "50a97f86-b1ef-40ed-8a2f-dcf5043bbea1",
+        "id": "90148BFB390A055C",
         "name": "Ensiferum",
         "url": "/muic/Ensiferum",
         "foudation": "1995",
-        "city": like type="city" detail="symbol",
-        "webpage": like type="webpage" detail="symbol"
+        "city": like city:symbol,
+        "webpage": like webpage:symbol
         "genre": [
-            like type="genre" detail="symbol",
+            like genre:symbol,
             ...
         ],
         "bio": "Ensiferum (lat. 'schwerttragend') ist eine finnische Metal-Band ..."
         "members": [
-            like type="person" detail="symbol",
+            like person:symbol,
             ...
         ],
         "records": [
-            like type="record" detail="paragaph",
+            like record:paragaph,
             ...
         ],
         "songs": [
-            like type="song" detail="line",
+            like song:line,
             ...
         ]
     }
@@ -212,7 +207,7 @@ Use the following table for easier navigation:
 ##### <a id="record-symbol"></a>detail="symbol"
 
     {
-        "id": "8156e753-4706-4611-848b-761d3ea1ddd6",
+        "id": "2B6716D1DDE0BC46",
         "name": "Victory Songs",
         "url": "/record/Victory+Songs",
     }
@@ -220,7 +215,7 @@ Use the following table for easier navigation:
 ##### <a id="record-line"></a>detail="line"
 
     {
-        "id": "8156e753-4706-4611-848b-761d3ea1ddd6",
+        "id": "D24C4EC0EA15A6A6",
         "name": "Victory Songs",
         "url": "/record/Victory+Songs",
         "release": "2007-03-28"
@@ -251,7 +246,7 @@ Use the following table for easier navigation:
 ##### <a id="song-symbol"></a>detail="symbol"
 
     {
-        "id": "24868dd2-9a0e-4be4-8bb3-67ce916ba44c",
+        "id": "120B79C8FD75D03E",
         "name": "Lai Lai Hei",
         "url": "/song/Lai+Lai+Hei"
     }
@@ -259,11 +254,11 @@ Use the following table for easier navigation:
 ##### <a id="song-line"></a>detail="line"
 
     {
-        "id": "24868dd2-9a0e-4be4-8bb3-67ce916ba44c",
+        "id": "44DCF66332C72F21",
         "name": "Lai Lai Hei",
         "url": "/song/Lai+Lai+Hei",
         "length": "7:16",
-        "record": like type="record" detail="symbol"
+        "record": like record:symbol
     }
 ##### <a id="song-paragraph"></a>detail="paragraph"
 
@@ -290,7 +285,7 @@ Use the following table for easier navigation:
 ##### <a id="genre-symbol"></a>detail="symbol"
 
     {
-        "id": "526179b7-46bf-42c1-8e46-7fbb50dedcf3",
+        "id": "6BE8B776586FA6A5",
         "name": "Pagan Metal",
         "genre": "/genre/Pagan+Metal"
     }
@@ -324,7 +319,7 @@ Use the following table for easier navigation:
 ##### <a id="city-symbol"></a>detail="symbol"
 
     {
-        "id": "234ea28f-8d7b-4eca-8525-ce486180350b",
+        "id": "0454C25C3F0C7592",
         "name": "Helsinki",
         "url": "/city/helsinki"
     }
@@ -332,7 +327,7 @@ Use the following table for easier navigation:
 ##### <a id="city-line"></a>detail="line"
 
     {
-        "id": "234ea28f-8d7b-4eca-8525-ce486180350b",
+        "id": "476166283914E659",
         "name": "Helsinki",
         "url": "/city/helsinki",
         "country": "Finnland"
@@ -363,7 +358,7 @@ Use the following table for easier navigation:
 ##### <a id="venue-symbol"></a>detail="symbol"
 
     {
-        "id": "f2bdf428-0128-4c07-9c03-366c5a3fa288",
+        "id": "E130A37CED8BC53F",
         "name": "Druckluftkammer",
         "url": "/venue/druckluftkammer"
     }
@@ -371,10 +366,10 @@ Use the following table for easier navigation:
 ##### <a id="venue-line"></a>detail="line"
 
     {
-        "id": "f2bdf428-0128-4c07-9c03-366c5a3fa288",
+        "id": "2DA1AC7B0FB08460",
         "name": "Druckluftkammer",
         "url": "/venue/druckluftkammer",
-        "city": like type="city" detail="symbol"
+        "city": like city:symbol
     }
 
 ##### <a id="venue-paragraph"></a>detail="paragraph"
@@ -402,7 +397,7 @@ Use the following table for easier navigation:
 ##### <a id="event-symbol"></a>detail="symbol"
 
     {
-        "id": "6a7653d1-c277-48f2-80d9-87f1d7e21eb2",
+        "id": "F052D77AA7A5984E",
         "name": "Metalfest Loreley",
         "url": "/event/metalfest"
     }
@@ -410,10 +405,10 @@ Use the following table for easier navigation:
 ##### <a id="event-line"></a>detail="line"
 
     {
-        "id": "6a7653d1-c277-48f2-80d9-87f1d7e21eb2",
+        "id": "7CC8120030D01570",
         "name": "Metalfest Loreley",
         "url": "/event/metalfest",
-        "venue": like type="venue" detail="symbol"
+        "venue": like venue:symbol
     }
 
 ##### <a id="event-paragraph"></a>detail="paragraph"This depen
@@ -517,17 +512,28 @@ Remaining fields depend on the `type` specified.
 
 ### <a id="api-update"></a>Update
 
+TODO but probably very similiar to Create.
+
 ### <a id="api-delete"></a>Delete
+
+Entities can be deleted by sending a Delete-Request via POST.
+
+| Parameter Name | Type | Description |
+| -------------- | ---- | ----------- |
+| ids | Entity-ID[] | Comma separated list of Entity-IDs to be deleted. |
 
 ## Open Questions
 
-* Images?
+* Images / files in general?
 * Is SDD enough? Suppose we need a list of all citys in the database (for example this might be needed for autocompletion when the user selects his home city). Can and should SDD be able to do this?
 * How do URLs work? Do we just assign a unique string identifier?
 * For example a city has a list of all bands in it. Realistically we want that sorted by rating. Which components are responsible?
 * Format for profile/bio/description? Maybe Markdown? Or Wiki-Style?
 * [[componentSearch]] usually doesn't want to show band biographies. However if a keyword of the seach query would match on the band bio, it would then be nice to display a highlighted snippet of the bio. However if SDD doesn't returned bios because most of the time they aren't needed, Search can't do highlighting, requiring SDD to do it. Should highlighting be part of SDD?
 * What happens when a Entity (for example a Band) is deleted? Do we delete all relating Entities (Songs) or do we keep them? Do we delete at all or just mark as no longer visible?
+* `type` field necessary for create request?
+* Priority queue?
+* Response style?
 
 ## Responsible Developers
 * [[Lukas]]
