@@ -50,6 +50,7 @@ There will be various news stream item types allowed.
 * hover effects (for example display buttons only when hovering over the box you need the buttons for)
 * social interactions (comments/shares/likes)
 * formatting the message box(picture on left side / name on top/ etc)
+* Infinite scrolling of the page
 
 ### Possible Technology Solutions
 * for the Link detection as used by Google+:
@@ -59,6 +60,6 @@ There will be various news stream item types allowed.
  * https://github.com/kswedberg/jquery-expander
  * http://david-carmona.com/development/collapsible-div-with-javascript
  * http://qtip2.com/
-
+* http://www.infinite-scroll.com/
 ## Responsible Developer
 Sebastian
