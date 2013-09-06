@@ -1,8 +1,8 @@
 Don't hesitate to fill in some proposals!
 
 # Next socialising event
-Tue, 10th Sep - 18pm - 21pm (baking session...)
-Tue, 10th Sep - 21pm
++ Tue, 10th Sep - 18pm - 21pm (baking session...)
++ Tue, 10th Sep - 21pm
 
 ##Proposal
 + playing some pool-billard/ darts at chicago (100 meters next Marcel's home [baking location])
