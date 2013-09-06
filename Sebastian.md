@@ -2,15 +2,17 @@
 still working on components news stream server: get it ready for release 1.0  
 prepare to start with new components (APIs only, at first)
 
-### Morning (27.08.13) - DONE
+### 06.09.13 - DONE
 
-* configured Ubuntu on laptop rather than VM
-* created image server project using git flow
-* installed and started Graphity on Tobi's machine
+* mongoDB installed
+* database for meta data implemented with tests
 
-### Evening (27.08.13) - TODO
+### 09.09.13) - TODO
 
-* create API specification for image server with Christian
+* use /tmp rather than /dev/shm
+* implement the download of external images
+* implement and test database for image meta data
+* create a caching layer
 
 ## Future work
 
