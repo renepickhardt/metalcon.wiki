@@ -1,18 +1,20 @@
 ## Currently
-still working on components news stream server: get it ready for release 1.0  
-prepare to start with new components (APIs only, at first)
+working on image storage server and the development of our global data model
+will work on the music storage server when the current component is finished
+will work on the global data flow model when the current model ist finished
 
 ### 06.09.13 - DONE
 
 * mongoDB installed
 * database for meta data implemented with tests
 
-### 09.09.13) - TODO
+### 09.09.13 - TODO
 
 * use /tmp rather than /dev/shm
 * implement the download of external images
 * implement and test database for image meta data
 * create a caching layer
+* start with the next component (music storage server)
 
 ## Future work
 
