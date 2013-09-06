@@ -19,4 +19,5 @@ Now you have to add the dependecy for the Java driver for MongoDB.
     </dependency>
 
 ## Working with MongoDB
-in progress
+a short tutorial for an easy start:  
+http://www.mkyong.com/mongodb/java-mongodb-hello-world-example/
