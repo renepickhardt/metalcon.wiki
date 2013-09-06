@@ -10,10 +10,10 @@ In the following list we try to classify the pages, whose view types are differe
 * [[viewSettings]]
   * supporting metalcon e.g. with entering bands, venues, albums, events or different options
   * set own settings e.g. changing password, privacy settings and notification settings
-
-### Outdated views
 * [[viewEventPage]]
   * displays a listed overview about all existing events at metalcon
+
+### Outdated views
 * [[viewProfilePage]]
   * view own profile (logged in)
   * view other profile (logged in)
