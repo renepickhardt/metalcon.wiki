@@ -6,6 +6,8 @@ This is only a draft. Changes to this are welcome.
 
 To open this UML diagram in Eclipse you need to install the [Papyrus Plugin](http://www.eclipse.org/papyrus/).
 
+Every class in the diagram are subclasses of `Entity`. But not all Entities are `Accessible`.
+
 Not all Entities implement all Interfaces. Here is a list about which implement which:
 
 | Entity / Interface | Likeable | Commentable | Linkable | Authorable | Positionable | Extable | Hostable |
