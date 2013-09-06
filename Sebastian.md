@@ -1,7 +1,5 @@
 ## Currently
-working on image storage server and the development of our global data model
-will work on the music storage server when the current component is finished
-will work on the global data flow model when the current model ist finished
+working on image storage server (more precisely: database for meta data) and the development of our global data model
 
 ### 06.09.13 - DONE
 
@@ -18,6 +16,8 @@ will work on the global data flow model when the current model ist finished
 
 ## Future work
 
+* music storage server when the current component is finished
+* global data flow model when the current model ist finished
 * solve open bugs for the news stream server
 
 ## What I've done
