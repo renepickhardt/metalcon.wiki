@@ -17,6 +17,8 @@ found in the [blog post of Sree](http://srijiths.wordpress.com/2012/02/17/instal
 extract the source archive and switch to the directory extracted.
 
 ## Installation
+
+### ImageMagick
 In the source directory run  
 `./configure --with-quantum-depth=8`  
 to configure ImageMagick using 8 bit per pixel
@@ -34,6 +36,7 @@ You should see
 >Version: ImageMagick 6.4.0 09/04/13 Q8 http://www.imagemagick.org  
 >Copyright: Copyright (C) 1999-2008 ImageMagick Studio LLC
 
+### JMagick
 Now you switch to the JMagick source code directory an call again  
 `./configure --with-quantum-depth=8`  
 
