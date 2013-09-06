@@ -1,11 +1,13 @@
 Don't hesitate to fill in some proposals!
 
 # Next socialising event
-Tue, 27th Aug - 19pm
+Tue, 10th Sep - 18pm - 21pm (baking session...)
+Tue, 10th Sep - 21pm
 
 ##Proposal
++ playing some pool-billard/ darts at chicago (100 meters next Marcel's home [baking location])
 + watching _The social network_
-+ i could bring some microwave popcorn
++ i could bring some microwave popcorn (or buy some popcorn at REWE)
 
 **activity:** pending
 
@@ -19,6 +21,7 @@ Tue, 27th Aug - 19pm
 + florinsmarkt
 + gecko lounge
 + pin up (bowling center)
++ chicago-koblenz (billard center [+ darts] in Rauental/Moselweiß [near Marienhof])
 
 ## activity
 + watching movie (movie-night)
