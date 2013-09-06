@@ -1,17 +1,18 @@
 ## Currently working on
 
 * [[componentSearch]]
+* [[componentStaticDataDelivery]]
+* [[datascheme]]
 
 ## ToDo
+* Keeping data scheme up to date / incorporate discussed changes.
+* Finishing SDD API.
+* Finding SDD back end datastore and caching datastore.
+* Implementing SDD.
 * Finding and documenting requirements for [[componentSearch]]
-* Designing REST-API for search requirements.
-* Designing Solr `schema.xml` for metalcon intern data.
-* Learning how to create additional (Solr/Lucene) search indices on the fly, testing how performant this is.
-* Finding a datastore and learning how to access it for metalcon intern data.
-* Implementing API as a Java-Servlet.
-* Implementing query Spellchecking / Suggesting.
-* Implementing faceting.
-* Developing a ranking algorithm for sorting search results.
+* Finishing API for search requirements, and accordance with SDD API.
+* Testing how performant creating lots of Solr cores is.
+* Implementing Search.
 
 ## Stuff I've done so far
 
