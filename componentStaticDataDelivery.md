@@ -22,8 +22,6 @@ This component serves as a data store to provide content that will be edited rar
 
 ### <a id="api-read"></a>Read
 
-SDD delivers data for specific Entity-IDs. SDD returns content for a specific purpose. You can 
-
 You request data from SDD by submitting comma-separated `id:detail` pairs. An example request might look like this:
 
      http://sdd.domain/read?E8CFBCD86A523406:search_entry,E8CFBCD86A523406:search_detailed,2F17A7D011F9640F:symbol
