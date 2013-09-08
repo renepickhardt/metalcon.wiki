@@ -12,12 +12,9 @@ In the following list we try to classify the pages, whose view types are differe
   * set own settings e.g. changing password, privacy settings and notification settings
 * [[viewEventPage]]
   * displays a listed overview about all existing events at metalcon
+* [[viewProfilePage]]
 
 ### Outdated views
-* [[viewProfilePage]]
-  * view own profile (logged in)
-  * view other profile (logged in)
-  * public view (logged out)
 * [[viewCityPage]]
   * displays information from the city, you set to your place of residence
 * [[viewPersonalMailbox]]
