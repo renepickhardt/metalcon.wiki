@@ -1,45 +1,43 @@
 * Back to Overview? --> [[Views]]
 
 ## What should be accomplished here?
-### User
-* Header
-   * Band logo (logo.gif --> no default font) with city of foundation below
-* Band photo
-* Like button
-   * Adding this band to user's favored bands' list
-* 'Fan' Counter
-   * Shows number of like button clicks
-   * Shows around max. 6-8 friends if they're also fans from this band
-   * Show all friend-fans if more than 6-8
-* Sharing this band page
-   * Sending a message to a friend (metalcon intern)
-   * Sending an email to any person (metalcon extern)
-* Band biography text
-* Band members' list
-   * Table w/ 2 columns: name, instrument
-   * Band admin should named as last 'member' in the list
-* released albums
-   * List with all studio albums, live albums, EPs, LPs, Slits, Singles
-   * Chage list (add, edit, remove an album)
-* Change band data
-   * Request for changing any data which will be validated by an admin
-   * Biography, member list
-* Report this band to an metalcon admin
-* Displayed analogical bands (same genre)
-* Photo glleries
-   * Photos should be possibly uploaded from the band itself or linked to the page by galleries from users
-* Band's future events
-* Discussions about this band
-   * Starting new discussions
-   * Commenting existing discussions
-   * Show all discussions (if whole list isn't displayed)
-
-### Band member/ admin (inherits all aspects from 'User')
-* Changing all band data on this page
-* Changing band photo
-* "Shout to your crowd"-entry as this band
-* Band Settings
-   * Change data, photos, logos, admins, albums, events
+* _every user:_ watch and change band data: add (if not exist yet), edit or delete)
+  * band's logo (jpg/ png file) 
+     * uploading a new band logo
+  * band's name (stadard font)
+  * music genre
+  * city of foundation
+  * external homepage link
+  * band photo (don't be confused with band's logo!)
+     * uploading a new band photo
+  * band biography text field
+  * band members' list
+     * table with 2 columns: name, instrument(s)
+     * band admin named at last 'member' in the list
+* like button
+  * adding this band to user's favored bands' list
+  * if already liked this band: dislike button for removing this band 
+* 'fan' counter
+  * number of like button clicks
+  * shows < 5 friends if they're also fans from this band
+  * if less than 8 friends available, show random remaining users
+  * show all friend-fans if more than 6-8 --> [[viewAllFriendFans]]
+  * released records
+     * list with all studio albums, live albums, EPs, LPs, Slits, Singles
+     * link: "watch all" records (if > 4 releases) --> [[viewAllRecords]]
+     * "Any record missing?" --> [[viewNewRecord]]
+* report this band to a metalcon admin
+* <5 similar bands (same genre)
+* photo galleries
+  * photos can be published by all users
+* band's future events (show < 5)
+  * if more than 4 events: "show all" --> [[viewAllEvents]]
+  * "Any event missing?" --> [[viewNewEvent]]
+* discussions about this band
+   * starting new discussions
+   * commenting existing discussions
+   * show all discussions (if whole list isn't displayed)
+* _band admin:_ "Shout to your crowd"-entry as this band
 
 ## Interaction with news feed 
 * New... 
