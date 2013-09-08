@@ -1,33 +1,91 @@
 * Back to Overview? --> [[Views]]
+* Anything missing? Please feel free to add anything you want!
+
+## Questions
+* How will the feature "shout to your crowd" looks like?
+  * Will this feature replace the status messages?
+* Will there still exist a shout box at a profile's bottom?
+* proposal for personal data: hair length?
 
 ## What should be accomplished on the profile page?
-* Profile's public view (displayed for non-registered user)
-  * Header (user's nickname)
-  * Profile picture
-  * Friends list
-  * Last 'shout to your crowd' update
-  * Personal data ('about me' text,  job, interests, extern website link)
-  * Favored bands
-  * Bought Music albums
-* Other's profile (inherits all aspects from 'profile's public view')
-  * Similarities with your own profile data (friends, bands, albums, locations, events)
-     * No separate view Page, should be displayed like auto-complete suggestions)
-  * General data (real name, registration date, gender, birthday, region)
-  * Photo gallery
-  * Discussions, the user started or participates
-  * Favored venues
-     * Display all venues or maximized number of venues?
-  * Appealed events
-     * Display events maximized number of 5!
-  * Shout box 
-  * User's favorite play list (e.g. ~100 tracks)
-    * Separate view page if play list >10 tracks (?)
-  * User's last activities (e.g. using 'like button' anywhere on metalcon)
-    * How much content will be displayed? (sub view for showing more activities?)
-* Own profile (inherits all aspects from 'other's profile')
-  * Changeability for adjustable profile data
-  * Feature 'Who visited your profile page last?'
-  * Creating a personal favorite play list (e.g. ~100 tracks)
+* most profile data visibility options will be set by profile's owner
+  * user choose, what will be seen by friends, public users or just nobody
+  * [[viewSettingsPrivacy]] (sub view from [[viewSettings]])
+* "change data" button will only be available at user's own profile page!
+* "cange visibility" button will only be available at user's own profile page!
+* what should be accomplished:
+  * **user name**
+  * **similarities** to your own profile data (friends, bands, albums, locations, events)
+     * profile will show just numbers of each similarites
+     * click "Show it to me!" to watch in detail --> [[viewSimilarities]]
+  * **status** message/ shout to your crowd ?
+     * _own profile:_ creating a new post
+  * **profile picture**/ photo
+     * _own profile:_ change profile picture button --> [[viewSettingsProfile]]
+     * _foreign profile:_
+         * click picture for closeup --> [[viewShowAvatar]]
+         * below picture: messaging button --> [[viewPersonalMailbox]]
+         * moshing button
+         * becoming friends button (if already friends: cancel friendship button)
+              * ask user, whether he's sure to add this user to his friedns
+              * "validate" button, "cancel" button
+  * **friends list**
+     * show just 6 friends (prefered common friends)
+     * to see all friends, user must be a friend
+     * _foreign profile:_ button to watch all friends --> [[viewAllFriends]]
+     * _own profile:_ "edit" button to watch own friends/ to edit list --> [[viewSettingsFriends]]
+  * **general data**
+     * _own profile:_ "edit" button --> [[viewSettingsProfile]]
+     * real name
+     * registration date
+     * gender, birthday
+     * region
+  * **personal data**
+     * _own profile:_ "edit" button --> [[viewSettingsProfile]]
+     * 'about me' text
+     * job
+     * hobbies
+     * movies
+     * interests
+     * extern website link
+  * **favored bands**
+     * _own profile:_ "edit" button --> [[viewSettingsProfile]]
+     * show <= 20 favored bands, chosen by profile's owner
+     * user can choose, how it will be ordered, what (how many) bands will be shown at profile
+     * if no bands chosen: "This user didn't set any favorite bands yet."
+  * **bought music albums**
+     * _own profile:_ "edit" button --> [[viewSettingsProfile]]
+     * show <= 20 bought albums, chosen by profile's owner
+     * user can choose, how it will be ordered, what (how many) albums will be shown at profile
+     * if no albums available: "This user didn't bought any albums yet."
+  * **photo galleries**
+     * show <= 4 albums
+     * _foreign profile:_ 
+         * button to watch all galleries --> [[viewAllGalleries]]
+         * click on a displayed album to watch all photos from this gallery --> [[viewShowGallery]]
+     * _own profile:_ "edit" button to watch/ edit all galleries --> [[viewSettingsGalleries]]
+     * if no galleries available: "This user didn't create any galleries yet."
+  * **discussions**, the user started or participates ([[viewNewsFeed]])
+  * **favored venues**
+     * show <= 5 venues
+     * _foreign profile:_ button to watch all venues --> [[viewUserVenues]]
+     * _own profile:_ button to watch/ edit selected venues --> [[viewSettingsProfile]]
+  * **appealed events**
+     * show <= 5 events
+     * _foreign profile:_ button to watch all events --> [[viewUserEvents]]
+     * _own profile:_ button to watch/ edit own events --> [[viewMyCalender]]
+  * **shout box** (replaced by news feed?)
+  * **favorite playlist**
+     * max. 100 tracks
+     * _foreign profile:_ 
+         * button to watch whole playlist (if > 10 tracks) --> [[viewPlaylist]]
+         * if no playlist exist: "This user didn't create a favorite playlist."
+     * _own profile:_ 
+         * button to watch/ edit playlist --> [[viewSettingsProfile]]
+         * if no playlist exist: "edit" button to create a playlist --> [[viewSettingsProfile]]
+  * last **profile visitors**
+     * shows last 6 visitors (thumbnail + user's name)
+     * thumbnail and name, both links to visitor's profile page
 
 ## Interaction with news feed
 * Adding friends to list
@@ -44,34 +102,23 @@
 * New activities (e.g. like button)
 
 ## Which sub views exist
-
-* Profile's public view (displayed for non-registered user)
-  * None
-* Other's profile (inherits all aspects from 'profile's public view')
-  * [[viewShowAvatar]]
-  * [[viewShowFriends]]
-  * [[viewShowGallery]] (shows a special album and including photos)
-  * [[viewShowGalleries]] (shows all galleries from a user)
-  * [[viewShowDiscussion]]
-  * [[viewNewShoutboxEntry]]
-  * [[viewShowPlaylist]]
-  * ([[viewShowActivities]])
-* Own profile
-  * [[viewSettingsProfile]]
-     * change general and personal data
-     * new profile picture/ photo
-     * add or delete favored bands
-     * add or delete bought albums
-     * add, edit or delete the play list
-     * delete venues
-  * [[viewSettingsGalleries]] (shows all galleries from user and 5 newest galleries from friends)
-  * [[viewSettingsEvents]]
-     * disclaiming this event
-  * [[viewSettingsFriends]]
-  * ([[viewShowActivities]])
-  * [[viewShowDiscussion]]
-  * [[viewNewShoutboxEntry]] (add a entry in your own shout box)
-  * [[viewNewShoutboxComment]] (add a comment below other user's post in your own shout box)
+* [[viewShowSimilarities]]
+* [[viewSettingsProfile]]
+* [[viewShowAvatar]]
+* [[viewPersonalMailbox]]
+* [[viewAllFriends]]
+* [[viewShowGallery]] (shows a special album and including photos)
+* [[viewAllGalleries]] (shows all galleries from a user)
+* [[viewUserVenues]]
+* [[viewUserEvents]]
+* [[viewMyCalender]]
+* [[viewPlaylist]]
+* [[viewSettingsPrivacy]]
+* [[viewSettingsFriends]]
+* [[viewSettingsGalleries]] (shows all galleries from user and 5 newest galleries from friends)
+* ([[viewShowDiscussion]])
+* ([[viewNewShoutboxEntry]]) (add an entry in your own or foreign shout box)
+* ([[viewNewShoutboxComment]]) (add a comment below other user's post in your own shout box)
 
 ## How will this be realized (which components do we need)?
 
