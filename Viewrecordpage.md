@@ -2,10 +2,6 @@
 * Anything missing? Please feel free to add anything you want!
 
 ## What should be accomplished here?
-* header
-  * Metalcon logo
-  * search blank
-     * searching button --> [[viewSearchResult]]
 * band logo 
   * top: logo.gif --> no default font
   * below: 
