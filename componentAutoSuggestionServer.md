@@ -45,6 +45,14 @@ The typical **CRUD** operations are supported.
 **Status messages** for every operation are human readable, give advice on how to solve the problems and are returned as a list, so in case multiple problems occur, all of them are reported.
 
 ### Create
+
+#### new index
+The server always has a default index. In order to create a new index, a NewIndexCreate request hast to be performed. It is a simple request containing only the desired index name. 
+It is not allowed to have two indices with the same name so trying to create such a duplicate index leads to an error-response. 
+Trying to create an index without specifying a name also leads to an error.
+If the request is valid, a status-ok response will be returned
+
+#### new entry
 Two ways to create data entries. One is for single entries (or rather small numbers sequentially)
 
 ```
