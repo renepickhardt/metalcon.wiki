@@ -19,6 +19,7 @@ This component serves as a data store to provide content that will be edited rar
 * [Create] (#api-create)
 * [Update] (#api-update)
 * [Delete] (#api-delete)
+* [Error Handling] (#api-error)
 
 ### <a id="api-read"></a>Read
 
@@ -519,6 +520,39 @@ Entities can be deleted by sending a Delete-Request via POST.
 | Parameter Name | Type | Description |
 | -------------- | ---- | ----------- |
 | ids | Entity-ID[] | Comma separated list of Entity-IDs to be deleted. |
+
+### <a id="api-error"></a>Error Handling
+
+Every JSON-Response can also include a "error" attribute pointing to an array of warnings or errors.
+
+A response to a erroneous request looks like this:
+
+    {
+        ... usual response in case only warnings occured ...,
+        "error": [
+            {
+                "type": "warning",
+                "id": "requestInvalidID",
+                "desc": "...",
+                "suggest": "..."
+            },
+            {
+                "type": "error",
+                "id": "databaseConnectionError",
+                "desc": "...",
+                "suggest": "..."
+            }
+        ]
+    }
+
+Each Error-Object consist of these fields:
+
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| type | Enum | Either `Error` or `Warning`. |
+| id | Error-ID | Unique ID for this error. |
+| desc | String | Human-readable error description. |
+| suggest | String | Human-readable suggestion to fix the error. |
 
 ## Open Questions
 
