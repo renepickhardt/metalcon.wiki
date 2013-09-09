@@ -21,3 +21,6 @@ Now you have to add the dependecy for the Java driver for MongoDB.
 ## Working with MongoDB
 a short tutorial for an easy start:  
 http://www.mkyong.com/mongodb/java-mongodb-hello-world-example/
+
+### Not documented
+The [cursor.next()](http://docs.mongodb.org/manual/reference/method/cursor.next/) method throws a `NoSuchElementException` if the cursor does not has a next element.
