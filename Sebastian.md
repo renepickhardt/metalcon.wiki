@@ -1,16 +1,11 @@
 ## Currently
 working on image storage server (more precisely: database for meta data) and the development of our global data model
 
-### 06.09.13 - DONE
-
-* mongoDB installed
-* database for meta data implemented with tests
+### 09.09.13 - DONE
+* implemented the download of external images
+* database for image meta data implemented with tests
 
 ### 09.09.13 - TODO
-
-* use /tmp rather than /dev/shm
-* implement the download of external images
-* implement and test database for image meta data
 * create a caching layer
 * start with the next component (music storage server)
 
