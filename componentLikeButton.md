@@ -4,10 +4,10 @@ The like button can be embedded by other websites. Entities within Metalcon also
 
 | Method | Signature | Description |
 |--------|-----------|-------------|
-| Log | log(uuid1, uuid2) | where `uuid1` and `uuid2` are entity-ids|
-| Like (write) | like(uuid1, uuid2, VOTE.UP or VOTE.DOWN) | 
+| log | log(uuid1, uuid2) | where `uuid1` and `uuid2` are entity-ids|
+| like (write) | like(uuid1, uuid2, VOTE.UP or VOTE.DOWN) | create new link between `uuid1` and `uuid2` in the social graph |
 | commons | getCommons(uuid1, uuid2) | retrieves all common entities (e.g. bands) between to given entities (e.g. users) |
-| Like (read) | getIn(uuid) | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
+| like (read) | getIn(uuid) | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
 |             | getOut(uuid)| retrieves all nodes from given entity (e.g. which entities do I like, are befriend with) |
 
 ## Statistics
