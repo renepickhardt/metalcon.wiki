@@ -31,15 +31,14 @@ Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`.
 
 Retrieves all incoming/outgoing edges
 
-* **getIn** all incomming edges to given entity 
-
+* **getIn** all incomming edges to given entity as a JSON array named with **edges**:
 ```
 {
 "uuid": 213,
 "edges": [ uuid1 uuid2 uuid3 ]
 }
 ```
-* **getOut** all outgoing edges to given entity
+* **getOut** all outgoing edges to given entity as a JSON array named with **edges**;
 ```
 {
 "uuid": 213,
