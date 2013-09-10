@@ -83,7 +83,28 @@ Benchmarking graph is stored as plain csv file (directed)
 5,2
 5,4
 ```
+#### Graph data model in lucene
 
+| Document |
+|----------|
+| nodeid |
+|----------|
+| neighbour1 |
+| neighbour2 |
+| neighbour3 |
+| ... |
+
+** Neighbourhood **
+
+| Document |
+|----------|
+| from |
+| to |
+|----------|
+|entity1|
+|entity2|
+|entity3|
+|...|
 
 ## Statistics
 
