@@ -1,24 +1,37 @@
 * Back to Overview? --> [[Views]]
+* Anything missing? Please feel free to add anything you want!
 
 ## What should be accomplished here?
-* Header
-* Information about not registering as a band/ venue
+* Information about not registering as a band/ venue (name, geo data etc)
 * Input blanks (user's data input)
-  * First name, last name, gender, age
-  * Email, zip code, city, password, pw repetition
-* Invited by user
-  * Registering key
-* Registering agreement check mark
-  * Agreeing [[viewAGB]]s
+  * first name
+  * last name
+  * gender
+  * date of birth
+  * email
+  * zip code
+  * city
+  * password + pw repetition
+* invited by user
+  * key input
+* registering agreement check mark
+  * agreeing terms of condition & privacy policy [[viewTerms]]
+* register button
+  * checking: whole input done?
+  * if there's missing input
+     * error-message: "You didn't fill all input bars."
+         * clicking "ok" re-opens register dialogue
+         * already typed content should be maintained
+     * if no check mark: "You forgot agreeing privacy policy and terms of condition."
+  * if register successful: sub view [[viewWelcomeToMetalcon]]
 
 ## Interaction with news feed 
-  * After creating an Account
-     * List new user on [[viewNewsFeed]] category "new users on metalcon"
+  * after creating an Account
+     * list new user on [[viewNewsFeed]] category "new users on metalcon"
 
 ## Which sub views exist
-  * [[viewAGB]] (Terms of Conition)
-  * [[viewPrivacyPolicy]]
-  * [[viewBandVenueRegister]]
+* [[viewTerms]] (terms of conition & privacy policy)
+* [[viewWelcomeToMetalcon]]
 
 ## How will this be realized (which components do we need)?
 
