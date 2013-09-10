@@ -18,3 +18,5 @@ It would be really nice if MUIDs would fit into 8 Byte since:
     8 Bytes = 2^(8*8) ≈ (2^26 + 10)^11 = 11 Alphanumerics
 
 which would allow us to have an easy translation from internal byte representation to URL representation.
+
+resources: http://code.flickr.net/2010/02/08/ticket-servers-distributed-unique-primary-keys-on-the-cheap/ 
