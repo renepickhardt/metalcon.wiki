@@ -27,6 +27,9 @@ The album will then be empty and images can be inserted separately.
 
 
 ### Read
+#### Image
+Reading of thumbnails must be able base64 encoded.
+
 #### Album
 You can read the album information by passing the album identifier.
 
