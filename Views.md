@@ -13,6 +13,7 @@ In the following list we try to classify the pages, whose view types are differe
 * [[viewEventPage]]
   * displays a listed overview about all existing events at metalcon
 * [[viewProfilePage]]
+* [[viewCreateAccount]]
 
 ### Outdated views
 * [[viewCityPage]]
@@ -24,7 +25,6 @@ In the following list we try to classify the pages, whose view types are differe
   * displays upcoming records / events (optional already released albums) in general or by your favored
 * [[viewNewsFeed]]
   * create / edit content
-* [[viewCreateAccount]]
 * [[viewHome]]
   * displayed after log in
 * [[viewAllFriends]]
