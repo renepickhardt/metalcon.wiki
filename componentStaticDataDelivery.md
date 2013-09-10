@@ -8,6 +8,8 @@ This component serves as a data store to provide content that will be edited rar
 + [Band] Sell products by providing a hyperlink to a shop
 + [Fan] Express yourself by static content items on your profile page
 + [Fan] Purchase Merchandise (with a given shop from a band)
++ about 1 write request per second (this is the amount of write requests the german wikipedia is receiving)
++ several 1000 read requests per second (especially since most pages will ask several read requests)
 
 ## Features
 
