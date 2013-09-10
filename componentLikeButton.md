@@ -1,5 +1,15 @@
 The like button can be embedded by other websites. Entities within Metalcon also have a like button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
 
+## API
+
+| Method | Signature | Description |
+|--------|-----------|-------------|
+| Log | log(uuid1, uuid2) | where `uuid1` and `uuid2` are entity-ids|
+| Like (write) | like(uuid1, uuid2, VOTE.UP or VOTE.DOWN) | 
+| commons | getCommons(uuid1, uuid2) | retrieves all common entities (e.g. bands) between to given entities (e.g. users) |
+| Like (read) | getIn(uuid) | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
+|             | getOut(uuid)| retrieves all nodes from given entity (e.g. which entities do I like, are befriend with) |
+
 ## Statistics
 
 10mio uri (big metal site has about 100k URI and we have about 100 metalsites.)
@@ -58,8 +68,8 @@ metal1.info: 20.000 pages
 ## requirements
 * logging http access 
 * interaction with like button (like something retrieve friends who like!) 
-	* retrieval: as often as http logging (only if user cookie is set)
-	* create: vary rare
+    * retrieval: as often as http logging (only if user cookie is set)
+    * create: vary rare
 * interaction with news feed
 * building a strong (almost realtime) recommender system: http://ssc.io/deploying-a-massively-scalable-recommender-system-with-apache-mahout/
 
@@ -89,6 +99,7 @@ metal1.info: 20.000 pages
 ****If user presses the like-button****
 * assign entity to users "preferences"
 * maybe update newsstream of users friends
+
 
 ## Technologies
 
