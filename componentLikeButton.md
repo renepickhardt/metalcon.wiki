@@ -4,33 +4,34 @@ The like button can be embedded by other websites. Entities within Metalcon also
 
 | Method | Signature | Description |
 |--------|-----------|-------------|
-| log | `log(uuid1, uuid2)` | where `uuid1` and `uuid2` are entity-ids|
-| like (write) | `like(uuid1, uuid2, VOTE.UP or VOTE.DOWN)` | create new link between `uuid1` and `uuid2` in the social graph |
-| commons | `getCommons(uuid1, uuid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
-| like (read) | `getIn(uuid)` | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
-|             | `getOut(uuid)` | retrieves all nodes from given entity (e.g. which entities do I like, are befriend with) |
+| log | `void log(String uuid1, String uuid2)` | where `uuid1` and `uuid2` are entity-ids|
+| like (write) | ` void like(String uuid1, String uuid2, VOTE.UP or VOTE.DOWN)` | create new link between `uuid1` and `uuid2` in the social graph |
+| commons | `String getCommons(String uuid1, String uuid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
+| like (read) | `String getIn(String uuid)` | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
+|             | `String getOut(String uuid)` | retrieves all nodes from given entity (e.g. which entities do I like, are befriend with) |
 
 ### Detailed description
 
 #### log
 
-`log(uuid1, uuid2)` where `uuid1` is the user-cookie ID and `uuid2` is the entity-cookie ID.
+`void log(uuid1, uuid2)` where `uuid1` is the user-cookie ID and `uuid2` is the entity-cookie ID.
 
 Logs standard interactions (pagevisits?, frequency?) with e.g. non-loggedin users
 
 #### like (write)
 
-`like(uuid1, uuid2, VOTE.UP or VOTE.DOWN)` and `unlike(uuid1, uuid2)`
+`void like(String uuid1, String uuid2, VOTE.UP or VOTE.DOWN)` and `void unlike(String uuid1, String uuid2)`
 
 Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invoked when like-button is pushed. Furthermore, the enumeration value `VOTE.UP` or `VOTE.DOWN` indicates, if a given entities will be upvoted or downvoted.
 
 **QUESTION**: **What will be the default behavior where voting is not applicable?**
+**QUESTION**: **Shall the method return a boolean value to enable callbacks for frontend developer?**
 
 Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`.
 
 #### like (read)
 
-`getIn(uuid)` or `getOut(uuid)`
+`String getIn(String uuid)` or `String getOut(String uuid)`
 
 Retrieves all incoming/outgoing edges
 
@@ -51,7 +52,7 @@ Retrieves all incoming/outgoing edges
 
 #### commons
 
-`getCommons(uuid1, uuid2)`
+`String getCommons(String uuid1, String uuid2)`
 
 Retrieves all common entities (e.g. bands, friends, ...) between two given entities as a JSON array named with **commons**:
 ```
