@@ -10,6 +10,56 @@ The like button can be embedded by other websites. Entities within Metalcon also
 | like (read) | getIn(uuid) | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
 |             | getOut(uuid)| retrieves all nodes from given entity (e.g. which entities do I like, are befriend with) |
 
+### Detailed description
+
+#### log
+
+`log(uuid1, uuid2)` where `uuid1` is the user-cookie id and `uuid2` is the entity-cookie id.
+
+Logs standard interactions (pagevisits?, frequency?) with e.g. non-loggedin users
+
+#### like (write)
+
+`like(uuid1, uuid2` and `unlike(uuid1, uuid2)`
+
+Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invoked when like-button is pushed.
+Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`.
+
+#### like (read)
+
+`getIn(uuid)` or `getOut(uuid)`
+
+Retrieves all incoming/outgoing edges
+
+* **getIn** all incomming edges to given entity 
+
+```
+{
+"uuid": 213,
+"edges": [ uuid1 uuid2 uuid3 ]
+}
+```
+* **getOut** all outgoing edges to given entity
+```
+{
+"uuid": 213,
+"edges": [ uuid1 uuid2 uuid3 ]
+}
+```
+
+#### commons
+
+`getCommons(uuid1, uuid2)`
+
+Retrieves all common entities (e.g. bands, friends, ...) between two given entities as a JSON array named with **commons**:
+```
+{
+"uuid-from": 213,
+"uuid-to": 42
+"commons": [ uuid1 uuid2 uuid3 ]
+}
+```
+
 ## Statistics
 
 10mio uri (big metal site has about 100k URI and we have about 100 metalsites.)
