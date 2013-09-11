@@ -1,15 +1,14 @@
 ## Currently
 working on image storage server (nearly completed) and the development of our global data model
 
-### 10.09.13 - DONE
-* implemented export of EXIF data (removed from ISS)
-* started to create tests for ISS
+### 11.09.13 - DONE
+* finished tests for ISS
+* did a code review of the ISS protocol part
+* starting with the MSS API specification
 
-### 11.09.13 - TODO
-* finish ISS tests
-* implement auto rotation (maybe [Christian] will do better)
-* code review with Christian
-* start with the next component (music storage server)
+### 12.09.13 - TODO
+* code review together with Christian
+* work on the MSS API specification / start with the MSS
 
 ## Future work
 
