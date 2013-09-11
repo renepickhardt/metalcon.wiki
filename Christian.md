@@ -20,13 +20,8 @@ Profile Page: https://github.com/CSchowalter
 ## Looking forward to
 **soon:**
 
-* specify and implement componentImageServer
-    1. definine a protocol
-    2. write tests/improve tests
-    3. implement functions
-    4. GOTO 2.
+* specify and implement componentMusicServer
 
 **later:**
 
-* specify and implement componentMusicServer
 * maybe(!) work on componentMessaging
