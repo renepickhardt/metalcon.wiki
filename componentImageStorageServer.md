@@ -22,33 +22,29 @@ Secondly you can pass an URL referring to an existing image.
 
 Independent from the method you choose:
 The server handles images using an unique identifier.
-In addition the server will store meta data that is getting extracted from the image itself but that **can** be extended by passing additional meta data. Meta data passed separately overrides the EXIF data.
+In addition the server **can** store additional meta data passed as JSON object.
 
 
 
 ### Read
 There are two ways to read images:
-Firstly you can read a single image accessed by its identifier including the meta data stored.
+Firstly you can read a single image accessed by its identifier including the meta data stored.  
+If you do so you either specify the dimension of the image you want to retrieve or pass the original image flag.
 
-Secondly you can read a couple of image by passing a list including as many identifiers as you want. The response will be an archive file containing all the images requested then. This second retrieval method is proposed for thumbnails.
+Secondly you can read a couple of image by passing a list including as many identifiers as you want. The response will be an archive file containing all the images requested then. You have to specify the requested dimension again. This second retrieval method is proposed for thumbnails.
 
 Independent from the method you choose:
-You must specify either the dimension of the file(s) you want to retrieve or pass the original image flag to retrieve the original image. You can not request a size larger than the size of the basic file, that already includes the manual cropping.
+You can not request a size larger than the size of the basis file (that already includes the manual cropping). If you do you will get the basis image while it will have the largest dimension available.
 
 
 
 ### Update
-You can not update an image but you can add key value pairs to the meta data.
+You can not update an image but you can update the meta data.
 
 
 
 ### Delete
 You can delete an image by passing the image identifier. The image will be removed from the album automatically.
-
-
-### Issues
-* [Create]: ISS does not export EXIF data (other than for the auto rotation)
-* [Read]: too large dimension results in a warning and returns the basis image
 
 
 
