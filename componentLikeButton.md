@@ -55,8 +55,9 @@ Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invo
 **QUESTION**: **What will be the default behavior where voting is not applicable?**
 
 I added the enum value `VOTE.NONE`!
+This value will be used every time an up- or downvote is not applicable.
 
-**QUESTION**: **Shall the method return a boolean value to enable callbacks for frontend developer?**
+**QUESTION**: **Shall the method return a boolean value to enable callbacks for frontend developers?**
 
 Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This request will be logged to preserve broken links (see requirements [university](requirementsUniversity#research-opportunities)).
 
