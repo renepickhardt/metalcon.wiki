@@ -19,6 +19,9 @@ More semantic definitions can be found here: [semantic meaning of like](Datasche
    * recommendations for tagging images
 * interaction with newsstream ?
 * improved search results ?
+* Search
+  * Search results that someone in your social graph likes are stored in your personalized search index, yielding higher scoring.
+  * For each search item displayed, we want to display friends that like it.
 * **what more ?**
 
 **Please fill in your service, if you will use the Likebutton API**
