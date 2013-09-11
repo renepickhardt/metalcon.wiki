@@ -1,4 +1,4 @@
-## TODOS (06.09 - 09.09)
+## TODOS 
 
 + defining/finalizing [LikeButtonAPI](componentLikeButton#api)
 + Implement graph indexing with Lucene
