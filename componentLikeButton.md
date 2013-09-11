@@ -1,4 +1,16 @@
-The like button can be embedded by other websites. Entities within Metalcon also have a like button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
+## Introduction
+
+The Like-Button can be embedded by other websites. Nearly all Entities (which implement the [interface likeable](Datascheme#interfaces)) within Metalcon also have a Like-Button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
+
+### Example
+
+* `user1` clicks the Like-Button on the page of `user2`
+   * The social graph compose an edge between the nodes of `user1` and `user2`
+   * **Meaning**: `user1` is friend of `user2` (and vise versa if the graph is not directed)
+* `user1` clicks the Like-Button on the page of the band `foobar`
+   * **Meaning**: `user1` is a fan of the band `foobar`
+
+More semantic definitions can be found here: [semantic meaning of like](Datascheme#semantic-meaning-of-like)
 
 **The LikeButton API will be widely used by other components/services to gain informations within the social context**
 
@@ -7,27 +19,32 @@ The like button can be embedded by other websites. Entities within Metalcon also
    * recommendations for tagging images
 * interaction with newsstream ?
 * improved search results ?
-* what more ?
+* **what more ?**
 
-** Please fill in your service, if you will use the Likebutton API **
+**Please fill in your service, if you will use the Likebutton API**
 
 ## API
+
+The LikeButton API provides basic operations with the social graph to determine different metrics. F
 
 | Method | Signature | Description |
 |--------|-----------|-------------|
 | log | `void log(String uuid1, String uuid2)` | where `uuid1` and `uuid2` are entity-ids|
-| like (write) | ` void like(String uuid1, String uuid2, VOTE.UP or VOTE.DOWN)` | create new link between `uuid1` and `uuid2` in the social graph |
+| like (write) | ` void like(String uuid1, String uuid2, ENUM VOTE)` | create new link between `uuid1` and `uuid2` in the social graph. `ENUM VOTE` features `VOTE.UP`, `VOTE.DOWN`, `VOTE.NONE`|
 | commons | `String getCommons(String uuid1, String uuid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
-| like (read) | `String getIn(String uuid)` | retrieves all nodes to given entity (e.g. which entities likes me/are befriend with me) |
-|             | `String getOut(String uuid)` | retrieves all nodes from given entity (e.g. which entities do I like, are befriend with) |
+| like (read) | `String getIn(String uuid)` | retrieves all incoming nodes to given entity (e.g. which entities likes me/are befriend with me) |
+|             | `String getOut(String uuid)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with) |
 
 ### Detailed description
 
+All described entity identifiers (uuid) are [Metalcon Unique Identifiers](MUID) (MUID).
+
 #### log
 
-`void log(uuid1, uuid2)` where `uuid1` is the user-cookie ID and `uuid2` is the entity-cookie ID.
+`void log(uuid1, uuid2)` where `uuid1` is the user-cookie ID (requested from the browser) and `uuid2` is the entity-cookie ID (also requested from the browser).
 
-Logs standard interactions (pagevisits?, frequency?) with e.g. non-loggedin users
+* Logs standard interactions (pagevisits?, frequency?) with e.g. (non)-loggedin users.
+* Will be invoked during all requests above (like, common, getOut, getIn).
 
 #### like (write)
 
@@ -36,9 +53,12 @@ Logs standard interactions (pagevisits?, frequency?) with e.g. non-loggedin user
 Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invoked when like-button is pushed. Furthermore, the enumeration value `VOTE.UP` or `VOTE.DOWN` indicates, if a given entities will be upvoted or downvoted.
 
 **QUESTION**: **What will be the default behavior where voting is not applicable?**
+
+I added the enum value `VOTE.NONE`!
+
 **QUESTION**: **Shall the method return a boolean value to enable callbacks for frontend developer?**
 
-Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`.
+Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This request will be logged to preserve broken links (see requirements university).
 
 #### like (read)
 
@@ -96,22 +116,22 @@ Benchmarking graph is stored as plain csv file (directed)
 ```
 #### Graph data model in lucene
 
+Each document will store a StringField which refers to the `uuid`. All additional fields in this document (here entitled with entity1, entity2 and so on) are the nodes in the graph which are linked directly to `uuid`
+
 | Document |
 |----------|
-| nodeid |
-|----------|
-| neighbour1 |
-| neighbour2 |
-| neighbour3 |
+| `uuid` |
+| entity1 |
+| entity2 |
+| entity3 |
 | ... |
 
-** Neighbourhood **
+#### Persistent data model for MongoDB
 
 | Document |
 |----------|
-| from |
-| to |
-|----------|
+| uuidfrom |
+| uuidto |
 |entity1|
 |entity2|
 |entity3|
