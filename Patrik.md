@@ -1,9 +1,10 @@
 ## TODOS (06.09 - 09.09)
 
++ defining/finalizing [LikeButtonAPI](componentLikeButton#api)
 + Implement graph indexing with Lucene
-+ Implement persistence using MongoDB
-   + define JSON
-   + add JSON dependencies
++ Implement persistence using MongoDB 
+   + define JSON (finished)
+   + add JSON dependencies (finished)
 + Implement diagnosis (time, maybe diskhits)
 + Implement JUnit tests
 
