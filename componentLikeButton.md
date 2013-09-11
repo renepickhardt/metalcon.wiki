@@ -1,5 +1,16 @@
 The like button can be embedded by other websites. Entities within Metalcon also have a like button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
 
+**The LikeButton API will be widely used by other components/services to gain informations within the social context**
+
+* recommendations
+   * friends, bands, venue, news
+   * recommendations for tagging images
+* interaction with newsstream ?
+* improved search results ?
+* what more ?
+
+** Please fill in your service, if you will use the Likebutton API **
+
 ## API
 
 | Method | Signature | Description |
