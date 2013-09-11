@@ -58,7 +58,7 @@ I added the enum value `VOTE.NONE`!
 
 **QUESTION**: **Shall the method return a boolean value to enable callbacks for frontend developer?**
 
-Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This request will be logged to preserve broken links (see requirements university).
+Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This request will be logged to preserve broken links (see requirements [university](requirementsUniversity#research-opportunities)).
 
 #### like (read)
 
