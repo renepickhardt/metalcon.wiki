@@ -29,6 +29,8 @@ There exists additional generalization-relations that are not shown in this diag
 | Track           |   |   | X |
 | Venue           |   |   | X |
 
+### Interfaces
+
 Not all Entities implement all Interfaces. Here is a list about which implement which, those not listed implement none:
 
 | Entity / Interface | Likeable | Commentable | Linkable | Authorable | Positionable | ExtLinkable | Hostable |
