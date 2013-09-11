@@ -98,6 +98,8 @@ Retrieves all common entities (e.g. bands, friends, ...) between two given entit
 
 ### Graph
 
+**The information in this section are currently for benchmarking purposes only. Further specification is still pending**
+
 Benchmarking graph is stored as plain csv file (directed)
 
 ```
@@ -117,7 +119,7 @@ Benchmarking graph is stored as plain csv file (directed)
 ```
 #### Graph data model in lucene
 
-Each document will store a StringField which refers to the `uuid`. All additional fields in this document (here entitled with entity1, entity2 and so on) are the nodes in the graph which are linked directly to `uuid`
+Each document will store a StringField which refers to the node `uuid`. All additional fields in this document (here entitled with entity1, entity2 and so on) are the nodes in the graph which are linked directly to the node `uuid`
 
 | Document |
 |----------|
@@ -128,6 +130,8 @@ Each document will store a StringField which refers to the `uuid`. All additiona
 | ... |
 
 #### Persistent data model for MongoDB
+
+After the query of lucene computed all common entities between `uuidfrom` and `uuidto` they will be stored with MongoDB to ensure(?) fast lookup-times.
 
 | Document |
 |----------|
