@@ -46,6 +46,11 @@ You can not update an image but you can add key value pairs to the meta data.
 You can delete an image by passing the image identifier. The image will be removed from the album automatically.
 
 
+### Issues
+* [Create]: ISS does not export EXIF data (other than for the auto rotation)
+* [Read]: too large dimension results in a warning and returns the basis image
+
+
 
 ## Implementation details
 The server stores images in their original version at least. If the image was cropped and/or rotated we will store the generated version and the cropping information in a database for retrievals.
