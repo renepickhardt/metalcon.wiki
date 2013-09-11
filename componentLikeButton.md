@@ -25,7 +25,7 @@ More semantic definitions can be found here: [semantic meaning of like](Datasche
 
 ## API
 
-The LikeButton API provides basic operations with the social graph to determine different metrics. F
+The LikeButton API provides basic operations with the social graph to determine different metrics, link nodes (called entities) and retrieve common interests/friends or in general entities. 
 
 | Method | Signature | Description |
 |--------|-----------|-------------|
