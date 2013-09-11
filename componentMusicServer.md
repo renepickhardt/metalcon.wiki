@@ -31,7 +31,9 @@ You can delete a music file by passing its identifier.
 ## Features
 
 ## Technologies
-* we may use [locality-icecast](http://code.google.com/p/locality-icecast/) which is a ShoutCast streaming server in Java (GPL)
+* we may have a look at [IceCast](http://www.icecast.org/) which is a music streaming server accessing source servers via own clients
+* we may also use [locality-icecast](http://code.google.com/p/locality-icecast/) which is a ShoutCast streaming server in Java (GPL)
+* if we need encryption and it is not available in one of the existing software products we may build an own streaming format, a [short example](http://www.csee.umbc.edu/~pmundur/courses/CMSC691C/Server.html) is available which does include encryption neither
 
 ## Responsible Developer
 * Christian
