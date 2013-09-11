@@ -1,18 +1,20 @@
 ## Currently
-working on image storage server (more precisely: database for meta data) and the development of our global data model
+working on image storage server (nearly completed) and the development of our global data model
 
-### 09.09.13 - DONE
-* implemented the download of external images
-* database for image meta data implemented with tests
+### 10.09.13 - DONE
+* implemented export of EXIF data (removed from ISS)
+* started to create tests for ISS
 
-### 09.09.13 - TODO
-* create a caching layer
+### 11.09.13 - TODO
+* finish ISS tests
+* implement auto rotation (maybe [Christian] will do better)
+* code review with Christian
 * start with the next component (music storage server)
 
 ## Future work
 
 * music storage server when the current component is finished
-* global data flow model when the current model ist finished
+* global data flow model when the current model is finished
 * solve open bugs for the news stream server
 
 ## What I've done
