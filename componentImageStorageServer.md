@@ -63,15 +63,16 @@ So the directory tree will look like:
 
 * hash(image-id)[0..n]
  * basis [JPEG, may be cropped and/or rotated]
+     * hash.jpg
  * 150x150
-     * <hash>
+     * hash.jpg
  * 300x150
  * ...
 * originals
  * year of upload
      * day of upload
         * hash(user-id)[0..n]
-           * <hash>
+           * hash
 
 A database will hold the meta data of an image.
 
