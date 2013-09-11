@@ -15,6 +15,8 @@ The main goal of the university is to do research. For that reason the platform 
 ### Dataset graph
 Obviously the social graph itself is an interesting data set to analyze. But to be honest similar data already exists.
 
+Another research focus is on how to determine broken links whithin a social graph and how do they evolve. What behaviour can be supposed.
+
 ### Algorithms / Testing
 Researchers want to test their algorithms. That is why the interfaces need to be so clean that reasearches can always easyly integrate A/B tests or other ways of distributing several algorithms to solve a feature
 
