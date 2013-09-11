@@ -2,8 +2,8 @@ Profile Page: https://github.com/CSchowalter
 
 ## Current objectives
 * become versed in developing test-driven
-* start the imageServer
-    * review specifications
+* finish the imageServer
+    * autorotation
 * finish the AutoSuggest-Server
     * Create must be able to add new indices
     * finish specifications
