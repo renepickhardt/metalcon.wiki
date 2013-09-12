@@ -1,12 +1,14 @@
 ## TODOS 
 
-+ defining/finalizing [LikeButtonAPI](componentLikeButton#api)
-+ Implement graph indexing with Lucene
-+ Implement persistence using MongoDB 
++ Implement Benchmarks
+   + Case 1: Graph stored with Neo4j, common nodes stored in MongoDB
+   + Case 2: Graph stored in Lucene, common nodes retrieved with boolean query 
    + define JSON (finished)
    + add JSON dependencies (finished)
 + Implement diagnosis (time, maybe diskhits)
-+ Implement JUnit tests
++ Evaluate Benchmark results and propose technology decisions
++ defining/finalizing [LikeButtonAPI](componentLikeButton#api)
+   + clearify `unlike` function
 
 ## DONE
 
