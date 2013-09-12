@@ -1,7 +1,7 @@
 The music server is able to store and handle music files and distribute them to fans, websites and various services if they possess the right to do so.
 
-The music server is split into two servers:
-1. music storage server: this server will store the music files and provide access to the files and the meta data. its purpose is to store all data and check if the files uploaded are valid music files. it will run as embedded service.
+The music server is split into two servers:  
+1. music storage server: this server will store the music files and provide access to the files and the meta data. its purpose is to store all data and check if the files uploaded are valid music files. it will run as embedded service.  
 2. music application server: this server will allow streaming of music files and the aggregation to records. it **may** include the right management for music data.
 
 ## Requirements
