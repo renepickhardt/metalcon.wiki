@@ -22,7 +22,7 @@ The server **can** store additional meta data for the music file passed as a JSO
 ### Read
 
 You can access a music file and its meta data by passing its identifier.  
-You can also read the meta data stored for any number of music files by passing a list of identifiers.
+You can also read the meta data stored for a music item exclusively.
 
 ### Update
 
