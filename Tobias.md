@@ -1,5 +1,5 @@
 ### Currently Working on
-* Working on making a template for the now finished newsstream, so that a user that wants to use it just has to implement one little javascript and has a complete newswidget at his disposal
+* Getting familiar with the bootstrap grid system for responsive page design
 * Experimenting with animations, one big div on left side of screen and multiple divs on right side, when you click on one of the right ones it gets maximized to the left side and vice versa.
 * Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
 
@@ -13,6 +13,7 @@
   * define a clear API for the build javascript methods
 
 ### Past work
+* Working on making a template for the now finished newsstream, so that a user that wants to use it just has to implement one little javascript and has a complete newswidget at his disposal
 * Finished Codeacademy course on Javascript to get more familiar with Javascript syntax
   * http://www.codecademy.com/courses/getting-started-v2/0/1?curriculum_id=506324b3a7dffd00020bf661
 * Tried to understand the OpenLayers API, and got a small view of a working map
