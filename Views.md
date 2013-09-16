@@ -6,6 +6,7 @@ In the following list we try to classify the pages, whose view types are differe
 ### Last modified
 * [[viewLogin]]
   * displayed after log out
+* [[viewVenuePage]]
 * [[viewRecordPage]]
 * [[viewSettings]]
   * supporting metalcon e.g. with entering bands, venues, albums, events or different options
@@ -20,7 +21,6 @@ In the following list we try to classify the pages, whose view types are differe
   * displays information from the city, you set to your place of residence
 * [[viewPersonalMailbox]]
 * [[viewBandPage]]
-* [[viewVenuePage]]
 * [[viewFuturePage]]
   * displays upcoming records / events (optional already released albums) in general or by your favored
 * [[viewNewsFeed]]
