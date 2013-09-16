@@ -31,10 +31,13 @@ There are two ways to read images:
 Firstly you can read a single image accessed by its identifier including the meta data stored.  
 If you do so you either specify the dimension of the image you want to retrieve or pass the original image flag.
 
-Secondly you can read a couple of image by passing a list including as many identifiers as you want. The response will be an archive file containing all the images requested then. You have to specify the requested dimension again. This second retrieval method is proposed for thumbnails.
+Secondly you can read a couple of image by passing a list including as many identifiers as you want. This list is simply a string in the request containing the identifiers as values separated by commas (aka csv). The dimensions have to be specified as width and height similar to the single image request. The request must contain one pair of dimensions which accounts for all the images in this request.
+The response will be an archive file containing all the images requested.
+This second retrieval method is proposed for thumbnails.
 
 Independent from the method you choose:
 You can not request a size larger than the size of the basis file (that already includes the manual cropping). If you do you will get the basis image while it will have the largest dimension available.
+Upscaling will never be performed.
 
 
 
