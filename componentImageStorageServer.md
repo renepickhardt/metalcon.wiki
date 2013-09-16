@@ -29,7 +29,7 @@ In addition the server **can** store additional meta data passed as JSON object.
 ### Read
 There are two ways to read images:
 Firstly you can read a single image accessed by its identifier including the meta data stored.  
-If you do so you either specify the dimension of the image you want to retrieve or pass the original image flag.
+If you do so you either specify the dimension of the image you want if it supposed to be delivered in a certain size or you leave out the dimension and get the image at its highest available resolution.
 
 Secondly you can read a couple of image by passing a list including as many identifiers as you want. This list is simply a string in the request containing the identifiers as values separated by commas (aka csv). The dimensions have to be specified as width and height similar to the single image request. The request must contain one pair of dimensions which accounts for all the images in this request.
 The response will be an archive file containing all the images requested.
