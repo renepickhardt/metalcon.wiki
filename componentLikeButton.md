@@ -138,8 +138,7 @@ After the query of lucene computed all common entities between `uuidfrom` and `u
 
 | Document |
 |----------|
-| uuidfrom |
-| uuidto |
+| uuidfrom:uuidto |
 |entity1|
 |entity2|
 |entity3|
