@@ -2,8 +2,9 @@
 
 If you want to execute command line tools using Java you might use Runtime.exec(String) to create a new process emulating your command line call.
 
-Considering you have a more complex call like  
-    avconv -i test.mp3 -metadata title="B I B" -aq 100 -acodec libvorbis -vn testm.ogg  
+Considering you have a more complex call like
+  
+    avconv -i test.mp3 -metadata title="B I B" -aq 100 -acodec libvorbis -vn testm.ogg
 
 you could want to create a String exactly matching the one above and pass it to the Runtime.exec() method.
 Unfortunately this approach will fail as the quotation marks will not be recognized correctly but you can leave them out neither.
