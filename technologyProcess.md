@@ -20,4 +20,4 @@ Just add all the options and arguments separately as shown above:
     list.add("-i");
     list.add("test.mp3");
     ...
-    Procces p = new ProcessBuilder(list).start();
+    Process p = new ProcessBuilder(list).start();
