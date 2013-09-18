@@ -7,6 +7,9 @@ Considering you have a more complex call like
     avconv -i test.mp3 -metadata title="B I B" -aq 100 -acodec libvorbis -vn testm.ogg
 
 you could want to create a String exactly matching the one above and pass it to the Runtime.exec() method.
+
+    Process p = Runtime.getRuntime().exec("avconv -i test.mp3 -metadata title=\"B I B\" -aq 100 -acodec libvorbis -vn testm.ogg");
+
 Unfortunately this approach will fail as the quotation marks will not be recognized correctly but you can leave them out neither.
 
 If you have such a complex call I suggest to use ProcessBuilder and pass a list of Strings:  
@@ -17,3 +20,4 @@ Just add all the options and arguments separately as shown above:
     list.add("-i");
     list.add("test.mp3");
     ...
+    Procces p = new ProcessBuilder(list).start();
