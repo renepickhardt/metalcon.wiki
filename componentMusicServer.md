@@ -17,12 +17,18 @@ The music server is split into two servers:
 
 You can create single music files only.  
 You have to pass an unique identifier for the piece of music you want to create.  
-The server **can** store additional meta data for the music file passed as a JSON object.
+The server **can** store additional meta data for the music file passed as a JSON object. This meta data **must** be valid according to the MMDF specified below as the server will extract meta data and write it to all files created but the original one.
+Besides this original version there will resamples. See (reading)[#Read] part for more information.
 
 ### Read
 
-You can access a music file and its meta data by passing its identifier.  
+You can access a music file and its meta data by passing its identifier and specifying the version you want to retrieve. See the list for the versions existing below.  
 You can also read the meta data stored for a music item exclusively.
+
+#### Music Item Versions
+* Original: retrieve the original file uploaded
+* Basis: retrieve the basis audio file having the best quality besides the original file
+* Stream: retrieve the audio file for streaming purpose having a low(er) bit rate
 
 ### Update
 
@@ -31,6 +37,15 @@ You can not update the music file but you can update the meta data by passing a 
 ### Delete
 
 You can delete a music file by passing its identifier.
+
+## MMDF - Music Meta Data Format
+
+MMDF is a format to specify which meta data has to be provided to store music items.  
+
+A valid MMDF String is a valid JSON String having the following fields at least:
+* artist
+* title
+* license
 
 ## Features
 
