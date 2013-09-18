@@ -19,7 +19,7 @@ The music server is split into two servers:
 
 You can create single music files only.  
 You have to pass an unique identifier for the piece of music you want to create.  
-The server **can** store additional meta data for the music file passed as a JSON object. This meta data may contain any number of fields allowed in (VorbisComments)[http://www.xiph.org/vorbis/doc/v-comment.html] and will be written to all files created but the original one. 
+The server **can** store additional meta data for the music file passed as a JSON object. This meta data may contain any number of fields allowed in [VorbisComments](http://www.xiph.org/vorbis/doc/v-comment.html) and will be written to all files created but the original one. 
 Besides this original version there will resamples. See [reading](#read) part for more information.
 
 ### Read
