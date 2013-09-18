@@ -18,7 +18,7 @@ The music server is split into two servers:
 You can create single music files only.  
 You have to pass an unique identifier for the piece of music you want to create.  
 The server **can** store additional meta data for the music file passed as a JSON object. This meta data **must** be valid according to the MMDF specified below as the server will extract meta data and write it to all files created but the original one.
-Besides this original version there will resamples. See (reading)[#Read] part for more information.
+Besides this original version there will resamples. See [reading](#Read) part for more information.
 
 ### Read
 
