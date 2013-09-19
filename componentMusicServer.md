@@ -56,6 +56,7 @@ You can delete a music file by passing its identifier.
 ** http://freemusicarchive.org/api/get/tracks.xml?api_key=60BLHNQCAOUFPIBZ&genre_id=31
 * soundcloud (they also have the possibility to query against the correct license)
 ** http://developers.soundcloud.com/docs/api/reference#tracks
+* http://www.artistserver.com/DeathMetal works fine but has a rather ugly user interface... should be possible to automatically compute / process and crawl
 * bandcamp (they support cc music but i did not find out how to query their api against CC music)
 ** http://bandcamp.com/developer#Track_info
 * http://opsound.org/genre/metal/ (no API but we can by hand or (better script) crawl the few songs)
