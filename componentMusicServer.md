@@ -48,6 +48,19 @@ You can delete a music file by passing its identifier.
 * we may also use [locality-icecast](http://code.google.com/p/locality-icecast/) which is a ShoutCast streaming server in Java (GPL)
 * if we need encryption and it is not available in one of the existing software products we may build an own streaming format, a [short example](http://www.csee.umbc.edu/~pmundur/courses/CMSC691C/Server.html) is available which does include encryption neither
 
+## sites with CC music and APIs
+''' for all examples: don't use this api key in large scale or our IP adress will be blocked '''
+* http://developer.jamendo.com/v3.0/artists
+** example http://api.jamendo.com/v3.0/tracks/?client_id=b6747d04&format=jsonpretty&limit=99&fuzzytags=heavy+metal&include=licenses+musicinfo+stats&groupby=artist_id
+* http://freemusicarchive.org/api
+** http://freemusicarchive.org/api/get/tracks.xml?api_key=60BLHNQCAOUFPIBZ&genre_id=31
+* soundcloud (they also have the possibility to query against the correct license)
+** http://developers.soundcloud.com/docs/api/reference#tracks
+* bandcamp (they support cc music but i did not find out how to query their api against CC music)
+** http://bandcamp.com/developer#Track_info
+* http://opsound.org/genre/metal/ (no API but we can by hand or (better script) crawl the few songs)
+* they don't allow bots http://www.tribeofnoise.com/faq.php#professional-q4 but it will be possible to include their music
+* I am not sure if http://archive.org/search.php?query=metal%20AND%20mediatype%3Aaudio is of help
 
 ## Responsible Developer
 * Christian
