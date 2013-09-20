@@ -1,19 +1,13 @@
 ## Currently
-working on image storage server (nearly completed) and the development of our global data model
+recently finished the music storage server, next step is open yet
 
-### 11.09.13 - DONE
-* finished tests for ISS
-* did a code review of the ISS protocol part
-* starting with the MSS API specification
-
-### 12.09.13 - TODO
-* code review together with Christian
-* work on the MSS API specification / start with the MSS
+### 20.09.13 - DONE
+* finished implementation of music storage server protocol (MSSP)
+* finished tests for MSSP
 
 ## Future work
 
-* music storage server when the current component is finished
-* global data flow model when the current model is finished
+* global data flow model
 * solve open bugs for the news stream server
 
 ## What I've done
