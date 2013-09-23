@@ -5,7 +5,7 @@ https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage
 This is a summary to spare you reading the document.  
 **Note***: The summary assumes that you are using Ubuntu 12.04+.  If you are not consider to read the document instead.
 
-Please notice that deployed JAR files will **not** the source folder for test files.
+Please notice that deployed JAR files will **not** contain the source folder for test files.
 
 ## Requirements
 At first you need to prepare an account and your computer.
