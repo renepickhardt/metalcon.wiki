@@ -21,6 +21,10 @@ to check if Subversion is installed yet.
 If it is not install it via  
 `sudo apt-get install subversion`
 
+### PGP Key
+In addition you need to have a PGP key pair.  
+Use `gpg --gen-key` to create one.
+
 ## Pom.xml
 Secondly you have to make a few changed to the pom file to match the pattern below.
 
