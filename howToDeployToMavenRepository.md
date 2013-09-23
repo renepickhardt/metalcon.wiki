@@ -217,4 +217,6 @@ If the next step fails you have to change your pom.xml again, as "-SNAPSHOT" was
     git push origin :refs/tags/tagname
 
 where `tagname` is the name of the release tag, equal to the artifact version.  
+Source: http://nathanhoad.net/how-to-delete-a-remote-git-tag
+
 Try to deploy your release again now.
