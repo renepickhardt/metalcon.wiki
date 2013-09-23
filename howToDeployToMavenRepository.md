@@ -207,3 +207,14 @@ Right click at the closed repository and choose "Download".
 When this is done choose the repository and click either "Drop" or "Release" depending on your results.
 
 Our repositories will get synchronized to the Central Maven Repository roughly every 2 hours.
+
+## Issues
+Sometimes `mvn release:preprare` does stop to output its status. In that case abort the command after you waited about 1 minute and simply go on.
+
+If the next step fails you have to change your pom.xml again, as "-SNAPSHOT" was removed from the version in the preparation before. Commit and push your changes to be synchronized. If you can see your version in the releases on github you have to remove the release tag created automatically by executing
+  
+    git tag -d tagname
+    git push origin :refs/tags/tagname
+
+where `tagname` is the name of the release tag, equal to the artifact version.  
+Try to deploy your release again now.
