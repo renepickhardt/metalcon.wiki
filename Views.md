@@ -31,3 +31,6 @@ In the following list we try to classify the pages, whose view types are differe
 * [[viewAllGalleries]]
 * [[viewAbout]]
   * here is written, what metalcon is and what persons are the brains behind metalcon
+
+### Open Questions
+* what about a static top
