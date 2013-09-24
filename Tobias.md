@@ -1,5 +1,6 @@
 ### Currently Working on
-* Enable Back Button in JQuery
+* Enable Back Button in JQuery, looks to be difficult hence my page design with 2 different types of divs
+** http://www.jquery4u.com/plugins/history-back-button-plugins/
 * Change Layout to use more whitespace
 * Display a active div on the right side by expanding it, marking it and show a arrow on the side
 * Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
