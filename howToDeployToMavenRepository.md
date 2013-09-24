@@ -7,6 +7,7 @@ This is a summary to spare you reading the document.
 
 Please notice that deployed JAR files will **not** contain the source folder for test files.
 
+
 ## Requirements
 At first you need to prepare an account and your computer.
 
@@ -188,6 +189,17 @@ Insert the login data of the JIRA account you created in the first step.
 You may now deploy to our Maven repository.  
 To deploy snapshots run  
 `mvn clean deploy`
+
+At this stage you can use your artifact in a Maven project by adding
+
+    <repositories>
+      <repository>
+        <id>Nexus Sonatype Snapshots</id>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+      </repository>
+    </repositories>
+
+to the project element of the project's `pom.xml`.
 
 To deploy releases run
 ```
