@@ -36,15 +36,30 @@
 * New photo galleries
 
 ## Which sub views exist
-* Full screened map view
-* Show all people living in the same region
-* Show all venues inside your region
-* Show all events happening in that region
-* Creating new venues
-* Creating new events
-* Adding new bands
-* Show full screened discussion (?)
-* Show all photo galleries by people from that region
+### viewCityInfoTab
+* name
+* map showing bands, venues, events, users, photos
+
+### [Venues](viewVenuesTab)
+* all venues sorted by distance and musical distance
+
+### [Bands](viewBandsTab)
+* all bands of the city or performing in the city, sorted by distance and musical distance
+
+### [Photos](viewPhotosTab)
+* all photos tagged to event or venue in the city or the city itself, sorted by distance (close cities included)
+
+### [Events](viewEventsTab)
+* all events sorted by distance and musical distance
+
+### [Users](viewUsersTab)
+* all users sorted by distance and social distance
+
+### [Recommendations](viewRecommendationsTab)
+* upcoming events
+* users
+* photos
+* venues
 
 ## How will this be realized (which components do we need)?
 
