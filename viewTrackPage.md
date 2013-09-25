@@ -6,10 +6,9 @@
 * Record Cover
 * Play length
 * Record
+* Like/Dislike
 
 ### Tab
-* Title
-* Record Cover
 * Player/Video
 * Play length
 * Different versions of track
@@ -25,4 +24,3 @@
 * list of entities near in the graph to this entity
 * recommend: Band, Record, Tracks
 * do we recommend users that like this track even though we have a Fans tab?
-* don't recommend venues to not harm venue owner?
