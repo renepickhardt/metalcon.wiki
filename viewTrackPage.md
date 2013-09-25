@@ -6,6 +6,7 @@
 * Record Cover
 * Play length
 * Record
+* Band(s)
 * Like/Dislike
 
 ### Tab
@@ -13,7 +14,7 @@
 * Play length
 * Different versions of track
 * Record
-* Band
+* Band(s)
 
 ## [Newsfeed](viewNewsfeedTab)
 
