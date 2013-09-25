@@ -1,11 +1,13 @@
 ## Record Info
 ### TabPreview
 * Name
-* Profilepicture
+* Profile picture
 * Band
+* Record type
+* Release Date
+* Like/Dislike
 
 ### Tab
-* Release Date
 * Band(s)
 * What are we doing with compilations that have many bands?
 * Publisher
