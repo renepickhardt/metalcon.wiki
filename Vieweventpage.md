@@ -1,79 +1,34 @@
-* Back to the Overview? --> [[Views]]
-* Anything missing? Please feel free to add anything you want!
+## Event Info
+### TabPreview
+* Name
+* Profile picture
+* Event Type
+* Start date - end date
+* Map sub view maybe with address or Venue
+* Contact Information (Telephone, E-Mail
+* Like
 
-## Questions
-* Should be the audio player on event page or on linked band pages?
-  * last one would be better for band supporting!
-* how will be selected, which videos (Youtube) will be selected to be shown?
-  * venue owner (if existing)
-  * automatival generated?
+### Tab
+* Description
+* Map/Location/Address
+* Slide show of pictures, selected by event owner
+* Contact information (Telephone, E-Mail, ...) maybe with additional stuff (Fax, extra Mail/Phone)
+* Buy ticket
 
-## What should be ascomplished here?
-* event data
-  * event name <-- hyperlink to event's [[viewEventPage]]
-  * type of event (tour, concert, festival, party)
-  * date + time 
-     * open doors
-     * playtime first gig
-     * running order?
-  * venue <-- hyperlink to [[viewVenuePage]]
-     * geographical location / map
-     * city
-     * distance to city, user lives (fute feature?)
-  * price (website for tickets behind)
-     * box office price (price for tickets, bought at the venue's door)
-     * pre-sale price (if tickets are ordered weeks before event takes place)
-* bands (genre, how to visualize this?) <-- band names = hyperlink to [[viewBandPage]]
-  * above band name: band picture (same as [[viewBandPage]]), width: 60px height: 120px (max.)
-* button "I am going" (add to my calendar --> [[viewMyCalendar]])
-  * if already added to calender:
-     * show undo button "I am not going" (delete from my calender)
-* people (friends!) going
-  * (yes/interested/maybe/no vs. yes/no?)
-* hyperlink to sub view for creating a new event --> [[viewNewEvent]]
-* media
-  * photos
-     * flyer (closeup after clicking on this picture)
-     * preparation photos by venue
-     * photos from the event (later uploads)
-  * sample songs 
-     * integrated audio player
-     * songs from bands, playing at this event
-     * Should be the audio player on event page or on linked band pages??
-         * last one would be better for band supporting!
-  * Youtube videos
-* discussions
-  * user can create a discussion
-  * user can comment an existing discussion
-  * if there are too many discussions --> [[viewAllDiscussions]]
+## [Newsfeed](viewNewsfeedTab)
 
-## Interaction with news feed
-### On the event page
-* users going to event
-* user can create a threat
-* New photos of the event
-* Event data has changed
-* Stuff happening on band page (e.g. band uses shout to the crowd feature)?!?
+## [Running Order](viewRunningOrderTab)
+* list bands playing at the event group by day sorted by running order
+* allow navigation by day with buttons
+* if no running order availably list bands by relevance
 
-### For people subscribing to the feed:
-* Friends (of friends) going
-* Photos (after the event took place)
+## [Fans](viewUsersTab)
+* list of users who like this event sorted by social distance
 
-## Which sub views exist
-* [[viewEventPage]]
-* [[viewVenuePage]]
-* [[viewBandPage]]
-* [[viewMyCalender]]
-* [[viewNewEvent]]
-* [[viewAllDiscussions]]
-* Change data
+## [Photos](viewPhotosTab)
+* list of photos of this venue sorted by popularity (or time)
 
-## How will this be realized (which components do we need)?
-
-## What will it look like?
-
-## Future features:
-* distance to venue 
-  * below venue name
-  * show distance (kilometers) between venue and the region/city, user lives in
-  * if user has no region data, show "distance: --- km."
+## [Recommendations](viewRecommendationsTab)
+* list of entities near in the graph to this entity
+* recommend: Band, User, Event, Tour
+* don't recommend venues to not harm venue owner?4
