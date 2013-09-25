@@ -10,6 +10,8 @@
 
 ### Tab
 * Description
+  * Open doors
+  * Starting time
 * Map/Location/Address
 * Slide show of pictures, selected by event owner
 * Contact information (Telephone, E-Mail, ...) maybe with additional stuff (Fax, extra Mail/Phone)
