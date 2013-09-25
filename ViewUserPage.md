@@ -8,12 +8,13 @@ For now, we assume that a user has his "privacy settings" to public, so that str
 ## newsFeed
 * [[viewNewsFeedTab]]
 *  _friend's view:_ displays user's most recent activities sorted by time
-* _own view:_ **?**
+* _own view:_ displays user's most recent activities sorted by time
 
 ## user (friends)
 * [[viewUsersTab]]
-* _friend's view:_ displays common friends sorted by how close users are in the social graph
-* _own view:_ displays all friends sorted by quantity of traffic between them
+* displays both types of friendLists
+  * people, who are followed by the user
+  * people, who follows the user
 
 ## photos
 * [[viewPhotosTab]]
@@ -37,18 +38,18 @@ For now, we assume that a user has his "privacy settings" to public, so that str
 
 ## bands
 * [[viewBandsTab]]
-* _friend's view:_ sorted by similarity to visitors taste in music
-* _own view:_ last added bands
+* _friend's view:_ in common with page visitor and selected by user himself
+* _own view:_ in common with page visitor and selected by user himself
 
 ## records
 * [[viewRecordsTab]]
-* _friend's view:_ sorted by similarity to visitors taste in music
-* _own view:_ last added records
+* _friend's view:_ in common with page visitor and selected by user himself
+* _own view:_ in common with page visitor and selected by user himself
 
 ## tracks
 * [[viewTracksTab]]
-* _friend's view:_ sorted by similarity to visitors taste in music
-* _own view:_ last added tracks
+* _friend's view:_ selected by user himself
+* _own view:_ selected by user himself
 
 ## Recommender
 * makes not a lot of sense
