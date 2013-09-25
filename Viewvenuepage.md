@@ -1,23 +1,24 @@
 ## Venue Info
 ### TabPreview
 * Name
-* Profilepicture
+* Profile picture
 * Venue Type
-* Map subview maybe with address
-* Contact Information
+* Map sub view maybe with address
+* Contact Information (Telephone, E-Mail)
+* Like
 
 ### Tab
-* Venue Type
-* Map/Location
-* Slideshow of pictures, selected by venue owner
+* Description
+  * Recurring specials
+  * Happy Hour
+* Map/Location/Address
+* Slide show of pictures, selected by venue owner
 * Business hours
-* Contact information (Address, Telephone, ...)
-* Happy Hour
-* recurring specials
+* Contact information (Telephone, E-Mail, ...) maybe with additional stuff (Fax, extra Mail/Phone)
 
 ## [Newsfeed](viewNewsfeedTab)
 
-## [Visitors](viewUsersTab)
+## [Fans](viewUsersTab)
 * list of people who liked this venue sorted by social distance
 * or
 * list of people who attend events hosted in this venue sorted by social distance
