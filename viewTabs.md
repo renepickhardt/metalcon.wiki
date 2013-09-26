@@ -1,14 +1,14 @@
 | /                     | User | Band | Record | Track | Venue | Event | City | Genre | Instrument |
 | :-------------------: | :--: | :--: | :----: | :---: | :---: | :---: | :--: | :---: | :--------: |
-| **Info**                  | X | X | X | X | X | X | X | X | X |
-| **Newsfeed**              | X | X | X | X | X | X | X | X | X |
-| **Bands / Running Order** | X |   |   |   |   | X |   | X |   |
-| **Records**               | X | X |   |   |   |   |   | X |   |
-| **Tracks**                | X | X | X |   |   |   |   | X |   |
-| **Reviews**               | X |   | X |   |   |   |   | X |   |
-| **Venues**                | X |   |   |   |   |   | X |   |   |
-| **Events**                | X | X |   |   | X |   | X | X |   |
-| **Users**                 | X | X | X | X | X | X | X | X | X |
-| **Photos**                | X | X |   |   | X | X | X |   |   |
-| **Recommendations**       | X | X | X | X | X | X | X | X | X |
-| **Player**                |   | X | X | X |   |   |   |   |   |
+| Info                                                         | X | X | X | X | X | X | X | X | X |
+| [Newsfeed](viewNewsfeedTab)                                  | X | X | X | X | X | X | X | X | X |
+| [Bands](viewBandsTab) / [Running Order](viewRunningOrderTab) | X |   |   |   |   | X |   | X |   |
+| [Records](viewRecordsTab)                                    | X | X |   |   |   |   |   | X |   |
+| [Tracks](viewTracksTab)                                      | X | X | X |   |   |   |   | X |   |
+| [viewReviewsTab](viewReviewsTab)                             | X |   | X |   |   |   |   | X |   |
+| [Venues](viewVenuesTab)                                      | X |   |   |   |   |   | X |   |   |
+| [Events](viewEventsTab)                                      | X | X |   |   | X |   | X | X |   |
+| [Users](viewUsersTab)                                        | X | X | X | X | X | X | X | X | X |
+| [Photos](viewPhotosTab)                                      | X | X |   |   | X | X | X |   |   |
+| [Recommendations](viewRecommendationsTab)                    | X | X | X | X | X | X | X | X | X |
+| [Player](viewPlayerTab)                                      |   | X | X | X |   |   |   |   |   |
