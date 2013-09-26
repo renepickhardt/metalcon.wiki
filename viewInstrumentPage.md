@@ -9,3 +9,4 @@
 * favor users who play in popular bands? (we don't have musicians anymore)
 
 ## [Recommendations](viewRecommendationsTab)
+**OQ: how can we recommend something useful here? (Bands Tab instead?)**
