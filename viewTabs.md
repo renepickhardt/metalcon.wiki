@@ -5,7 +5,7 @@
 | [Bands](viewBandsTab) / [Running Order](viewRunningOrderTab) | X |   |   |   |   | X |   | X |   |
 | [Records](viewRecordsTab)                                    | X | X |   |   |   |   |   | X |   |
 | [Tracks](viewTracksTab)                                      | X | X | X |   |   |   |   | X |   |
-| [viewReviewsTab](viewReviewsTab)                             | X |   | X |   |   |   |   | X |   |
+| [Reviews](viewReviewsTab)                                    | X |   | X |   |   |   |   | X |   |
 | [Venues](viewVenuesTab)                                      | X |   |   |   |   |   | X |   |   |
 | [Events](viewEventsTab)                                      | X | X |   |   | X |   | X | X |   |
 | [Users](viewUsersTab)                                        | X | X | X | X | X | X | X | X | X |
