@@ -1,16 +1,13 @@
-* Maybe make player own tab not put it in Info
-
 ## Track Info
 ### TabPreview
 * Title
-* Record Cover
+* Record Cover (what if not on any record? do we take band cover?)
 * Play length
 * Record
 * Band(s)
 * Like/Dislike
 
 ### Tab
-* Player/Video
 * Play length
 * Different versions of track
 * Record
@@ -25,3 +22,7 @@
 * list of entities near in the graph to this entity
 * recommend: Band, Record, Tracks
 * do we recommend users that like this track even though we have a Fans tab?
+
+## [Player](viewPlayerTab)
+* if we have media for this track, open it in player
+* maybe feed playlist with different versions of track?
