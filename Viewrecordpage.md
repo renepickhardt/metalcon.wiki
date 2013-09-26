@@ -18,13 +18,17 @@
 
 ## [Tracks](viewTracksTab)
 * list of tracks on this record sorted by track number
-
-## [Fans](viewUsersTab)
-* list of users who like this record sorted by social distance
+* prefer tracks we have media for?
 
 ## [Reviews](viewReviewsTab)
 * list of reviews for this record sorted by likes
 
+## [Fans](viewUsersTab)
+* list of users who like this record sorted by social distance
+
 ## [Recommendations](viewRecommendationsTab)
 * list of entities near in the graph to this entity
 * recommend: Bands that are musically similar to the bands that released this record, their Records, their Tracks
+
+## [Player](viewPlayerTab)
+* load tracks on this record we have media for
