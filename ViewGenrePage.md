@@ -27,7 +27,7 @@ recent
 ## [Fans](viewUsersTab)
 **OQ: is there a reasonable way for user views here?**
 
-## [Recommendation](viewRecommendationsTab)
+## [Recommendations](viewRecommendationsTab)
 * user liking this genre and are close in the social graph
 * bands of the genre
 
