@@ -29,7 +29,7 @@ Events the band performs at sorted by distance (social and geographical) and mus
 ## [Records](viewRecordsTab)
 All records released by the band, sorted by release date (desc.) 
 
-## [Users](viewUsersTab)
+## [Fans](viewUsersTab)
 All user who like the band, sorted by social distance
 
 ## [Photos](viewPhotosTab)
