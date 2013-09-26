@@ -1,4 +1,4 @@
-## genre Info
+## Genre Info
 
 ## [Newsfeed](viewNewsfeedTab)
 recent
