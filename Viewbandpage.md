@@ -23,20 +23,20 @@ shoutToYourCrowd
    * Members list
 * New Interaction in attending discussions
 
-## [Events](viewEventsTab)
-Events the band performs at sorted by distance (social and geographical) and musical similarity
-
 ## [Records](viewRecordsTab)
 All records released by the band, sorted by release date (desc.) 
+
+## [Tracks](viewTracksTab)
+view all tracks tagged with the band or uploaded by the band, sorted by release date and grouped by records (if possible)
 
 ## [Fans](viewUsersTab)
 All user who like the band, sorted by social distance
 
+## [Events](viewEventsTab)
+Events the band performs at sorted by distance (social and geographical) and musical similarity
+
 ## [Photos](viewPhotosTab)
 Photos uploaded by the band or tagged with the band, sorted by date and popularity limited to a certain number of photos per owner
-
-## [Tracks](viewTracksTab)
-view all tracks tagged with the band or uploaded by the band, sorted by release date and grouped by records (if possible)
 
 ## [Recommendations](viewRecommendationsTab)
 similar bands,
