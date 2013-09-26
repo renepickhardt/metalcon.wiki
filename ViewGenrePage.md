@@ -24,7 +24,7 @@ recent
 * Upcoming events of bands in this genre, filtered by distance sorted by time
 * does this warrant own tab?
 
-## [Users](viewUsersTab)
+## [Fans](viewUsersTab)
 **OQ: is there a reasonable way for user views here?**
 
 ## [Recommendation](viewRecommendationsTab)
