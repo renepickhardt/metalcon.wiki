@@ -6,7 +6,7 @@ The Like-Button can be embedded by other websites. Nearly all Entities (which im
 
 * `user1` clicks the Like-Button on the page of `user2`
    * The social graph compose an edge between the nodes of `user1` and `user2`
-   * **Meaning**: `user1` is friend of `user2` (and vise versa if the graph is not directed)
+   * **Meaning**: `user1` is friend of `user2` and thus following him (not vise versa as the graph is not directed!)
 * `user1` clicks the Like-Button on the page of the band `foobar`
    * **Meaning**: `user1` is a fan of the band `foobar`
 
