@@ -1,4 +1,4 @@
-* [ListEntryOverview2](visualizations/ListEntryOverview2.svg)
+* ListEntryOverview2: [svg](visualizations/ListEntryOverview2.svg)
 * viewEventsTabListEntry: 
   * Semantic: [.svg](visualizations/viewEventsTabListEntrySemantic.svg) | 
   * Social: [.svg](visualizations/viewEventsTabListEntrySocial.svg) | 
@@ -17,6 +17,6 @@
 * viewVenuesTabListEntry:
   * Semantic: [.svg](visualizations/viewVenuesTabListEntrySemantic.svg) | 
   * Social: [.svg](visualizations/viewVenuesTabListEntrySocial.svg) | 
-* viewBandsTabListEntry
+* viewBandsTabListEntry:
   * Semantic: [.svg](visualizations/viewUsersTabListEntrySemantic.svg) | 
   * Social: [.svg](visualizations/viewBandsTabListEntrySocial.svg) | 
