@@ -1,6 +1,6 @@
 * **ListEntryOverview2**: 
-[svg](visualizations/ListEntryOverview2.svg) | 
-[pdf](visualizations/ListEntryOverview2.pdf)
+[.svg](visualizations/ListEntryOverview2.svg) | 
+[.pdf](visualizations/ListEntryOverview2.pdf)
 * **viewBandsTabListEntry**:
 Semantic: 
 [.svg](visualizations/viewBandsTabListEntrySemantic.svg) | 
