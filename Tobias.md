@@ -1,12 +1,25 @@
 ### Currently Working on
+* Image Gallery Design inspired by Google Plus
+ ** http://www.techbits.de/2011/10/25/building-a-google-plus-inspired-image-gallery/ 
+What elements are important to consider from the gallery?
+ * Image alignment: All images are displayed in rows and aligned to left and right borders.
+ * Even spacing: All Images are evenly spaced (6px spacing, i.e. 3px margin around each image).  
+ * Sorting: Images are usually sorted by date from latest to oldest. Other orders possible?
+ * Cropped thumbnails: To achieve the justified layout some portions of the images are hidden (cropped). Possible to achieve this with javascript / HTML on the client side. Google Plus solves this on the server side with several image resolutions for each image.
+ * Big title image: There is a “title” image or (album cover image) which spans two rows.  Google Plus did this a while back, would be an option if we wanted to?
+ * Comment badges: The number of comments is displayed on each image thumbnail. 
+ * Dynamic resolution: The size of the images depends on the width of the browser window. G+ uses small images for smaller browser windows and larger images for wider browser windows, i.e. the image resolution adapts to the screen size. This is espacially useful for mobile devices which have lower resultion than desktop browsers.
+ * Window resize: The image sizes change and the grid images are re-aligned dynamically when the browser window is resized.  
+ * Dynamic row height: This is a really subtle feature: Depending on the dimensions of the images in one row (e.g. if a lot of images in portrait format) some rows are rendered bigger in height than others. This helps portrait shots not to become too small.
+ * 
+
+
+### Future Work
 * Enable Back Button in JQuery, looks to be difficult hence my page design with 2 different types of divs
 ** http://www.jquery4u.com/plugins/history-back-button-plugins/
 * Change Layout to use more whitespace
 * Display a active div on the right side by expanding it, marking it and show a arrow on the side
-* Working on a learning book about JQuery, at the moment in chapter 7(custom functions)
 
-
-### Future Work
 * animations with jQuery: http://www.w3schools.com/jquery/jquery_slide.asp (and many more examples from this page)
 * responsive design with bootstrap. look at examples at the bottom of the following link and resize the browser window: http://getbootstrap.com/getting-started/
 * make the news stream client to things:
