@@ -1,7 +1,8 @@
 ### Currently Working on
 * Image Gallery Design inspired by Google Plus
-  * http://ed-lea.github.io/jquery-collagePlus/
-  * http://www.techbits.de/2011/10/25/building-a-google-plus-inspired-image-gallery/ 
+  * http://ed-lea.github.io/jquery-collagePlus/ (Worth a look)
+  * http://www.techbits.de/2011/10/25/building-a-google-plus-inspired-image-gallery/ (Summary of features that Google Plus used 2 years ago, informative)
+  * http://jquery-gp-gallery.ionelmc.ro/demo/ (Gallery is not that great, but it uses hover effect, worth looking at this feature)
 What elements are important to consider from the gallery?
   * Image alignment: All images are displayed in rows and aligned to left and right borders.
   * Even spacing: All Images are evenly spaced (6px spacing, i.e. 3px margin around each image).  
