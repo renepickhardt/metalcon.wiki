@@ -18,10 +18,10 @@ What elements are important to consider from the gallery?
   * Infinite scroll: When you scroll to the bottom of the page more images are loaded automatically.
     * Demonstration: http://fmaul.de/gallery-grid-example/ (Demonstrates client side cropping and fitting images in a line)
 
-  * Just for a quick comparison, a different approach to display images is masonry:
+  * Just for a quick comparison, a different approach to display images is masonry, it lists images with a fixed width and a variable height:
     * http://designshack.net/articles/css/masonry/
     * http://masonry.desandro.com/
- it lists images with a fixed width and a variable height
+ 
  
   * Shows a approach to album view
     * http://youhack.me/2011/07/15/google-plus-photo-stack-animation-using-jquery-and-css3/
