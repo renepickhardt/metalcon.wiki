@@ -21,6 +21,9 @@ What elements are important to consider from the gallery?
   * Just for a quick comparison, a different approach to display images is masonry: http://designshack.net/articles/css/masonry/, it lists images with a fixed width and a variable height
  
 
+* http://youhack.me/2011/07/15/google-plus-photo-stack-animation-using-jquery-and-css3/
+  * Shows a approach to album view
+
 
 ### Future Work
 * Enable Back Button in JQuery, looks to be difficult hence my page design with 2 different types of divs
