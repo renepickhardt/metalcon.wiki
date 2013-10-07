@@ -1,6 +1,9 @@
 ### Currently Working on
 * Image Gallery Design inspired by Google Plus
-  * http://www.techbits.de/2011/10/25/building-a-google-plus-inspired-image-gallery/ 
+  * http://ed-lea.github.io/jquery-collagePlus/ (Worth a look)
+  * http://www.techbits.de/2011/10/25/building-a-google-plus-inspired-image-gallery/ (Summary of features that Google Plus used 2 years ago, informative)
+  * http://jquery-gp-gallery.ionelmc.ro/demo/ (Gallery is not that great, but it uses hover effect, worth looking at that element)
+
 What elements are important to consider from the gallery?
   * Image alignment: All images are displayed in rows and aligned to left and right borders.
   * Even spacing: All Images are evenly spaced (6px spacing, i.e. 3px margin around each image).  
@@ -13,7 +16,7 @@ What elements are important to consider from the gallery?
   * Dynamic row height: This is a really subtle feature: Depending on the dimensions of the images in one row (e.g. if a lot of images in portrait format) some rows are rendered bigger in height than others. This helps portrait shots not to become too small.
   * Popup Preview: When you hover over an image an animated popup appears and displays the image in a larger rendition.
   * Infinite scroll: When you scroll to the bottom of the page more images are loaded automatically.
-    * Demonstration: http://fmaul.de/gallery-grid-example/
+    * Demonstration: http://fmaul.de/gallery-grid-example/ (Demonstrates client side cropping and fitting images in a line)
  
 
 
