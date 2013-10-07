@@ -19,8 +19,8 @@ What elements are important to consider from the gallery?
     * Demonstration: http://fmaul.de/gallery-grid-example/ (Demonstrates client side cropping and fitting images in a line)
 
   * Just for a quick comparison, a different approach to display images is masonry:
- http://designshack.net/articles/css/masonry/
- http://masonry.desandro.com/
+    * http://designshack.net/articles/css/masonry/
+    * http://masonry.desandro.com/
  it lists images with a fixed width and a variable height
  
   * Shows a approach to album view
