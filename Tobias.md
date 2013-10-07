@@ -1,5 +1,6 @@
 ### Currently Working on
 * Image Gallery Design inspired by Google Plus
+  * http://ed-lea.github.io/jquery-collagePlus/
   * http://www.techbits.de/2011/10/25/building-a-google-plus-inspired-image-gallery/ 
 What elements are important to consider from the gallery?
   * Image alignment: All images are displayed in rows and aligned to left and right borders.
