@@ -40,8 +40,8 @@ The LikeButton API provides basic operations with the social graph to determine 
 | log | `void log(String uuid1, String uuid2)` | where `uuid1` and `uuid2` are entity-ids|
 | like (write) | ` void like(String uuid1, String uuid2, ENUM VOTE)` | create new link between `uuid1` and `uuid2` in the social graph. `ENUM VOTE` features `VOTE.UP`, `VOTE.DOWN`, `VOTE.NONE`|
 | commons | `String getCommons(String uuid1, String uuid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
-| like (read) | `String getIn(String uuid)` | retrieves all incoming nodes to given entity (e.g. which entities likes me/are befriend with me) |
-|             | `String getOut(String uuid)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with) |
+| like (read) | `String getIn(String uuid, int timestamp)` | retrieves all incoming nodes to given entity (e.g. which entities likes me/are befriend with me). Only likes with a timestamp >= the given timestamp is returned. If timestamp==-1 all nodes liked since the last request is returned|
+|             | `String getOut(String uuid, int timestamp)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with). Only likes with a timestamp >= the given timestamp will be returned. If timestamp==-1 all nodes liked since the last request is returned |
 
 ### Detailed description
 
