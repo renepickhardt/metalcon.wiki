@@ -2,7 +2,12 @@
 
 The Like-Button can be embedded by other websites. Nearly all Entities (which implement the [interface likeable](Datascheme#interfaces)) within Metalcon also have a Like-Button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
 
-### Example
+## Terminology
+Proposals for the namings:
+* like (verb): moshup (mixture of mashup and mockup)
+* dislike: moshdown
+
+## Example
 
 * `user1` clicks the Like-Button on the page of `user2`
    * The social graph compose an edge between the nodes of `user1` and `user2`
