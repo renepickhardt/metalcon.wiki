@@ -42,6 +42,7 @@ The LikeButton API provides basic operations with the social graph to determine 
 | commons | `String getCommons(String uuid1, String uuid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
 | like (read) | `String getIn(String uuid, int timestamp)` | retrieves all incoming nodes to given entity (e.g. which entities likes me/are befriend with me). Only likes with a timestamp >= the given timestamp is returned. If timestamp==-1 all nodes liked since the last request is returned|
 |             | `String getOut(String uuid, int timestamp)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with). Only likes with a timestamp >= the given timestamp will be returned. If timestamp==-1 all nodes liked since the last request is returned |
+| likedLikes | `String getLikedLikes(String uuid, int timestamp)` | returns the concatenation of all getOut(friendUUID, timestamp) with friendUUID iterating through the list returned by getOut(uuid, 0)|
 
 ### Detailed description
 
