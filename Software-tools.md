@@ -1,4 +1,2 @@
 ## Graph generator with power law distribution
-http://www-rp.lip6.fr/~latapy/FV/
-
-**QUESTION: Is it for testing purposes?**
+For testing purposes we use http://www-rp.lip6.fr/~latapy/FV/ to generate power law distributed random graphs
