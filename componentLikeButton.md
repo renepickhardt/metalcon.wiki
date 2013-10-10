@@ -33,6 +33,11 @@ More semantic definitions can be found here: [semantic meaning of like](Datasche
 
 ## API
 
+### Requests
+
+**TODO:** Define requests with appropriate parameters and quick responses in case of an error
+
+
 The LikeButton API provides basic operations with the social graph to determine different metrics, link nodes (called entities) and retrieve common interests/friends or in general entities. 
 
 | Method | Signature | Description |
@@ -76,6 +81,8 @@ Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This reque
 
 Retrieves all incoming/outgoing edges
 
+##### Response
+
 * **getIn** all incomming edges to given entity as a JSON array named with **edges**:
 ```
 {
@@ -94,6 +101,8 @@ Retrieves all incoming/outgoing edges
 #### commons
 
 `String getCommons(String uuid1, String uuid2)`
+
+##### Response
 
 Retrieves all common entities (e.g. bands, friends, ...) between two given entities as a JSON array named with **commons**:
 ```
