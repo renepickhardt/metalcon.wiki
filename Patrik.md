@@ -1,12 +1,9 @@
 ## TODOS 
 
-+ Implement Benchmarks
-   + Case 1: Graph stored with Neo4j, common nodes stored in MongoDB
-   + Case 2: Graph stored in Lucene, common nodes retrieved with boolean query 
-   + define JSON (finished)
-   + add JSON dependencies (finished)
-+ Implement diagnosis (time, maybe diskhits)
-+ Evaluate Benchmark results and propose technology decisions
++ do some Tomcat/Maven Quickstart
+   + heavily based on TDD
++ define API requests for HaveInCommons service
+   + later for likebutton in general (if neccessary)
 + defining/finalizing [LikeButtonAPI](componentLikeButton#api)
    + clearify `unlike` function
 
@@ -23,9 +20,6 @@
 
 ## future objectives
 
-+ make familiar with [HBase](technologyHBase) and [Hadoop](technologyHadoop)
-    + find and document performance tweaks
-    + benchmarking
 + get [Mahout](technologyMahout) integrated using HBase as data store
     + figuring out if it's either better to controll mahout via POJO or invoking via bash
         + understanding the mahout bash script
