@@ -9,6 +9,10 @@ Don't hesitate to fill in some proposals!
 + watching _The social network_
 + i could bring some microwave popcorn (or buy some popcorn at REWE)
 
++ Before launch of metalcon 2 it would be nice to have some viral publicity. My proposal is to make the metalcon logo out of post it's(tm)
+
+Post-It war @ ubisoft: http://youtu.be/nzAZIDlja_8
+
 **activity:** pending
 
 **venue:** pending
