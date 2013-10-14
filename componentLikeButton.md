@@ -119,6 +119,13 @@ Accept: text/x-json;
 
 `String getCommons(String uuid1, String uuid2)`
 
+#### Request
+
+```
+HTTP/1.0 GET somedomain/likes/getcommons?uuid1=&uuid2=
+Accept: text/x-json;
+```
+
 ##### Response
 
 Retrieves all common entities (e.g. bands, friends, ...) between two given entities as a JSON array named with **commons**:
