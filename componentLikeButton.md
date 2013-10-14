@@ -136,6 +136,28 @@ Retrieves all common entities (e.g. bands, friends, ...) between two given entit
 "commons": [ uuid1 uuid2 uuid3 ]
 }
 ```
+
+#### LikedLikes (aka likes of friends/entities)
+
+`String getLikedLikes(String uuid, int timestamp)`
+
+#### Request
+
+```
+HTTP/1.0 GET somedomain/likes/likedlikes?uuid=
+Accept: text/x-json;
+```
+
+##### Response
+
+Retrieves all ids to likes from entities (e.g. bands, friends, ...) from your ego-network as a JSON array named with **likes**:
+```
+{
+"uuid": 213,
+"likes": [ uuid1 uuid2 uuid3 ]
+}
+```
+
 ## Datamodel
 
 ### Graph
