@@ -59,10 +59,9 @@
 ## Patrik
 ### working on
 * [[Patrik]]
-* understanding HBase and Zookeeper
 * [[Componentlikebutton]]
+   * Tomcat Servlet
 * [[technologyHadoop]]
-* benchmarking Hadoop with some heavy load
 * defining the metalcon architecture
 * dissemination via visionhack.de
 
