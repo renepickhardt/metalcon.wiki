@@ -81,6 +81,13 @@ Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This reque
 
 Retrieves all incoming/outgoing edges
 
+##### Request
+
+```
+HTTP/1.0 GET somedomain/likes/getout?uuid1=&uuid2=
+Accept: text/x-json;
+```
+
 ##### Response
 
 * **getIn** all incomming edges to given entity as a JSON array named with **edges**:
@@ -90,6 +97,16 @@ Retrieves all incoming/outgoing edges
 "edges": [ uuid1 uuid2 uuid3 ]
 }
 ```
+
+##### Request
+
+```
+HTTP/1.0 GET somedomain/likes/getout?uuid1=&uuid2=
+Accept: text/x-json;
+```
+
+##### Response
+
 * **getOut** all outgoing edges to given entity as a JSON array named with **edges**;
 ```
 {
