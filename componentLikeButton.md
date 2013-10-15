@@ -57,6 +57,13 @@ All described entity identifiers (uuid) are [Metalcon Unique Identifiers](MUID) 
 
 `void log(uuid1, uuid2)` where `uuid1` is the user-cookie ID (requested from the browser) and `uuid2` is the entity-cookie ID (also requested from the browser).
 
+##### Request
+
+```
+HTTP/1.0 GET somedomain/commons/like?uuid1=&uuid2=
+Accept: text/plain;
+```
+
 * Logs standard interactions (pagevisits?, frequency?) with e.g. (non)-loggedin users.
 * Will be invoked during all requests above (like, common, getOut, getIn).
 
@@ -65,6 +72,13 @@ All described entity identifiers (uuid) are [Metalcon Unique Identifiers](MUID) 
 `void like(String uuid1, String uuid2, VOTE.UP or VOTE.DOWN)` and `void unlike(String uuid1, String uuid2)`
 
 Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invoked when like-button is pushed. Furthermore, the enumeration value `VOTE.UP` or `VOTE.DOWN` indicates, if a given entities will be upvoted or downvoted.
+
+##### Request
+
+```
+HTTP/1.0 GET somedomain/likes/getout?uuid1=&uuid2=&vote=
+Accept: text/plain;
+```
 
 **QUESTION**: **What will be the default behavior where voting is not applicable?**
 
@@ -84,7 +98,7 @@ Retrieves all incoming/outgoing edges
 ##### Request
 
 ```
-HTTP/1.0 GET somedomain/likes/getout?uuid1=&uuid2=
+HTTP/1.0 GET somedomain/commons/getout?uuid=
 Accept: text/x-json;
 ```
 
@@ -101,7 +115,7 @@ Accept: text/x-json;
 ##### Request
 
 ```
-HTTP/1.0 GET somedomain/likes/getout?uuid1=&uuid2=
+HTTP/1.0 GET somedomain/commons/getout?uuid=
 Accept: text/x-json;
 ```
 
@@ -122,7 +136,7 @@ Accept: text/x-json;
 #### Request
 
 ```
-HTTP/1.0 GET somedomain/likes/getcommons?uuid1=&uuid2=
+HTTP/1.0 GET somedomain/commons/getcommons?uuid1=&uuid2=
 Accept: text/x-json;
 ```
 
