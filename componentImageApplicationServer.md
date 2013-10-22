@@ -19,10 +19,7 @@ You have to pass additional meta data that extends the EXIF data of the image to
 **What do we allow to override?** Timestamp of creation? Author?
 
 The first image of an album gets the album cover automatically.
-
-#### Album
-To create an album you need to pass the album title and **may** pass a description. In addition you need to pass the identifier of the user owning the album.   
-The album will then be empty and images can be inserted separately.
+(**Middleware now**)
 
 
 
@@ -30,25 +27,11 @@ The album will then be empty and images can be inserted separately.
 #### Image
 Reading of thumbnails must be able base64 encoded.
 
-#### Album
-You can read the album information by passing the album identifier.
-
-
-
-### Update
-#### Album
-You can update the editable part of the album meta data model.
-
-This includes:
-* title
-* description
-
-
-
-### Delete
-#### Album
-You can delete an album by passing its identifier.  
-**This will delete all images the album includes.**
+##### Gallery
+Requests:
+* multiple images with a certain height -> JSON String including the width and an image unique accessor
+* single request for each image using the accessor -> base64 encoded JPEG
+* single image has to be accessible via an URL fitting a certain frame
 
 
 
