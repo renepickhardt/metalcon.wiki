@@ -27,11 +27,25 @@ The first image of an album gets the album cover automatically.
 #### Image
 Reading of thumbnails must be able base64 encoded.
 
-##### Gallery
-Requests:
-* multiple images with a certain height -> JSON String including the width and an image unique accessor
-* single request for each image using the accessor -> base64 encoded JPEG
-* single image has to be accessible via an URL fitting a certain frame
+##### Frontend
+**Gallery**
+* multiple images with a certain height -> JSON String including
+ * image meta data (only relevant parts?)
+ * width of the scaled image
+ * image identifier
+* single request for each image having a certain height using the accessor -> base64 encoded JPEG (binary)
+**Detailed image view**
+* single image has to be accessible via an URL fitting a certain frame -> base64 encoded JPEG (binary)
+
+Requirements for Middleware:
+* gallery data for an entity/album
+ * JSON String mentioned above
+* single image having a certain height
+* meta data for an image
+* single image fitting a certain frame
+* user information for a user
+ * profile picture
+* number of comments for an image
 
 
 
