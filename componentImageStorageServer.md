@@ -51,6 +51,73 @@ You can delete an image by passing the image identifier. The image will be remov
 
 
 
+## new version
+Since the Image Gallery has been nearly completed new requirements have established.
+Therefore the image server component has to be redesigned.
+
+### Image storage server
+The basic image storage server will be embedded server deployed to Maven which can work with images in multiple ways. It does include methods we may **not** use since we can do them at client side (such as cropping or the image download from an URL) but that are helpful for developers using the server.
+
+#### Create
+**createImage**
+* identifier [String]: unique image identifier
+* metaData [String]: JSON String containing optional meta data, checked if valid JSON only
+* image [InputStream]: input stream of the binary image, supporting all JMagick-supported formats installed (available for Ubuntu at least: GIF, JPEG, PNG, TIFF)
+* autoRotate [boolean]: enables the auto rotation according to the EXIF information
+
+**createImage**
+* identifier [String]
+* metaData [String]
+* croppingInformation: cropping values will be checked for validity concerning the image
+ * left [int]: distance to left border specifying where the image begins
+ * top [int]: distance to upper border specifying where the image begins
+ * width [int]: width of the new image frame
+ * height [int]: height of the new image frame
+
+**createImage**
+* identifier [String]
+* metaData [String]
+* imageUrl [String]: URL to the image that will be downloaded and stored, supporting all JMagick-supported formats installed
+
+### Image application server
+The service that will run as a true web server will be the application server.
+It is already specific for the Metalcon use case since it makes sure all requirements from other Metalcon services are fulfilled. This does not mean that we could not deploy it to Maven too, but there may be no need to do so.
+
+#### Create
+Cropping of images is a necessary feature in Metalcon used for profile pictures.  
+Metalcon may not need the application server to crop images since this could happen at client side if JavaScript is enabled. This would take load from the CPU and reduce network traffic due to the image sizes.  In fact the server **should** support cropping so Metalcon is able to gain the original image - JavaScript must still be enabled to gather the cropping information. [?]
+
+**createImage** [?]
+* identifier [String]
+* metaData [String]
+* croppingInformation
+ * left [int]
+ * top [int]
+ * width [int]
+ * height [int]
+
+Metalcon does need the application server to create an image with auto rotation, as it is a nice feature for gallery images. The server **may be able** to create images without the auto rotation too, since it may not be wished by the user. [?]
+
+**createImage**
+* identifier [String]
+* metaData [String]: JSON String containing meta data, checked if valid ImageMetaData
+* image [InputStream]
+* autoRotate [boolean]: [?] see above
+
+Create images from URLs is a necessary feature in Metalcon.  
+It enables users to
+* add images from third party services such as Flickr
+* post a link to a picture
+* post a link having a thumbnail
+
+JavaScript **should be** used at client side to download the images locally first to give the user a preview and to stress the image application server only if the image is really created.
+
+**createImage**
+* identifier [String]
+* metaData [String]: JSON String containing optional meta data, checked if valid ImageMetaData; source URL will be added [?]
+* imageUrl [String]
+
+
 ## Implementation details
 The server stores images in their original version at least. If the image was cropped and/or rotated we will store the generated version and the cropping information in a database for retrievals.
 Each retrieval that provides an image size that is not existing yet will lead to a new image file having this dimension, as we assume the hard disk space wasted to be less expensive than the CPU time to compute the file to this dimension another time.  
