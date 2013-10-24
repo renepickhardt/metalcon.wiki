@@ -140,11 +140,13 @@ JavaScript **should be** used at client side to download the images locally firs
 
 ### Read
 
+#### readImage
 Metalcon does not need to read an image in its basic version directly. In fact Metalcon will always use scaled versions to reduce the network traffic.
 
 **readImage**
 * identifier [String]
 
+#### readScaledImage
 Metalcon uses scaled versions of images for profile pictures, the news stream, the gallery and the detailed view of an image. [?]
 
 **readScaledImage**
@@ -159,6 +161,34 @@ Metalcon uses scaled versions of images for profile pictures, the news stream, t
 * HEIGHT: downscale image until the height matches frame height
 * FILL: scale the image so it fits the frame - **may change aspect ratio**
 
+#### readScaledImages
+Metalcon needs an additional method to read multiple images having the same size.  
+The method will be used for small thumbnails to reduce the number of requests.  
+Thumbails will be used in the following services/modules:
+* news stream (user profile pictures)
+* tab previews
+ * users
+ * bands
+ * photos
+ * venues
+ * records
+
+This method is not for the general purpose as we have to choose an archive file type and do only reduce the number of HTTP requests - which is not applicable for the embedded server.
+
+**readScaledImages**
+* identifiers [CSV String list]: identifiers of the images you want to access
+* width [int]
+* height [int]
+* scalingType [ScalingType]
+
+#### readScaledMetaData
+Metalcon needs an additional method to read the meta data for a bunch of scaled images without retrieving the images themselves. This is for the gallery view that needs to know the widths of multiple images that will be retrieved in short. The meta data will return all the meta of the images and in addition the width the scaled image version will have. You have to pass the height only while the scaling type will be assumed being HEIGHT.
+
+**readScaledMetaData**
+* identifiers [CSV String list]
+* height [int]
+
+#### readOriginalImage
 Metalcon needs to read the original image if the uploader wants to access it and **may** need it for the reporting system.
 
 **readOriginalImage**
