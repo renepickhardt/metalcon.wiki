@@ -51,16 +51,17 @@ You can delete an image by passing the image identifier. The image will be remov
 
 
 
-## new version
+# new version
 Since the Image Gallery has been nearly completed new requirements have established.
 Therefore the image server component has to be redesigned.
 
-### Image storage server
-The basic image storage server will be embedded server deployed to Maven which can work with images in multiple ways. It does include methods we may **not** use since we can do them at client side (such as cropping or the image download from an URL) but that are helpful for developers using the server.
+## Image storage server
+The basic image storage server will be embedded server deployed to Maven which can work with images in multiple ways. It may include methods we do **not** use but that are helpful for developers using the server.  
+The focus in this service is the general purpose.
 
-#### Create
+### Create
 **createImage**
-* identifier [String]: unique image identifier
+* identifier [String]: unique image identifier  
 * metaData [String]: JSON String containing optional meta data, checked if valid JSON only
 * image [InputStream]: input stream of the binary image, supporting all JMagick-supported formats installed (available for Ubuntu at least: GIF, JPEG, PNG, TIFF)
 * autoRotate [boolean]: enables the auto rotation according to the EXIF information
@@ -79,11 +80,31 @@ The basic image storage server will be embedded server deployed to Maven which c
 * metaData [String]
 * imageUrl [String]: URL to the image that will be downloaded and stored, supporting all JMagick-supported formats installed
 
-### Image application server
+### Read
+
+**readImage**
+* identifier [String]
+
+**readScaledImage**
+* identifier [String]
+* width [int]: width of the new image frame
+* height [int]: height of the new image frame
+* scalingType [ScalingType]: specifies the way the image scaling should happen
+
+#### ScalingType
+* FIT: downscale image until it fits in the frame
+* WIDTH: downscale image until the width matches the frame width
+* HEIGHT: downscale image until the height matches frame height
+* FILL: scale the image so it fits the frame - **may change aspect ratio**
+
+**readOriginalImage**
+* identifier [String]
+
+## Image application server
 The service that will run as a true web server will be the application server.
 It is already specific for the Metalcon use case since it makes sure all requirements from other Metalcon services are fulfilled. This does not mean that we could not deploy it to Maven too, but there may be no need to do so.
 
-#### Create
+### Create
 Cropping of images is a necessary feature in Metalcon used for profile pictures.  
 Metalcon may not need the application server to crop images since this could happen at client side if JavaScript is enabled. This would take load from the CPU and reduce network traffic due to the image sizes.  In fact the server **should** support cropping so Metalcon is able to gain the original image - JavaScript must still be enabled to gather the cropping information. [?]
 
@@ -116,6 +137,32 @@ JavaScript **should be** used at client side to download the images locally firs
 * identifier [String]
 * metaData [String]: JSON String containing optional meta data, checked if valid ImageMetaData; source URL will be added [?]
 * imageUrl [String]
+
+### Read
+
+Metalcon does not need to read an image in its basic version directly. In fact Metalcon will always use scaled versions to reduce the network traffic.
+
+**readImage**
+* identifier [String]
+
+Metalcon uses scaled versions of images for profile pictures, the news stream, the gallery and the detailed view of an image. [?]
+
+**readScaledImage**
+* identifier [String]
+* width [int]: width of the new image frame
+* height [int]: height of the new image frame
+* scalingType [ScalingType]: specifies the way the image scaling should happen
+
+#### ScalingType
+* FIT: downscale image until it fits in the frame
+* WIDTH: downscale image until the width matches the frame width
+* HEIGHT: downscale image until the height matches frame height
+* FILL: scale the image so it fits the frame - **may change aspect ratio**
+
+Metalcon needs to read the original image if the uploader wants to access it and **may** need it for the reporting system.
+
+**readOriginalImage**
+* identifier [String]
 
 
 ## Implementation details
