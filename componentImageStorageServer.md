@@ -35,13 +35,13 @@ Returns a success flag being true if the creation was successful and false other
 #### createCroppedImage
 Method to use only a certain frame of the image passed.  
 To specify this frame you need to pass cropping information.  
-Returns a success flag being true if the creation was successful and false otherwise.
+Returns a success flag being true if the creation was successful and false otherwise.  
 
 **parameters:**
 * identifier [String]
 * image [InputStream]
 * metaData [String]
-* croppingInformation [CroppingInformation]: cropping values will, checked if valid concerning the image
+* croppingInformation [CroppingInformation]: cropping values will, checked if valid concerning the image  
 
 ** CroppingInformation**
 * left [int]: distance to left border specifying where the image begins
@@ -54,6 +54,7 @@ Method to create an image in the size passed using an URL.
 This URL has to be passed instead of an input stream.  
 Returns a success flag being true if the creation was successful and false otherwise.
 
+**parameters:**
 * identifier [String]
 * imageUrl [String]: URL to the image that will be downloaded and stored, supporting all JMagick-supported formats installed
 * metaData [String]
@@ -62,13 +63,13 @@ Returns a success flag being true if the creation was successful and false other
 
 #### readOriginalImage
 Method to read the original image uploaded once.  
-Returns the original file as it has been uploaded, before rotation and cropping has been appended.
+Returns the original file as it has been uploaded, before rotation and cropping has been appended.  
 
 **parameters:**
 * identifier [String]: image identifier used by an existing image
 
 #### readImage
-Read the basis image - an compressed image in the maximum size available including rotation and cropping.
+Read the basis image - an compressed image in the maximum size available including rotation and cropping.  
 
 ** parameters:**
 * identifier [String]
