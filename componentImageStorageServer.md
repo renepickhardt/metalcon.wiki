@@ -14,7 +14,7 @@ This component provides images and is responsible for all related works like ana
 Since the Image Gallery has been nearly completed new requirements have established.
 Therefore the image server component has to be redesigned.
 
-## Image storage server API [de.metalcon.imageStorageServer.ImageStorageServerAPI]
+## [Image storage server API](https://github.com/renepickhardt/metalcon/blob/feature/imageServer/imageServer/src/main/java/de/metalcon/imageStorageServer/ImageStorageServerAPI.java)
 The basic image storage server will be embedded server deployed to Maven which can work with images in multiple ways. It may include methods we do **not** use but that are helpful for developers using the server.  
 The focus in this service is the general purpose.
 
@@ -23,31 +23,36 @@ The focus in this service is the general purpose.
 #### createImage
 Basic way to create an image in the size passed.  
 An unused image identifier is needed. You can store meta data for the image optionally.  
-You can rotate the image according to its EXIF data optionally.
+You can rotate the image according to its EXIF data optionally.  
+Returns a success flag being true if the creation was successful and false otherwise.
 
 **parameters:**
-* identifier [String]: unique image identifier for the new image
+* identifier [String]: unused image identifier for the new image
 * image [InputStream]: input stream of the binary image, supporting all JMagick-supported formats installed (available for Ubuntu at least: GIF, JPEG, PNG, TIFF)
 * metaData [String]: JSON String containing optional meta data, checked if valid JSON only
 * autoRotate [boolean]: enables the optional auto rotation according to the EXIF information
 
 #### createCroppedImage
 Method to use only a certain frame of the image passed.  
-To specify this frame you need to pass cropping information.
+To specify this frame you need to pass cropping information.  
+Returns a success flag being true if the creation was successful and false otherwise.
 
 **parameters:**
 * identifier [String]
 * image [InputStream]
 * metaData [String]
-* croppingInformation [Rectangle]: cropping values will, checked if valid concerning the image
- * left [int]: distance to left border specifying where the image begins
- * top [int]: distance to upper border specifying where the image begins
- * width [int]: width of the new image frame
- * height [int]: height of the new image frame
+* croppingInformation [CroppingInformation]: cropping values will, checked if valid concerning the image
+
+** CroppingInformation**
+* left [int]: distance to left border specifying where the image begins
+* top [int]: distance to upper border specifying where the image begins
+* width [int]: width of the new image frame
+* height [int]: height of the new image frame
 
 #### createImageFromUrl
 Method to create an image in the size passed using an URL.  
-This URL has to be passed instead of an input stream.
+This URL has to be passed instead of an input stream.  
+Returns a success flag being true if the creation was successful and false otherwise.
 
 * identifier [String]
 * imageUrl [String]: URL to the image that will be downloaded and stored, supporting all JMagick-supported formats installed
@@ -55,10 +60,24 @@ This URL has to be passed instead of an input stream.
 
 ### Methods to read images
 
-**readImage**
+#### readOriginalImage
+Method to read the original image uploaded once.  
+Returns the original file as it has been uploaded, before rotation and cropping has been appended.
+
+**parameters:**
+* identifier [String]: image identifier used by an existing image
+
+#### readImage
+Read the basis image - an compressed image in the maximum size available including rotation and cropping.
+
+** parameters:**
 * identifier [String]
 
-**readScaledImage**
+#### readScaledImage
+Read a scaled version of the basis image.  
+Returns an compressed image having the size specified or the basis image if the size requested was larger than the basis image.
+
+**parameters:**
 * identifier [String]
 * width [int]: width of the new image frame
 * height [int]: height of the new image frame
@@ -70,8 +89,26 @@ This URL has to be passed instead of an input stream.
 * HEIGHT: downscale image until the height matches frame height
 * FILL: scale the image so it fits the frame - **may change aspect ratio**
 
-**readOriginalImage**
-* identifier [String]
+### Methods to update an image
+**Note:** You can not update an image itself but you can update the meta data stored.
+
+#### updateImageMetaData
+Updates the meta data stored for an image.  
+The JSON passed will be appended to the stored meta data, previous values will be overridden.  
+Returns a success flag being true if the update was successful and false otherwise.
+
+**parameters:**
+* identifier [String]: image identifier used by an existing image
+* metaData [String]: JSON String containing the meta data that shall be appended, checked if valid JSON only
+
+### Methods to delete an image
+
+#### deleteImage
+Deletes the image specified.  
+Returns a success flag being true if the deletion was successful and false otherwise.
+
+** parameters:**
+* identifier [String]: image identifier used by an existing image
 
 
 
