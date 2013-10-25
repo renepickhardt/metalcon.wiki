@@ -108,7 +108,7 @@ Returns a success flag being true if the update was successful and false otherwi
 Deletes the image specified.  
 Returns a success flag being true if the deletion was successful and false otherwise.
 
-** parameters:**
+**parameters:**
 * identifier [String]: image identifier used by an existing image
 
 
