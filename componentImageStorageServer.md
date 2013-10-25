@@ -41,9 +41,9 @@ Returns a success flag being true if the creation was successful and false other
 * identifier [String]
 * image [InputStream]
 * metaData [String]
-* croppingInformation [CroppingInformation]: cropping values will, checked if valid concerning the image  
+* croppingInformation [ImageFrame]: cropping values will, checked if valid concerning the image  
 
-**CroppingInformation**
+**ImageFrame**
 * left [int]: distance to left border specifying where the image begins
 * top [int]: distance to upper border specifying where the image begins
 * width [int]: width of the new image frame
