@@ -43,7 +43,7 @@ Returns a success flag being true if the creation was successful and false other
 * metaData [String]
 * croppingInformation [CroppingInformation]: cropping values will, checked if valid concerning the image  
 
-** CroppingInformation**
+**CroppingInformation**
 * left [int]: distance to left border specifying where the image begins
 * top [int]: distance to upper border specifying where the image begins
 * width [int]: width of the new image frame
@@ -71,7 +71,7 @@ Returns the original file as it has been uploaded, before rotation and cropping 
 #### readImage
 Read the basis image - an compressed image in the maximum size available including rotation and cropping.  
 
-** parameters:**
+**parameters:**
 * identifier [String]
 
 #### readScaledImage
