@@ -42,12 +42,12 @@ The LikeButton API provides basic operations with the social graph to determine 
 
 | Method | Signature | Description |
 |--------|-----------|-------------|
-| log | `void log(String uuid1, String uuid2)` | where `uuid1` and `uuid2` are entity-ids|
-| like (write) | ` void like(String uuid1, String uuid2, ENUM VOTE)` | create new link between `uuid1` and `uuid2` in the social graph. `ENUM VOTE` features `VOTE.UP`, `VOTE.DOWN`, `VOTE.NONE`|
-| commons | `String getCommons(String uuid1, String uuid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
-| like (read) | `String getIn(String uuid, int timestamp)` | retrieves all incoming nodes to given entity (e.g. which entities likes me/are befriend with me). Only likes with a timestamp >= the given timestamp is returned. If timestamp==-1 all nodes liked since the last request is returned|
-|             | `String getOut(String uuid, int timestamp)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with). Only likes with a timestamp >= the given timestamp will be returned. If timestamp==-1 all nodes liked since the last request is returned |
-| likedLikes | `String getLikedLikes(String uuid, int timestamp)` | returns the concatenation of all getOut(friendUUID, timestamp) with friendUUID iterating through the list returned by getOut(uuid, 0)|
+| log | `void log(long muid, long muid)` | where `uuid1` and `uuid2` are entity-ids|
+| like (write) | ` void like(long muid1, long muid2, ENUM VOTE)` | create new link between `uuid1` and `uuid2` in the social graph. `ENUM VOTE` features `VOTE.UP`, `VOTE.DOWN`, `VOTE.NEUTRAL`|
+| commons | `String getCommons(long muid1, long muid2)` | retrieves all common entities (e.g. bands) between two given entities (e.g. users) |
+| like (read) | `String getIn(long muid, int timestamp)` | retrieves all incoming nodes to given entity (e.g. which entities likes me/are befriend with me). Only likes with a timestamp >= the given timestamp is returned. If timestamp==-1 all nodes liked since the last request is returned|
+|             | `String getOut(long muid, int timestamp)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with). Only likes with a timestamp >= the given timestamp will be returned. If timestamp==-1 all nodes liked since the last request is returned |
+| likedLikes | `String getLikedLikes(long muid, int timestamp)` | returns the concatenation of all getOut(friendUUID, timestamp) with friendUUID iterating through the list returned by getOut(uuid, 0)|
 
 ### Detailed description
 
@@ -55,12 +55,12 @@ All described entity identifiers (uuid) are [Metalcon Unique Identifiers](MUID) 
 
 #### log
 
-`void log(uuid1, uuid2)` where `uuid1` is the user-cookie ID (requested from the browser) and `uuid2` is the entity-cookie ID (also requested from the browser).
+`void log(muid1, muid2)` where `uuid1` is the user-cookie ID (requested from the browser) and `uuid2` is the entity-cookie ID (also requested from the browser).
 
 ##### Request
 
 ```
-HTTP/1.0 GET somedomain/commons/like?uuid1=&uuid2=
+HTTP/1.0 GET somedomain/commons/like?muid1=&muid2=
 Accept: text/plain;
 ```
 
@@ -69,21 +69,19 @@ Accept: text/plain;
 
 #### like (write)
 
-`void like(String uuid1, String uuid2, VOTE.UP or VOTE.DOWN)` and `void unlike(String uuid1, String uuid2)`
+`void like(long muid1, long muid2, VOTE.UP | VOTE.DOWN | VOTE.NEUTRAL)` and `void unlike(long muid1, long muid2)`
+
+**QUESTION: Shall `void like(long, long, VOTE.NEUTRAL) act like `void unlike(long, long)?**
+In this case the class like could handle _likes_ and _unlikes_
 
 Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invoked when like-button is pushed. Furthermore, the enumeration value `VOTE.UP` or `VOTE.DOWN` indicates, if a given entities will be upvoted or downvoted.
 
 ##### Request
 
 ```
-HTTP/1.0 GET somedomain/likes/getout?uuid1=&uuid2=&vote=
+HTTP/1.0 GET somedomain/likes/getout?muid1=&muid2=&vote=
 Accept: text/plain;
 ```
-
-**QUESTION**: **What will be the default behavior where voting is not applicable?**
-
-I added the enum value `VOTE.NONE`!
-This value will be used every time an up- or downvote is not applicable.
 
 **QUESTION**: **Shall the method return a boolean value to enable callbacks for frontend developers?**
 
@@ -91,14 +89,14 @@ Therefore, `unlike` will delete the edge between `uuid1` and `uuid2`. This reque
 
 #### like (read)
 
-`String getIn(String uuid)` or `String getOut(String uuid)`
+`String getIn(long muid)` or `String getOut(long muid)`
 
 Retrieves all incoming/outgoing edges
 
 ##### Request
 
 ```
-HTTP/1.0 GET somedomain/commons/getout?uuid=
+HTTP/1.0 GET somedomain/commons/getout?muid=
 Accept: text/x-json;
 ```
 
@@ -107,8 +105,8 @@ Accept: text/x-json;
 * **getIn** all incomming edges to given entity as a JSON array named with **edges**:
 ```
 {
-"uuid": 213,
-"edges": [ uuid1 uuid2 uuid3 ]
+"muid": 213,
+"edges": [ muid1 muid2 muid3 ]
 }
 ```
 
@@ -124,19 +122,19 @@ Accept: text/x-json;
 * **getOut** all outgoing edges to given entity as a JSON array named with **edges**;
 ```
 {
-"uuid": 213,
-"edges": [ uuid1 uuid2 uuid3 ]
+"muid": 213,
+"edges": [ muid1 muid2 muid3 ]
 }
 ```
 
 #### commons
 
-`String getCommons(String uuid1, String uuid2)`
+`String getCommons(long muid1, long muid2)`
 
 #### Request
 
 ```
-HTTP/1.0 GET somedomain/commons/getcommons?uuid1=&uuid2=
+HTTP/1.0 GET somedomain/commons/getcommons?muid1=&muid2=
 Accept: text/x-json;
 ```
 
@@ -145,20 +143,20 @@ Accept: text/x-json;
 Retrieves all common entities (e.g. bands, friends, ...) between two given entities as a JSON array named with **commons**:
 ```
 {
-"uuid-from": 213,
-"uuid-to": 42
-"commons": [ uuid1 uuid2 uuid3 ]
+"muid-from": 213,
+"muid-to": 42
+"commons": [ muid1 muid2 muid3 ]
 }
 ```
 
 #### LikedLikes (aka likes of friends/entities)
 
-`String getLikedLikes(String uuid, int timestamp)`
+`String getLikedLikes(long muid, int timestamp)`
 
 #### Request
 
 ```
-HTTP/1.0 GET somedomain/likes/likedlikes?uuid=
+HTTP/1.0 GET somedomain/likes/likedlikes?muid=
 Accept: text/x-json;
 ```
 
@@ -167,8 +165,8 @@ Accept: text/x-json;
 Retrieves all ids to likes from entities (e.g. bands, friends, ...) from your ego-network as a JSON array named with **likes**:
 ```
 {
-"uuid": 213,
-"likes": [ uuid1 uuid2 uuid3 ]
+"muid": 213,
+"likes": [ muid1 muid2 muid3 ]
 }
 ```
 
@@ -176,48 +174,7 @@ Retrieves all ids to likes from entities (e.g. bands, friends, ...) from your eg
 
 ### Graph
 
-**The information in this section are currently for benchmarking purposes only. Further specification is still pending**
-
-Benchmarking graph is stored as plain csv file (directed)
-
-```
-1,2
-1,3
-1,5
-2,1
-2,5
-2,4
-3,1
-3,5
-4,2
-4,5
-5,1
-5,2
-5,4
-```
-#### Graph data model in lucene
-
-Each document will store a StringField which refers to the node `uuid`. All additional fields in this document (here entitled with entity1, entity2 and so on) are the nodes in the graph which are linked directly to the node `uuid`
-
-| Document |
-|----------|
-| `uuid` |
-| entity1 |
-| entity2 |
-| entity3 |
-| ... |
-
-#### Persistent data model for MongoDB
-
-After the query of lucene computed all common entities between `uuidfrom` and `uuidto` they will be stored with MongoDB to ensure(?) fast lookup-times.
-
-| Document |
-|----------|
-| uuidfrom:uuidto |
-|entity1|
-|entity2|
-|entity3|
-|...|
+**Jonas: Please provide some information about the graph datamodel**
 
 ## Statistics
 
