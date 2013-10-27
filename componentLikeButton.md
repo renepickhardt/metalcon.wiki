@@ -1,3 +1,7 @@
+## Responsible Developer
+* Patrik Schmidt
+* Jonas Kunze
+
 ## Introduction
 
 The Like-Button can be embedded by other websites. Nearly all Entities (which implement the [interface likeable](Datascheme#interfaces)) within Metalcon also have a Like-Button. Once a user clicks a like button the system will share this information with his social environment and subscribe the user to information provided by this entity.
@@ -49,6 +53,19 @@ The LikeButton API provides basic operations with the social graph to determine 
 |             | `String getOut(long muid, int timestamp)` | retrieves all outgoing nodes from given entity (e.g. which entities do I like, am I befriend with). Only likes with a timestamp >= the given timestamp will be returned. If timestamp==-1 all nodes liked since the last request is returned |
 | likedLikes | `String getLikedLikes(long muid, int timestamp)` | returns the concatenation of all getOut(friendUUID, timestamp) with friendUUID iterating through the list returned by getOut(uuid, 0)|
 
+### Errors
+
+The following error messages will be returned (as JSON objects) in case that an request is malformed or provide invalid arguments:
+
+| Shortcode | Error | Description |
+| --- | --- | --- |
+| malMUID | `{ Error: muid identifier is malformed }` | MUID is malformed (wrong syntax, not the required length) and/or not known by the MUID service. |
+| missingMUID | `{ Error: muid identifier is not given }` | MUID is missing. |
+| malVote | `{ Error: vote is malformed }` | vote argument is malformed and can not be interpret. |
+| missingVote | `{ Error: vote is not given }` | vote argument is missing. |
+| malTimestamp | `{ Error: timestamp is malformed }` | timestamp argument is malformed and can not be interpret. |
+| missingTimestamp | `{ Error: timestamp is not given }` | timestamp argument is missing |
+
 ### Detailed description
 
 All described entity identifiers (uuid) are [Metalcon Unique Identifiers](MUID) (MUID).
@@ -71,7 +88,7 @@ Accept: text/plain;
 
 `void like(long muid1, long muid2, VOTE.UP | VOTE.DOWN | VOTE.NEUTRAL)` and `void unlike(long muid1, long muid2)`
 
-**QUESTION: Shall `void like(long, long, VOTE.NEUTRAL) act like `void unlike(long, long)?**
+**QUESTION: Shall `void like(long, long, VOTE.NEUTRAL)` act like `void unlike(long, long)?`**
 In this case the class like could handle _likes_ and _unlikes_
 
 Creates a new edge to the social graph between `uuid1` and `uuid2`. Will be invoked when like-button is pushed. Furthermore, the enumeration value `VOTE.UP` or `VOTE.DOWN` indicates, if a given entities will be upvoted or downvoted.
@@ -269,5 +286,3 @@ metal1.info: 20.000 pages
 
 ## Technologies
 
-## Responsible Developer
-* Patrik
