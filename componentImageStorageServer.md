@@ -98,7 +98,7 @@ The JSON passed will be appended to the stored meta data, previous values will b
 Returns a success flag being true if the update was successful and false otherwise.
 
 **parameters:**
-* identifier [String]: image identifier used by an existing image
+* imageIdentifier [String]: image identifier used by an existing image
 * metaData [String]: JSON String containing the meta data that shall be appended, checked if valid JSON only
 
 ### Methods to delete an image
@@ -108,7 +108,7 @@ Deletes the image specified.
 Returns a success flag being true if the deletion was successful and false otherwise.
 
 **parameters:**
-* identifier [String]: image identifier used by an existing image
+* imageIdentifier [String]: image identifier used by an existing image
 
 
 
