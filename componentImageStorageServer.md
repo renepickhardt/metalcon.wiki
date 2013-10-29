@@ -27,7 +27,7 @@ You can rotate the image according to its EXIF data optionally.
 Returns a success flag being true if the creation was successful and false otherwise.
 
 **parameters:**
-* identifier [String]: unused image identifier for the new image
+* imageIdentifier [String]: unused image identifier for the new image
 * image [InputStream]: input stream of the binary image, supporting all JMagick-supported formats installed (available for Ubuntu at least: GIF, JPEG, PNG, TIFF)
 * metaData [String]: JSON String containing optional meta data, checked if valid JSON only
 * autoRotate [boolean]: enables the optional auto rotation according to the EXIF information
@@ -38,7 +38,7 @@ To specify this frame you need to pass cropping information.
 Returns a success flag being true if the creation was successful and false otherwise.  
 
 **parameters:**
-* identifier [String]
+* imageIdentifier [String]
 * image [InputStream]
 * metaData [String]
 * croppingInformation [ImageFrame]: cropping values will, checked if valid concerning the image  
@@ -55,7 +55,7 @@ This URL has to be passed instead of an input stream.
 Returns a success flag being true if the creation was successful and false otherwise.
 
 **parameters:**
-* identifier [String]
+* imageIdentifier [String]
 * imageUrl [String]: URL to the image that will be downloaded and stored, supporting all JMagick-supported formats installed
 * metaData [String]
 
@@ -66,29 +66,28 @@ Method to read the original image uploaded once.
 Returns the original file as it has been uploaded, before rotation and cropping has been appended.  
 
 **parameters:**
-* identifier [String]: image identifier used by an existing image
+* imageIdentifier [String]: image identifier used by an existing image
 
 #### readImage
-Read the basis image - an compressed image in the maximum size available including rotation and cropping.  
+Read the basis image - compressed image including rotation and cropping.  
 
 **parameters:**
-* identifier [String]
+* imageIdentifier [String]
 
 #### readScaledImage
 Read a scaled version of the basis image.  
 Returns an compressed image having the size specified or the basis image if the size requested was larger than the basis image.
 
 **parameters:**
-* identifier [String]
+* imageIdentifier [String]
 * width [int]: width of the new image frame
 * height [int]: height of the new image frame
 * scalingType [ScalingType]: specifies the way the image scaling should happen
 
 #### ScalingType
 * FIT: downscale image until it fits in the frame
-* WIDTH: downscale image until the width matches the frame width
-* HEIGHT: downscale image until the height matches frame height
-* FILL: scale the image so it fits the frame - **may change aspect ratio**
+* WIDTH: downscale image until its width matches the frame width
+* HEIGHT: downscale image until its height matches frame height
 
 ### Methods to update an image
 **Note:** You can not update an image itself but you can update the meta data stored.
