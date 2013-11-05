@@ -1,16 +1,7 @@
 Profile Page: https://github.com/CSchowalter
 
-## Current objectives
-* become versed in developing test-driven
-* finish the imageServer
-    * autorotation
-* finish the AutoSuggest-Server
-    * Create must be able to add new indices
-    * finish specifications
-    * write tests
-        * verify observance of protocol specifications
-    * refactor code
-        * e.g. replace hard-code with constants
+## Current tasks
+* implementing views in HTML
 
 ## Achievements
 * understood data flow of AutoSuggestServer (especially create part)
@@ -18,10 +9,10 @@ Profile Page: https://github.com/CSchowalter
     * credits to Sebastian!
 
 ## Looking forward to
-**soon:**
 
-* specify and implement componentMusicServer
-
-**later:**
-
-* maybe(!) work on componentMessaging
+* improve the AutoSuggest-Server
+    * finish specifications
+    * write tests
+        * verify observance of protocol specifications
+    * refactor code
+        * e.g. replace hard-code with constants
