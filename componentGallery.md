@@ -4,15 +4,11 @@ This view displays all images the gallery contains having the same height fittin
 ## Middleware requests
 1. readGalleryData(galleryIdentifier, height): gallery meta data including meta data for all preview images
 
+
     {
         "gallery": {
             "name": "",
             "timestamp": "",
-            "user": {
-                "name": "",
-                "url": "",
-                "imageUrl": ""
-            },
             "size": ""
         },
         "images": [
@@ -22,7 +18,7 @@ This view displays all images the gallery contains having the same height fittin
                 "width": "",
                 "imageUrl": "",
                 "numComments": "",
-                "user": {
+                "uploader": {
                     "name": "",
                     "url": "",
                     "imageUrl": ""
@@ -46,7 +42,7 @@ This view displays a single image having one of a couple of defined sizes matchi
             "identifier": "",
             "title": "",
             "description": "",
-            "user": {
+            "uploader": {
                 "name": "",
                 "url": "",
                 "imageUrl": ""
