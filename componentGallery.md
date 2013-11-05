@@ -2,8 +2,7 @@
 This view displays all images the gallery contains having the same height fitting the window width.
 
 ## Middleware requests
-1. readGalleryData(galleryIdentifier, height): gallery meta data including meta data for all preview images
-
+readGalleryData(galleryIdentifier, height): gallery meta data including meta data for all preview images
 
     {
         "gallery": {
