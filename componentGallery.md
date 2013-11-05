@@ -30,9 +30,8 @@ This view displays all images the gallery contains having the same height fittin
 ## Preview image meta data
 
     {
-        "image": {
+        "preview": {
             "title": "",
-            "description": "",
             "numComments": "",
             "url": "",
             "user": {
