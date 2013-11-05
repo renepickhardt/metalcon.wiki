@@ -6,7 +6,7 @@ At first you have to set a master password for Maven if not set yet.
 
 This returns a String such as `{123...}`.
 
-Add this to your Maven settings file `.m2/settings.xml`
+Add this to your Maven security settings file `.m2/settings-security.xml`
 
     <settingsSecurity>
         <master>**{123...}**</master>
@@ -17,7 +17,7 @@ Now you need to encrypt the password for the SSH account of the Metalcon server 
 
 This returns again a String such as `{456...}`.
 
-Finally you need to add the Metalcon server to your Maven settings file:
+Finally you need to add the Metalcon server to your Maven settings file `.m2/settings.xml`:
 
     ...
     <servers>
