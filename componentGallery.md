@@ -53,6 +53,7 @@ This view displays a single image having one of a couple of defined sizes matchi
             },
             "timestamp": "",
             "author": "",
+            "licence": "",
             "size": {
                 "width": "",
                 "height": ""
