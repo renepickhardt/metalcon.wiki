@@ -46,15 +46,7 @@
 ### Future work
 * [[componentDataStorage]]
 
-## Marcel
-### working on
-* [[Marcel]]
-* Creating [[views]]
-* Gathering feedback and wishes from the metalcon community
-* Holding contact to the community
-* Editing the development-team profile photos in Adobe Photoshop
-
-### Future work
+## [[Marcel]]
 
 ## Patrik
 ### working on
