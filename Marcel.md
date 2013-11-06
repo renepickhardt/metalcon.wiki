@@ -14,7 +14,7 @@
 ### Currently working on
 * Holding contact to the community
 * Editing the development-team profile photos in Adobe Photoshop
-* creating [[Tmplates]] for all website's components (e.g. views) in html
+* creating [[Templates]] for all website's components (e.g. views) in html
   * Refreshing html and css skills
      * http://www.codecademy.com/tracks/web
 
