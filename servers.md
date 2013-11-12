@@ -1,5 +1,5 @@
 ## Server:
-* [[metalcon2.physik.uni-mainz.de]]
+* [metalcon2.physik.uni-mainz.de](http://metalcon2.physik.uni-mainz.de)
   * SSH-User: `metalcon`
   * MySQL-User: `metalcon`
 
