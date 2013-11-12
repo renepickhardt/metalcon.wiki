@@ -1,4 +1,13 @@
-## Server #1
-* Running Services:
-  * MySQL (Metalcon 1.0 database)
-* IP-Address: 141.26.71.189
+## Server:
+* metalcon2.physik.uni-mainz.de
+  * SSH-User: metalcon
+  * MySQL-User: metalcon
+
+## How to access
+SSH
+
+    ssh user@host
+
+MySQL
+
+    mysql -u user -p
