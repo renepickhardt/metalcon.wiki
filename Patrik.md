@@ -2,14 +2,18 @@
 
 + do some Tomcat/Maven Quickstart
    + heavily based on TDD
-+ define API requests for HaveInCommons service
-   + later for likebutton in general (if neccessary)
-+ defining/finalizing [LikeButtonAPI](componentLikeButton#api)
-   + clearify `unlike` function
++ finishing testsuites
++ merge Utils and make use of MUID service
++ implement API calls for `NormalizedLikeRetrieval`
 
 ## DONE
 
 + Review implementation of lucene indexing of common preferences (like-button)
++ define API requests for HaveInCommons service 
+   + later for likebutton in general (if neccessary)
+   + see `NormalizedLikeRetrieval`
++ defining/finalizing [LikeButtonAPI](componentLikeButton#api)
+   + clearify `unlike` function
 
 ## current objectives
 + define likebutton protocol
