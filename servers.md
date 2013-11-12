@@ -1,7 +1,7 @@
 ## Server:
-* metalcon2.physik.uni-mainz.de
-  * SSH-User: metalcon
-  * MySQL-User: metalcon
+* `metalcon2.physik.uni-mainz.de`
+  * SSH-User: `metalcon`
+  * MySQL-User: `metalcon`
 
 ## How to access
 SSH
