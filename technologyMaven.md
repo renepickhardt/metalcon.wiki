@@ -35,7 +35,6 @@ Projects that shall be deployed to the Metalcon repository need to add the distr
 
     ...
     <distributionManagement>  
-        <downloadUrl>https://metalcon2.physik.uni-mainz.de</downloadUrl>  
         <repository>    
             <uniqueVersion>false</uniqueVersion>    
             <id>metalcon-repo</id>   
