@@ -35,12 +35,12 @@ Projects that shall be deployed to the Metalcon repository need to add the distr
 
     ...
     <distributionManagement>  
-        <downloadUrl>https://<**server IP address**></downloadUrl>  
+        <downloadUrl>https://metalcon2.physik.uni-mainz.de</downloadUrl>  
         <repository>    
             <uniqueVersion>false</uniqueVersion>    
             <id>metalcon-repo</id>   
             <name>Metalcon Repository</name>    
-            <url>scp://<**server IP address**>/metalcon-mvn/</url>    
+            <url>scp://metalcon2.physik.uni-mainz.de/metalcon-mvn/</url>    
             <layout>default</layout>  
         </repository>
     </distributionManagement>
