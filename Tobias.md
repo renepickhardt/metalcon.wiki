@@ -25,7 +25,8 @@ What elements are important to consider from the gallery?
  
   * Shows a approach to album view
     * http://youhack.me/2011/07/15/google-plus-photo-stack-animation-using-jquery-and-css3/
-  
+Different approach to the image gallery:
+http://miromannino.com/projects/justified-gallery/
 
 
 ### Future Work
