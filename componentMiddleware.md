@@ -34,3 +34,23 @@ You can also start the middleware in a separate jetty instance using:
     mvn jetty:run
 
 The middleware is now accessible under [[http://localhost:8000/]].
+
+Jetty automatically detects changes in the java code and reloads recompiled java classes (current autodetect cycle is every 5 seconds). Jetty also instantly has all changed template code available. So for developing you will most likely only use jetty instead of tomcat. Sometimes autodetecting doesn't work correctly, if you are getting weird results kill jetty with `Ctrl-C` and restart.
+
+## Templates / Views
+
+The middleware views are written in [FreeMarker](http://freemarker.org/) templates.
+
+Documentation is available in the [FreeMarker Manual](http://freemarker.org/docs/index.html). If you only want to program views you need to read the [Template Authors Guide](http://freemarker.org/docs/dgui.html). If you want to develop middleware logic you should probably read the whole thing.
+
+## Middleware logic / Controller
+
+The middleware is written in java with [Spring](http://spring.io/).
+
+* [Spring Documentation](http://docs.spring.io/spring/docs/3.2.5.RELEASE/spring-framework-reference/html/)
+* [Spring API](http://docs.spring.io/spring/docs/3.2.5.RELEASE/javadoc-api/)
+
+We are using [ØMQ](http://zeromq.org/) to talk to our backend components.
+
+* [ØMQ Documentation](http://zguide.zeromq.org/page:all)
+* [ØMQ API](http://api.zeromq.org/3-2:_start)
