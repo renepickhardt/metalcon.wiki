@@ -2,6 +2,7 @@
 
 ## Views WIP
 
+Preview
 + Bands --> Christian
 + Events
 + Photos
@@ -14,6 +15,8 @@ View XY assigned to Person
 
 
 ## Views TODO
+
++ Band Page --> Patrik
 
 ## View Domains
 Domains here is specified as "section" not as URL
