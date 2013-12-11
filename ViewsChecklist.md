@@ -2,6 +2,14 @@
 
 ## Views WIP
 
++ Bands --> Christian
++ Events
++ Photos
++ Records
++ Reviews
++ Tracks
++ Users
++ Venues
 View XY assigned to Person
 
 
