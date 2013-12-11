@@ -4,6 +4,7 @@
   * `+` Easy system to keep URLs valid for entities that changed names. (Would also be possible to create redirect list).
   * `+` Typos still locate correct URL (but how high is the chance that you type a MUID URL by hand, and mistype the name part but not the MUID?).
   * `-` Makes slander possible, e.g. `/music/Fascist-Band-6A528729A275B50B0DB3` would also redirect to ensiferum.
+* Do specific but lengthy URLs redirect to shorter ones if available? For example, does `/music/Ensiferum-6A528729A275B50B0DB3` redirect to `/music/Ensiferum` because both reference the same entity? Or do both URLs just return the same content? Is it a permanent redirect (HTTP 301) or a temporary (HTTP 302)?
 
 ## Concepts
 
