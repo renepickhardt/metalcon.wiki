@@ -5,6 +5,11 @@
   * `+` Typos still locate correct URL (but how high is the chance that you type a MUID URL by hand, and mistype the name part but not the MUID?).
   * `-` Makes slander possible, e.g. `/music/Fascist-Band-6A528729A275B50B0DB3` would also redirect to ensiferum.
 * Do specific but lengthy URLs redirect to shorter ones if available? For example, does `/music/Ensiferum-6A528729A275B50B0DB3` redirect to `/music/Ensiferum` because both reference the same entity? Or do both URLs just return the same content? Is it a permanent redirect (HTTP 301) or a temporary (HTTP 302)?
+  * `+` At all times there is only one URL for each entity.
+  * `-` May be confusing to users since other URLs are still accesible.
+* Does each tab really have its own URL mapping? Or does one tab always get the default mapping and has no explicit mapping? For example, does `/music/Ensiferum` show the info tab and there is no separate `/music/Ensiferum/info` URL. What tab is the default tab?
+  * `+` Default tab mapping may feel more natural than having two separate URLs for the same tab.
+  * `-` If we would decide for entity-specific default tabs, if would be inconsistent.
 
 ## Concepts
 
@@ -18,31 +23,35 @@
 
 * Links on the web site will always link to the shortest unique URL available for an entity.
 
+* All URLs from old Metalcon will redirect (with `HTTP 301 moved permanently`) to the new URL mapping. For example, `http://metalcon.de/mafia-ep-_von_fleshgod-apocalypse` will redirect to `http://metalcon.de/music/Fleshgod-Apocalypse/Mafia-EP`.
+
 ## Entities
 
-### User
+Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ensiferum` means `http://metalcon.de/music/Ensiferum`.
+
+### [User](https://github.com/renepickhardt/metalcon/wiki/ViewUserPage)
 
 * `/user/<FirstName>-<LastName` (e.g. `/user/Lukas-Schmelzeisen`)
 
-### Band
+### [Band](https://github.com/renepickhardt/metalcon/wiki/Viewbandpage)
 
 * `/music/<BandName>` (e.g. `/music/Ensiferum`)
 
-### Record
+### [Record](https://github.com/renepickhardt/metalcon/wiki/Viewrecordpage)
 
 * `/music/<BandMapping>/<RecordName>` (e.g. `/music/Ensiferum/Victory-Songs`)
 
 * `/music/<BandMapping>/<RecordReleaseYear>-<RecordName>` (e.g. `/music/Ensiferum/2007-Victory-Songs`)
 
-### Tracks
+### [Track](https://github.com/renepickhardt/metalcon/wiki/viewTrackPage)
 
 * `/music/<BandMapping>/<RecordMapping>/<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/One-More-Magic-Potion`)
 
-### City
+### [City](https://github.com/renepickhardt/metalcon/wiki/Viewcitypage)
 
 * `/city/<CityName>` (e.g. `/city/Koblenz`)
 
-### Venue
+### [Venue](https://github.com/renepickhardt/metalcon/wiki/Viewvenuepage)
 
 * `/venue/<VenueName>` (e.g. `/venue/Druckluftkammer`)
 
@@ -50,7 +59,7 @@
 
   Additional mapping for name clashes.
 
-### Event
+### [Event](https://github.com/renepickhardt/metalcon/wiki/Vieweventpage)
 
 * `/event/<EventName>` (e.g. `/event/Wacken`)
 
@@ -58,15 +67,15 @@
 
   In case there already exists a date for an event, this mapping is additonally available to avoid name clashes.
 
-### Genre
+### [Genre](https://github.com/renepickhardt/metalcon/wiki/ViewGenrePage)
 
 * `/genre/<GenreName` (e.g. `/genre/Black-Metal`)
 
-### Instrument
+### [Instrument](https://github.com/renepickhardt/metalcon/wiki/viewInstrumentPage)
 
 * `/instrument/<InstrumentName>` (e.g. `/instrument/Guitar`)
 
-### Tour
+### [Tour](https://github.com/renepickhardt/metalcon/wiki/viewTourPage)
 
 * `/tour/<TourName>` (e.g. `/tour/Heidenfest`)
 
@@ -85,11 +94,59 @@
   * `/music/<BandName>/_/<TrackName>`
   * `/music/_/_/<TrackName>`
 
-## Tabs
+## [Tabs](https://github.com/renepickhardt/metalcon/wiki/viewTabs)
 
-Tab URL mappings are appended to Entity url mappings. e.g. `/music/Ensiferum/Newsfeed`.
+Tab URL mappings are appended to Entity URLs. So `/news` for band Ensiferum would result in URL `http://metalcon.de/music/Ensiferum/news`.
 
-Todo.
+### [Empty Tab](https://github.com/renepickhardt/metalcon/wiki/viewEmptyTab)
+
+* `/`
+
+* If no tab is specified for the user, this URL *mirrors* the default tab. No default tab is yet decided, default tab could be entity specific.
+
+### [Info Tab](https://github.com/renepickhardt/metalcon/wiki/viewInfoTab)
+
+* `/info`
+
+### [Newsfeed Tab](https://github.com/renepickhardt/metalcon/wiki/viewNewsfeedTab)
+
+* `/news`
+
+### [Bands Tab](https://github.com/renepickhardt/metalcon/wiki/viewBandsTab)
+
+* `/bands`
+
+### [Records Tab](https://github.com/renepickhardt/metalcon/wiki/viewRecordsTab)
+
+* `/records`
+
+### [Tracks Tab](https://github.com/renepickhardt/metalcon/wiki/viewTracksTab)
+
+* `/tracks`
+
+### [Reviews Tab](https://github.com/renepickhardt/metalcon/wiki/viewReviewsTab)
+
+* `/reviews`
+
+### [Venues Tab](https://github.com/renepickhardt/metalcon/wiki/viewVenuesTab)
+
+* `/venues`
+
+### [Events Tab](https://github.com/renepickhardt/metalcon/wiki/viewEventsTab)
+
+* `/events`
+
+### [Users Tab](https://github.com/renepickhardt/metalcon/wiki/viewUsersTab)
+
+* `/users`
+
+### [Photos Tab](https://github.com/renepickhardt/metalcon/wiki/viewPhotosTab)
+
+* `/photos`
+
+### [Recommendations Tab](https://github.com/renepickhardt/metalcon/wiki/viewRecommendationsTab)
+
+* `/recommendations`
 
 ## Navigation
 
