@@ -1,6 +1,6 @@
 | /                     | User | Band | Record | Track | Venue | Event | City | Genre | Instrument |
 | :-------------------: | :--: | :--: | :----: | :---: | :---: | :---: | :--: | :---: | :--------: |
-| Info                                                         | X | X | X | X | X | X | X | X | X |
+| [About](viewAboutTab)                                        | X | X | X | X | X | X | X | X | X |
 | [Newsfeed](viewNewsfeedTab)                                  | X | X | X | X | X | X | X | X | X |
 | [Bands](viewBandsTab) / [Running Order](viewRunningOrderTab) | X |   |   |   |   | X |   | X |   |
 | [Records](viewRecordsTab)                                    | X | X |   |   |   |   |   | X |   |
