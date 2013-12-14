@@ -7,7 +7,7 @@
 * Do specific but lengthy URLs redirect to shorter ones if available? For example, does `/music/Ensiferum-6A528729A275B50B0DB3` redirect to `/music/Ensiferum` because both reference the same entity? Or do both URLs just return the same content? Is it a permanent redirect (HTTP 301) or a temporary (HTTP 302)?
   * `+` At all times there is only one URL for each entity.
   * `-` May be confusing to users since other URLs are still accesible.
-* Does each tab really have its own URL mapping? Or does one tab always get the default mapping and has no explicit mapping? For example, does `/music/Ensiferum` show the info tab and there is no separate `/music/Ensiferum/info` URL. What tab is the default tab?
+* Does each tab really have its own URL mapping? Or does one tab always get the default mapping and has no explicit mapping? For example, does `/music/Ensiferum` show the about tab and there is no separate `/music/Ensiferum/about` URL. What tab is the default tab?
   * `+` Default tab mapping may feel more natural than having two separate URLs for the same tab.
   * `-` If we would decide for entity-specific default tabs, if would be inconsistent.
 
@@ -104,9 +104,9 @@ Tab URL mappings are appended to Entity URLs. So `/news` for band Ensiferum woul
 
 * If no tab is specified for the user, this URL *mirrors* the default tab. No default tab is yet decided, default tab could be entity specific.
 
-### [Info Tab](https://github.com/renepickhardt/metalcon/wiki/viewInfoTab)
+### [About Tab](https://github.com/renepickhardt/metalcon/wiki/viewAboutTab)
 
-* `/info`
+* `/about`
 
 ### [Newsfeed Tab](https://github.com/renepickhardt/metalcon/wiki/viewNewsfeedTab)
 
