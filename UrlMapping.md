@@ -10,6 +10,7 @@
 * Does each tab really have its own URL mapping? Or does one tab always get the default mapping and has no explicit mapping? For example, does `/music/Ensiferum` show the about tab and there is no separate `/music/Ensiferum/about` URL. What tab is the default tab?
   * `+` Default tab mapping may feel more natural than having two separate URLs for the same tab.
   * `-` If we would decide for entity-specific default tabs, if would be inconsistent.
+* When URL `/music/Ensiferum/Victory-Songs` is registered, is the same entity also available under `/music/_/Victory-Songs`? Same question for tracks.
 
 ## Concepts
 
