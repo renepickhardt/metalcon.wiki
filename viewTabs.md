@@ -2,7 +2,7 @@
 | :-------------------: | :--: | :--: | :----: | :---: | :---: | :---: | :--: | :---: | :--------: |
 | [About](viewAboutTab)                                        | X | X | X | X | X | X | X | X | X |
 | [Newsfeed](viewNewsfeedTab)                                  | X | X | X | X | X | X | X | X | X |
-| [Bands](viewBandsTab) / [Running Order](viewRunningOrderTab) | X |   |   |   |   | X |   | X |   |
+| [Bands](viewBandsTab) / [Running Order](viewRunningOrderTab) | X |   |   |   |   | X | X | X |   |
 | [Records](viewRecordsTab)                                    | X | X |   |   |   |   |   | X |   |
 | [Tracks](viewTracksTab)                                      | X | X | X |   |   |   |   | X |   |
 | [Reviews](viewReviewsTab)                                    | X |   | X |   |   |   |   | X |   |
