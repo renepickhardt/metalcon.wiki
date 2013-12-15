@@ -45,7 +45,11 @@ Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ens
 
 ### [Track](https://github.com/renepickhardt/metalcon/wiki/viewTrackPage)
 
-* `/music/<BandMapping>/<RecordMapping>/<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/One-More-Magic-Potion`)
+* `/music/<BandMapping>/<RecordMapping>/<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/Ahti`)
+
+* `/music/<BandMapping>/<RecordMapping>/<TrackNumber>-<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/04-Ahti`)
+
+  `TrackNumber` is formatted to be atleast two digits wide, e.g. `4` becomes `04`, but `123` remains unchanged.
 
 ### [City](https://github.com/renepickhardt/metalcon/wiki/Viewcitypage)
 
