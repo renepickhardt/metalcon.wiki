@@ -16,7 +16,11 @@ View XY assigned to Person
 
 ## Views TODO
 
-+ Band Page --> Patrik
+### Band Page
+
+| Name | Identifier | Description |
+| --- | --- | --- |
+| Pagetitle | `band.name` and `page.title` | `band.name` is a reference to the actual band name. `page.title` is something like _Metalcon_ or anyother generic website brand name. | 
 
 ## View Domains
 Domains here is specified as "section" not as URL
