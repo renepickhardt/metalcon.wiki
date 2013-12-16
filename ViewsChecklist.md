@@ -18,9 +18,18 @@ View XY assigned to Person
 
 ### Band Page
 
+**Filterbox**
 | Name | Identifier | Description |
 | --- | --- | --- |
-| Pagetitle | `band.name` and `page.title` | `band.name` is a reference to the actual band name. `page.title` is something like _Metalcon_ or anyother generic website brand name. | 
+| filter criteria | `filter[i]` and `filter[i].name` | `filter` provides an array with filter criteria and their designated names. **Q: Is it useful to encode the filter state?** | 
+
+
+
+| Name | Identifier | Description |
+| --- | --- | --- |
+| Pagetitle | `band.name` and `site.title` | `band.name` is a reference to the actual band name. `site.title` is something like _Metalcon_ or anyother generic website brand name. |
+| Band information | `band.city` | `band.city` is set if the band profile provide such information. 
+The link follows to the _city-guide_ | 
 
 ## View Domains
 Domains here is specified as "section" not as URL
