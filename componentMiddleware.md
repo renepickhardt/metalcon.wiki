@@ -44,6 +44,8 @@ The middleware views are written in [FreeMarker](http://freemarker.org/) templat
 
 Documentation is available in the [FreeMarker Manual](http://freemarker.org/docs/index.html). If you only want to program views you need to read the [Template Authors Guide](http://freemarker.org/docs/dgui.html). If you want to develop middleware logic you should probably read the whole thing.
 
+There exists a FreeMarker Eclipse plugin to get syntax highlighting in Eclipse, see [FreeMarker plugins](http://freemarker.org/editors.html).
+
 ## Middleware logic / Controller
 
 The middleware is written in java with [Spring](http://spring.io/).
