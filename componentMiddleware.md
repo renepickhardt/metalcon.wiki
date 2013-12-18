@@ -7,6 +7,7 @@ Open your `tomcat-users.xml` (on my system it lives under `/etc/tomcat/tomcat-us
     <role rolename="manager-script"/>
     <user username="tomcat" password="tomcat" roles="manager-script"/>
 
+This user **must not** have the role `manager-gui` as well.
 Open your maven settings file `settings.xml` (on my system it lives under `~/.m2/settings.xml`. Under the `<servers>` tag define the following:
 
     <server>
