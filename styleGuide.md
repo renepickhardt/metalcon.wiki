@@ -2,40 +2,51 @@
 
 We use auto formatting of Eclipse's save actions as this is the most comfortable way to avoid any merge conflicts due to formatting.
 
-The formatting settings are not final yet but here is what I suggest to change - using the default additional actions as basis:
+### Formatter settings
 
+Download our [eclipse coding style](metalcon_eclipse_style.xml).
+
+In Eclipse do the following: `Right-click metalcon project -> Properties -> Java Code Style -> Formatter`. *Enable project specific settings*, then click *Import* and select the downloaded file. Make sure you have the new profile selected.
+
+### Save action settings
+
+In Eclipse do the following: `Right-click metalcon project -> Properties -> Java Editor -> Save Actions`. *Enable project specific settings* and configure so you have these settings:
+
+* Format source code: Yes
+  * Format all lines
 * Organize imports: Yes
 * Additional actions: Yes
+  * Remove 'this' qualifier fo rnon static field accesses
+  * Remove 'this' qualifer for non static method accesses
+  * Remove unnecessary blocks
+  * Remove unused imports
+  * Add missing '@Override' annotations
+  * Add missing '@Override' annotations to implementations of interface methods
+  * Add missing '@Deprecated' annotations
+  * Remove trailing white space on all lines
+  * Correct indentation
 
-#### Additional actions
-* Code Style
-  * Control statements
-     * Use blocks in if/while/for/do statements: Always
-     * convert for loops to enhanced: Yes
-  * Expressions
-     * Use parentheses in expressions: Always
-  * Variable declarations
-     * Use modifier 'final' where possible: No
-* Member Accesses
-  * Non static accesses: both Always
-* Unnecessary Code
-  * Unused Code
-     * Removed unused imports: Yes
+## Documentation
 
-## naming
+Atleast all public methods should be documented (this isn't the case yet, but we are getting there).
+
+Write full english sentences. Start a sentence with a Capital and end it with a dot.
+
+## Naming
 
 Names/identifies/files are written in lowerCamelCase. This means the first letter is lowercase, and every letter that starts a new word is upper case. There are no spaces or hypens seperating words. For exmample: "Requirements Band" become `requirementBand`. All the following names are wrong: `RequirementsBand`, `requirementsband`, `requirements band`, `requirements_band`, `requirement-bands`.
 
 Abbreviations are treated normal words. Meaning `myHtmlParser` is right, wrong would be: `myHTMLParser`.
 
 ## Class names, Interfaces and Inheritance
+
 Classes always start with a capital letter. Subclasses always take the name of their superclass as suffix. Eg:
 * Baseclass: `class Band {};`
 * Subclass: `class MetalBand extending Band {};`
 * Subclass: `class HeavyMetalBand extending MetalBand {};`
-* Interfaces: Usually end on `able`
+* Interfaces: Usually end on `able` or `ing`.
 
-## newline at eof
+## Newline at EOF
 
 Every file that contains text (`.txt`, `.md`, XML, ...) should end with a newline at the end of file.
 
