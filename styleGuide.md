@@ -1,3 +1,27 @@
+## Code formatting
+
+We use auto formatting of Eclipse's save actions as this is the most comfortable way to avoid any merge conflicts due to formatting.
+
+The formatting settings are not final yet but here is what I suggest to change - using the default additional actions as basis:
+
+* Organize imports: Yes
+* Additional actions: Yes
+
+#### Additional actions
+* Code Style
+  * Control statements
+     * Use blocks in if/while/for/do statements: Always
+     * convert for loops to enhanced: Yes
+  * Expressions
+     * Use parentheses in expressions: Always
+  * Variable declarations
+     * Use modifier 'final' where possible: No
+* Member Accesses
+  * Non static accesses: both Always
+* Unnecessary Code
+  * Unused Code
+     * Removed unused imports: Yes
+
 ## naming
 
 Names/identifies/files are written in lowerCamelCase. This means the first letter is lowercase, and every letter that starts a new word is upper case. There are no spaces or hypens seperating words. For exmample: "Requirements Band" become `requirementBand`. All the following names are wrong: `RequirementsBand`, `requirementsband`, `requirements band`, `requirements_band`, `requirement-bands`.
