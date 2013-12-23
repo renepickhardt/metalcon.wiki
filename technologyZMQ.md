@@ -9,3 +9,9 @@ To use JeroMq, add this to your Maven project's `pom.xml`
       <artifactId>jeromq</artifactId>
       <version>0.3.2</version>
     </dependency>
+
+## Documentation
+
+* [Website](http://zeromq.org/)
+  * [Guide](http://zguide.zeromq.org/page:all)
+  * [Reference](http://api.zeromq.org/)
