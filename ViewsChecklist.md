@@ -22,7 +22,8 @@ View XY assigned to Person
 
 | Name | Identifier | Description |
 | --- | --- | --- |
-| filter criteria | `filter[i]` and `filter[i].name` | `filter` provides an array with filter criteria and their designated names. **Q: Is it useful to encode the filter state?** | 
+| Filter criteria collection | `filters` | `filter` provides an collection with filter criteria and their designated names. **Q: Is it useful to encode the filter state?** | 
+| Filter criteria item | `filter` with following members: `filter.name` and `filter.deselectButton.url` | Each item will be rendered as a list element with it's assinged deselect button as image. |
 
 #### SortBox
 
