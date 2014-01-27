@@ -28,8 +28,8 @@ View XY assigned to Person
 
 | Name | Identifier | Description |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  | 
+| Sorting criteria collection | `sortingCriterias` | Holds all available sorting criterias which are valid within the current context |
+| Sorting criteria item | `sortingCriteria` with follwing members: `sortingCriteria.url` and `sortingCriteria.name` | All items will be enumerated and rendered as seperate options entry within an Html select element. | 
 
 #### Main content
 
@@ -44,8 +44,8 @@ View XY assigned to Person
 
 | Name | Identifier | Description |
 | --- | --- | --- |
-| Footer items | `footerItemsLeft`, `footerItemsRight` and `footerItemsMiddke` | This collection will be enumerated as list in the three different footer sections left, middle and right. Each item will be enclosed by an Html list-element. |
-| Footer item | `item.name` and `item.url` | During enumerating every elements for each footer section will be aliased as `item` and have the fields `name` and it's designated `url`. **Q: Further attributes like alt-despription neccessary?** | 
+| Footer items collection | `footerItemsLeft`, `footerItemsRight` and `footerItemsMiddke` | This collection will be enumerated as list in the three different footer sections left, middle and right. Each item will be enclosed by an Html list-element. |
+| Footer item | `item` with following members: `item.name` and `item.url` | During enumerating every elements for each footer section will be aliased as `item` and have the fields `name` and it's designated `url`. **Q: Further attributes like alt-description necessary?** | 
 
 
 ## View Domains
