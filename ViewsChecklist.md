@@ -37,7 +37,16 @@ View XY assigned to Person
 | --- | --- | --- |
 | Pagetitle | `band.name` and `site.title` | `band.name` is a reference to the actual band name. `site.title` is something like _Metalcon_ or anyother generic website brand name. |
 | Band information | `band.city` | `band.city` is set if the band profile provide such information. The link follows to the _city-guide_ | 
-| 
+| Tab previews | ${tabPreviews-News}
+	${tabPreviews-Users}
+	${tabPreviews-Photos}
+	${tabPreviews-Events}
+	${tabPreviews-Venues}
+	${tabPreviews-Reviews}
+	${tabPreviews-Bands}
+	${tabPreviews-Records}
+	${tabPreviews-Tracks} | Tab previews on the right side. Current state: Content of the tab previews should be processed by the middleware (read from external file). |
+
 
 ## View Domains
 Domains here is specified as "section" not as URL
