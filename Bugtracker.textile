@@ -70,6 +70,7 @@
 + Integrated:
   + Git integration
   + Wiki
+  + project management capabilites
   + Project overview (so called [Journal](http://trac.edgewall.org/timeline))
   + support for mailingslists
 
