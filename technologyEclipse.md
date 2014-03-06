@@ -45,6 +45,10 @@ Plugins can be installed in 3 Different ways:
 
   Update site: [[http://download.eclipse.org/technology/m2e/releases]]
 
+* [**Freemarker IDE**](http://freemarker.org/editors.html) part of *JBoss Tools* (Eclipse Freemarker Integration)
+
+  Update site: [[http://www.jboss.org/tools/download/]]
+
 * Other plugins that might be interesting:
   * [Run Jetty Run](https://code.google.com/p/run-jetty-run/) - Run web applications with Jetty and Eclipse in one click.
   * [Vrapper](https://code.google.com/p/run-jetty-run/) - Vim like editing mode for Eclipse.
@@ -89,5 +93,32 @@ Plugins can be installed in 3 Different ways:
     * Check `Show print margin`, and set `Print margin column` to `80`.
 
       Limiting line width to 80, enables side by side code comparison, and allows to work with small monitors. For a discussion on this topic see: [Stackoverflow: Is there  valid reason for enforcing a maximum width of 80 characters?](http://stackoverflow.com/questions/110928/is-there-a-valid-reason-for-enforcing-a-maximum-width-of-80-characters-in-a-code)
+
+    * Check `Show line numbers`.
+
+  * `General -> Workspace`
+    * Check `Text file encoding` to be `UTF-8`.
+    * Check `New text file line delimiter` to be `Unix`.
+    
+      UTF-8 and Unix newlines are project standards. These settings are required for you to not mess up the code base.
+
+  * `Java -> Editor -> Folding`
+    * Check `Enable Folding`.
+
+      Allows you to fold code sections or comments to have an easier overview over your code.
+
+  * `Maven`
+    * Check `Download Artifact JavaDoc`.
+
+      Makes sure JavaDoc works for maven dependencies.
+
+    * `Maven -> User Interface`
+      * Check `Open XML page in the POM editor by default`.
+        
+        If you editor your `pom.xml` in Eclipse you might prefer this settings, as I find the standard Maven Pom-Overview to be useless.
+
+  * `XML -> XML Files -> Editor`
+    * Set `line width` to `80`.
+    * Check `indent using spaces`.
 
 ## Usage
