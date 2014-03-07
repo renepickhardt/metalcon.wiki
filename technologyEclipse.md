@@ -49,11 +49,14 @@ Plugins can be installed in 3 Different ways:
 
   Update site: [[http://download.jboss.org/jbosstools/updates/development/kepler/]]
 
+* [**Maven Dynamic Source Lookup**](https://github.com/ifedorenko/com.ifedorenko.m2e.sourcelookup)
+
+  Update site: [[http://ifedorenko.github.com/m2e-extras/]]
+
 * Other plugins that might be interesting:
   * [Run Jetty Run](https://code.google.com/p/run-jetty-run/) - Run web applications with Jetty and Eclipse in one click.
   * [Vrapper](https://code.google.com/p/run-jetty-run/) - Vim like editing mode for Eclipse.
   * [Papyrus](https://www.eclipse.org/papyrus/) - Actually good UML editor running on Eclipse.
-  * To run the debugger read this [Stackoverflow Post](http://stackoverflow.com/questions/9474981/java-debugging-source-not-found/11452410#11452410). Currently Preferred: #2 (Dynamic Source Lookup plugin for Eclipse)
 
 ## Import code into new project
 
