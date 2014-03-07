@@ -122,7 +122,7 @@ Plugins can be installed in 3 Different ways:
     * Set `line width` to `80`.
     * Check `indent using spaces`.
 
-* Set up your settings according to the [[Metalcon-StyleGuide]](https://github.com/renepickhardt/metalcon/wiki/styleGuide).
+* Set up your settings according to the [Metalcon-StyleGuide](https://github.com/renepickhardt/metalcon/wiki/styleGuide).
 
 ## Usage
 
