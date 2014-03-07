@@ -47,11 +47,12 @@ Plugins can be installed in 3 Different ways:
 
 * [**Freemarker IDE**](http://freemarker.org/editors.html) part of *JBoss Tools* (Eclipse Freemarker Integration)
 
-  Update site: [[http://www.jboss.org/tools/download/]]
+  Update site: [[http://download.jboss.org/jbosstools/updates/development/kepler/]]
 
 * Other plugins that might be interesting:
   * [Run Jetty Run](https://code.google.com/p/run-jetty-run/) - Run web applications with Jetty and Eclipse in one click.
   * [Vrapper](https://code.google.com/p/run-jetty-run/) - Vim like editing mode for Eclipse.
+  * [Papyrus](https://www.eclipse.org/papyrus/) - Actually good UML editor running on Eclipse.
 
 ## Import code into new project
 
@@ -121,6 +122,8 @@ Plugins can be installed in 3 Different ways:
     * Set `line width` to `80`.
     * Check `indent using spaces`.
 
+* Set up your settings according to the [[Metalcon-StyleGuide]](https://github.com/renepickhardt/metalcon/wiki/styleGuide).
+
 ## Usage
 
 * Code completion for most languages while editing Code with `Ctrl+Space`
@@ -129,24 +132,28 @@ Plugins can be installed in 3 Different ways:
   * Duplicate Editor with `Window -> New Editor`.
 * Hovering over an Identifier for some time gives JavaDoc-Tooltip (or `F2`)
 * `Ctrl+Click` over an Identifier takes you to definition (or `F3`)
+* Rightclick on an error indicated by eclipse in your code, opens quickfix, a list of probable fixes.
 
-### Useful Shortscuts
+### Useful Shorts-cuts
 
+* `Alt+Up/Down-Arrow` - Move selected code up/down.
+* `Ctrl+1` - Quickfix
 * `Ctrl+Shift+R` - Open Resource
+* `Ctrl+Shift+T` - Open Type
 
 ### Code editing
 
-* `Rightclick -> Source`
+* `Right-click -> Source`
   * Indent selected lines with `Tab`, unindent with `Shift+Tab`.
   * (Un-) Comment selected lines (`Ctrl+Shift+C` or `Strg+/`).
   * Generate Getters and Setters
-* `Richtclick -> Refactoring`
+* `Right-click -> Refactor`
   * Rename any identifier (`Alt+Shift+R`)
   * Move a class to another location (Drag & Drop in Package Explorer or `Ctrl+Alt+V`)
 
 ### Debugging
 
-* `Click on right border with line numbers -> Toogle Breakpoint`
+* `Click on right border with line numbers -> Toggle Breakpoint`
 * Execute Debug Run (`F11`)
 * Allows to see current variable values.
 * Allows to do step-by-step execution.
@@ -154,8 +161,8 @@ Plugins can be installed in 3 Different ways:
 
 ### Maven Plugin
 
-* When changing something Maven related (for example, editing pom.xml): `Rightclick Project -> Maven -> Update Project` (or `Alt+F5`).
-* Run Maven build from Eclipse: `Rightclich Project -> Run As -> Maven ...`.
+* When changing something Maven related (for example, editing pom.xml): `Right-click Project -> Maven -> Update Project` (or `Alt+F5`).
+* Run Maven build from Eclipse: `Right-click Project -> Run As -> Maven ...`.
 
 ### Git Plugin
 
@@ -163,8 +170,8 @@ Plugins can be installed in 3 Different ways:
 * A ">" in front of a file name indicates a not-yet-committed file change.
 * Git related stuff are best done on command line for better overview (pushing, pulling, etc.)
 * Actually useful features:
-  * `Rightclick on anything (project or file) -> Team -> Show In History`
-  * `Rightclick on files in history ->`
+  * `Right-click on anything (project or file) -> Team -> Show In History`
+  * `Right-click on files in history ->`
     * `Compare with Workspace`
     * `Compare with Version in Ancestor`
     * Show annotations (can be clicked)
