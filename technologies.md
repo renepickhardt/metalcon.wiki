@@ -17,6 +17,7 @@ Here we list all technologies we stumple upon while developing Metalcon. As a ve
 * http://google-opensource.blogspot.de/2011/07/leveldb-fast-persistent-key-value-store.html
 
 ## Tools and Utilities
+* [[technologyEclipse]]
 * benchmarking: http://todsul.com/tech/install-and-test-with-apache-bench/
 * facebook uses the following open source software: http://developers.facebook.com/opensource/
 * https://code.google.com/p/apachebench-for-multi-url/
