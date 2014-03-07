@@ -43,7 +43,7 @@ Plugins can be installed in 3 Different ways:
 
 * [**EGit**](https://www.eclipse.org/egit/) (Eclipse Git Integration)
 
-  Update site: [[http://download.eclipse.org/technology/m2e/releases]]
+  Update site: [[http://download.eclipse.org/egit/updates]]
 
 * [**Freemarker IDE**](http://freemarker.org/editors.html) part of *JBoss Tools* (Eclipse Freemarker Integration)
 
