@@ -60,6 +60,10 @@ https://github.com/sebschlicht/mvn-workshop
       <password>...</password>
     </server>
 
+### deploy web application to Tomcat
+
+    $ mvn tomcat:deploy
+
 ## Master Password
 
     <settingsSecurity>
@@ -81,3 +85,7 @@ https://github.com/sebschlicht/mvn-workshop
 ### Generate password
 
     $ mvn --encrypt-password <pw>
+
+### Deploy to remote repository
+
+    $ mvn deploy
