@@ -3,11 +3,7 @@ https://github.com/sebschlicht/mvn-workshop
 
 # Quickstart
 
-    $ mvn archetype:generate
-    -DgroupId=de.uniko.mc-ws
-    -DartifactId=mvn-shell
-    -DarchetypeArtifactId=maven-archetype-quickstart
-    -DinteractiveMode=false
+    $ mvn archetype:generate -DgroupId=de.uniko.mc-ws -DartifactId=mvn-shell -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
 # POM
 
