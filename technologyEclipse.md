@@ -122,3 +122,49 @@ Plugins can be installed in 3 Different ways:
     * Check `indent using spaces`.
 
 ## Usage
+
+* Code completion for most languages while editing Code with `Ctrl+Space`
+* Multiple Editor panes
+  * Drag Code editors or files into different panes for side by side viewing.
+  * Duplicate Editor with `Window -> New Editor`.
+* Hovering over an Identifier for some time gives JavaDoc-Tooltip (or `F2`)
+* `Ctrl+Click` over an Identifier takes you to definition (or `F3`)
+
+### Useful Shortscuts
+
+* `Ctrl+Shift+R` - Open Resource
+
+### Code editing
+
+* `Rightclick -> Source`
+  * Indent selected lines with `Tab`, unindent with `Shift+Tab`.
+  * (Un-) Comment selected lines (`Ctrl+Shift+C` or `Strg+/`).
+  * Generate Getters and Setters
+* `Richtclick -> Refactoring`
+  * Rename any identifier (`Alt+Shift+R`)
+  * Move a class to another location (Drag & Drop in Package Explorer or `Ctrl+Alt+V`)
+
+### Debugging
+
+* `Click on right border with line numbers -> Toogle Breakpoint`
+* Execute Debug Run (`F11`)
+* Allows to see current variable values.
+* Allows to do step-by-step execution.
+* Allows to follow program path.
+
+### Maven Plugin
+
+* When changing something Maven related (for example, editing pom.xml): `Rightclick Project -> Maven -> Update Project` (or `Alt+F5`).
+* Run Maven build from Eclipse: `Rightclich Project -> Run As -> Maven ...`.
+
+### Git Plugin
+
+* Little yellow icon in bottom left of file icon tells us this file is stored in git repository.
+* A ">" in front of a file name indicates a not-yet-committed file change.
+* Git related stuff are best done on command line for better overview (pushing, pulling, etc.)
+* Actually useful features:
+  * `Rightclick on anything (project or file) -> Team -> Show In History`
+  * `Rightclick on files in history ->`
+    * `Compare with Workspace`
+    * `Compare with Version in Ancestor`
+    * Show annotations (can be clicked)
