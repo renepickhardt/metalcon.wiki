@@ -4,7 +4,7 @@ We use auto formatting of Eclipse's save actions as this is the most comfortable
 
 ### Formatter settings
 
-Download our [eclipse coding style](metalcon_eclipse_style.xml).
+Download our [eclipse coding style](eclipse_formatter_profile.xml).
 
 In Eclipse do the following: `Right-click metalcon project -> Properties -> Java Code Style -> Formatter`. *Enable project specific settings*, then click *Import* and select the downloaded file. Make sure you have the new profile selected.
 
