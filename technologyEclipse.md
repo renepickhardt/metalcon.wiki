@@ -79,6 +79,8 @@ Plugins can be installed in 3 Different ways:
 
 ## Settings
 
+* You can download preconfigured [eclipse project settings](eclipse_project_settings.zip) containing our coding style. Download this archive extract it and place the folder it contains and place it into your project directory (careful its called `.settings` so its a hidden folder under linux).
+
 * *Hierarchical packages*
 
   `Click downward triangle in top-left of Package Explorer -> Package Representation -> Hierarchical`
