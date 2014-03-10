@@ -16,13 +16,14 @@ In Eclipse do the following: `Right-click metalcon project -> Properties -> Java
   * Format all lines
 * Organize imports: Yes
 * Additional actions: Yes
-  * Remove 'this' qualifier fo rnon static field accesses
-  * Remove 'this' qualifer for non static method accesses
-  * Remove unnecessary blocks
+  * Remove 'this' qualifier for non static field accesses
+  * Remove 'this' qualifier for non static method accesses
+  * Convert control statement bodies to block
   * Remove unused imports
   * Add missing '@Override' annotations
   * Add missing '@Override' annotations to implementations of interface methods
   * Add missing '@Deprecated' annotations
+  * Remove unnecessary casts
   * Remove trailing white space on all lines
   * Correct indentation
 
