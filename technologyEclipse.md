@@ -53,6 +53,9 @@ Plugins can be installed in 3 Different ways:
 
   Update site: [[http://ifedorenko.github.com/m2e-extras/]]
 
+* [**LESS Syntax Highlighting & Checker**](http://www.normalesup.org/~simonet/soft/ow/eclipse-less.fr.html)
+  Update Site [[http://www.normalesup.org/~simonet/soft/ow/update/]]
+
 * Other plugins that might be interesting:
   * [Run Jetty Run](https://code.google.com/p/run-jetty-run/) - Run web applications with Jetty and Eclipse in one click.
   * [Vrapper](https://code.google.com/p/run-jetty-run/) - Vim like editing mode for Eclipse.
