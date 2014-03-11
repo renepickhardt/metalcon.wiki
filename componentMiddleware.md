@@ -57,3 +57,24 @@ We are using [ØMQ](http://zeromq.org/) to talk to our backend components.
 
 * [ØMQ Documentation](http://zguide.zeromq.org/page:all)
 * [ØMQ API](http://api.zeromq.org/3-2:_start)
+
+## Templates
+
+Templates are located in `/src/main/webapp/WEB-INF/views/`.
+
+There are various types of template files:
+* __*.ftl: templates only providing macros (library)
+* _*.ftl: templates that do not contain content but include other template files (include)
+* *.ftl: templates that actually contain content elements (content)
+
+The **entry point for Spring** is `site`.
+It includes `metalcon` providing several macros.
+If the requested page is an entity it will include `entity` in `entity/`.
+Depending on `view.entityType` of the current entity this template includes `impl/<entity>`.
+
+### Tab preview
+`impl/<entity>` assigns `entity_tabPreviews` and therefore decides which tab previews will be available.
+Via `tab/preview/tab_preview` `tab/preview/impl/<tab>_tab` gets included, depending on `tab.entityTabType`.
+
+### Tab content
+`entity` does also include `tab/content/impl/<tab>_tab` via `tab/content/tab_content` depending on `tab.entityTabType`.
