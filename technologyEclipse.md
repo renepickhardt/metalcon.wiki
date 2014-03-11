@@ -57,8 +57,10 @@ Plugins can be installed in 3 Different ways:
 
   Update Site [[http://www.normalesup.org/~simonet/soft/ow/update/]]
 
-* Other plugins that might be interesting:
-  * [Run Jetty Run](https://code.google.com/p/run-jetty-run/) - Run web applications with Jetty and Eclipse in one click.
+ * **debugging with jetty** we use this eclipse plugin https://github.com/ifedorenko/com.ifedorenko.m2e.sourcelookup which was recommended by http://stackoverflow.com/questions/9474981/java-debugging-source-not-found/11452410#11452410
+   Update Site [[http://ifedorenko.github.io/m2e-extras/]]
+
+
   * [Vrapper](https://code.google.com/p/run-jetty-run/) - Vim like editing mode for Eclipse.
   * [Papyrus](https://www.eclipse.org/papyrus/) - Actually good UML editor running on Eclipse.
 
