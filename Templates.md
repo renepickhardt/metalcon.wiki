@@ -3,21 +3,21 @@
 ## TemplateList
 In the following list we try to classify templates and show their usage:
 
-* __metalcon.ftl
+* `__metalcon.ftl`
   * Main Template Library including the most general macros.
-* _site.ftl
+* `_site.ftl`
   * The should be the starting Template of every single View.
 
 ## Styleguide
 
 ### Naming
 
-* Real, instanced Templates, matching a URL directly: *.ftl
-* Abstract Templates, not matching any URL directly: _*.ftl
-* Library Templates, only used to be included, without any content: __*.ftl
+* Real, instanced Templates, matching a URL directly: `*.ftl`
+* Abstract Templates, not matching any URL directly: `_*.ftl`
+* Library Templates, only used to be included, without any content: `__*.ftl`
 
 ### Rules
 
-* any _*.ftl may include __*.ftl
-* any _*.ftl may include _*.ftl
-* per View at least one _*.ftl has to include *.ftl (matching Template)
+* any `_*.ftl` may include `__*.ftl`
+* any `_*.ftl` may include `_*.ftl`
+* per View at least one `_*.ftl` has to include `*.ftl` (matching Template)
