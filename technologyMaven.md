@@ -43,7 +43,7 @@ Projects that shall be deployed to the Metalcon repository need to add the distr
             <uniqueVersion>false</uniqueVersion>    
             <id>metalcon-repo</id>   
             <name>Metalcon Repository</name>    
-            <url>scp://metalcon2.physik.uni-mainz.de/metalcon-mvn/</url>    
+            <url>http://metalcon2.physik.uni-mainz.de:8080/mvn/</url>    
             <layout>default</layout>  
         </repository>
     </distributionManagement>
@@ -59,7 +59,7 @@ Projects depending at artifacts hosted in the Metalcon repository need to add th
     <repositories>
         <repository>    
             <id>metalcon-repo</id>    
-            <url>https://<**server IP address**>/</url>    
+            <url>http://metalcon2.physik.uni-mainz.de:8080/mvn/</url>    
             <snapshots>      
                 <enabled>true</enabled> 
             </snapshots>    
