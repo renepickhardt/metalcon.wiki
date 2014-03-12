@@ -1,6 +1,24 @@
 # Parental POM
 
-coming soon
+You can inherit from the parental pom by adding
+
+    <parent>
+      <groupId>de.metalcon</groupId>
+      <artifactId>pom</artifactId>
+      <version>0.0.1</version>
+      <relativePath>../pom.xml</relativePath>
+    </parent>
+
+to the head of your pom file.
+
+To use the parental pom you have to add the Metalcon repository:
+
+    <!-- Metalcon repository to resolve dependencies from -->
+    <repository>
+      <id>metalcon-depend</id>
+      <url>http://metalcon2.physik.uni-mainz.de:8080/mvn/</url>
+    </repository>
+
 
 # Use Metalcon repository
 
