@@ -60,12 +60,6 @@ Projects depending at artifacts hosted in the Metalcon repository need to add th
         <repository>    
             <id>metalcon-repo</id>    
             <url>http://metalcon2.physik.uni-mainz.de:8080/mvn/</url>    
-            <snapshots>      
-                <enabled>true</enabled> 
-            </snapshots>    
-            <releases>      
-                <enabled>true</enabled>
-            </releases>  
         </repository>
     </repositories>
     ...
