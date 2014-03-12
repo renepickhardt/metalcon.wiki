@@ -1,3 +1,7 @@
+# Parental POM
+
+coming soon
+
 # Use Metalcon repository
 
 ## Deployed artifacts
@@ -21,13 +25,13 @@ Now you need to encrypt the password for the SSH account of the Metalcon server 
 
 This returns again a String such as `{456...}`.
 
-Finally you need to add the Metalcon server to your Maven settings file `.m2/settings.xml`:
+Finally you need to add the Metalcon deployment server to your Maven settings file `.m2/settings.xml`:
 
     ...
     <servers>
         ...
         <server>    
-            <id>metalcon-repo</id>
+            <id>metalcon-deploy</id>
             <username>metalcon</username>        
             <password>**{456...}**</password>
         </server>
@@ -35,36 +39,11 @@ Finally you need to add the Metalcon server to your Maven settings file `.m2/set
     </servers>
     ...
 
-Projects that shall be deployed to the Metalcon repository need to add the distribution repository to their pom file:
-
-    ...
-    <distributionManagement>  
-        <repository>    
-            <uniqueVersion>false</uniqueVersion>    
-            <id>metalcon-repo</id>   
-            <name>Metalcon Repository</name>    
-            <url>http://metalcon2.physik.uni-mainz.de:8080/mvn/</url>    
-            <layout>default</layout>  
-        </repository>
-    </distributionManagement>
-    ...
-
 You can now deploy to the server using  
 `mvn clean install source:jar javadoc:jar deploy`
 
 ## Include artifacts
-Projects depending at artifacts hosted in the Metalcon repository need to add the repository to their pom file:
-
-    ...
-    <repositories>
-        <repository>    
-            <id>metalcon-repo</id>    
-            <url>http://metalcon2.physik.uni-mainz.de:8080/mvn/</url>    
-        </repository>
-    </repositories>
-    ...
-
-Source: http://steveswinsburg.wordpress.com/2009/12/09/setting-up-your-own-maven-repository/
+Projects depending at artifacts hosted in the Metalcon repository will be automatically resolved if you use the parental Metalcon POM.
 
 # Set up own repository
 
