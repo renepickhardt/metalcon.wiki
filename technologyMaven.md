@@ -23,8 +23,8 @@ To use the parental pom you have to add the Metalcon repository:
 # Use Metalcon repository
 
 ## Deployed artifacts
-* (de.metalcon.utils) meta-database [1.0.2]
-* (de.metalcon.utils) form-item-list [1.0.2]
+* (de.metalcon.utils) utils-meta-database [1.0.2]
+* (de.metalcon.utils) utils-form-item-list [1.0.2]
 
 ## Deploy
 At first you have to set a master password for Maven if not set yet.  
