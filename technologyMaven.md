@@ -6,7 +6,6 @@ You can inherit from the parental pom by adding
       <groupId>de.metalcon</groupId>
       <artifactId>pom</artifactId>
       <version>0.0.1</version>
-      <relativePath>../pom.xml</relativePath>
     </parent>
 
 to the head of your pom file.
