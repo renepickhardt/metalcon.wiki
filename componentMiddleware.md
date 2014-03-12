@@ -58,6 +58,42 @@ We are using [ØMQ](http://zeromq.org/) to talk to our backend components.
 * [ØMQ Documentation](http://zguide.zeromq.org/page:all)
 * [ØMQ API](http://api.zeromq.org/3-2:_start)
 
+## Model View Controller
+
+In the middleware MVC takes place. Thus there are three packages for Java classes that are related to the particular component area.
+* model: middleware.domain
+* view: middleware.view
+* controller: middleware.controller
+
+### View
+
+Views are used to display the data available for a site.
+Each tab contains the same sort of data regardless of which page is including it.
+Thus view classes do only contain getters and setters, there is no data gathering.
+
+#### Tab content
+
+To create getters and setters for tab content use `view.entity.tab.content.impl.<TabType>TabContent`.
+
+#### Tab preview
+
+To create getters and setters for tab previews use `view.entity.tab.preview.impl.<TabType>TabPreview`.
+
+### Controller
+
+Controllers are used to fill the view with data from the model. They react to a specific URL.
+While the view is equal for each tab, the data displayed may be not.
+Thus there are different controller classes that call the setters of the view to inject their data.
+
+In `controller.entity.generator.<TabType>TabGenerator` there are two methods:
+* generateTabContent
+* generateTabPreview
+
+This methods should call the setters of the view classes and inject their data this way.
+
+While this class is used for all tabs of this type, there are classes derived from it, that are used for one specific page: `controller.entity.impl.<PageType>.<PageType><TabType>TabGenerator`.
+Besides the super-call you can inject page specific data here.
+
 ## Templates
 
 Templates are located in `/src/main/webapp/WEB-INF/views/`.
@@ -68,12 +104,12 @@ There are various types of template files:
 * *.ftl: templates that actually contain content elements (content)
 
 The **entry point for Spring** is `site`.
-It includes `metalcon` providing several macros.
-If the requested page is an entity it will include `entity` in `entity/`.
+It includes `metalcon` providing several macros.  
+If the requested page is an entity it will include `entity` in `entity/`.  
 Depending on `view.entityType` of the current entity this template includes `impl/<entity>`.
 
 ### Tab preview
-`impl/<entity>` assigns `entity_tabPreviews` and therefore decides which tab previews will be available.
+`impl/<entity>` assigns `entity_tabPreviews` and therefore decides which tab previews will be available.  
 Via `tab/preview/tab_preview` `tab/preview/impl/<tab>_tab` gets included, depending on `tab.entityTabType`.
 
 ### Tab content
