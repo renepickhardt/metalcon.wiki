@@ -96,12 +96,12 @@ Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ens
 
 * In case of name clashes the `<EntityName>` will be appended with `-<EntityMuid>`. for more information. e.g. `/event/Wacken-6A528729A275B50B0DB3`. This option is not available for the additional options to resolve name clashes. So `/event/2014-07-31-Wacken-6A528729A275B50B0DB3` does not exist. See "Concepts" 
 
-* For cases where one Band can't be picked as the major contributor/releasor of a record (e.g. split cds) the BandName becomes an underscore (`_`). URLs with contributing Bands *redirect* to this one. e.g. `/music/Helrunar/Fragments-A-Mythological-Excavation` redirects to `/music/_/Fragments-A-Mythological-Excavation`. Same goes for tracks. So there exists:
+* For cases where one band can't be picked as the major contributor/releasor of a record (e.g. split cds) the band mapping becomes an underscore (`_`). URLs with contributing bands *redirect* to this one. e.g. `/music/Helrunar/Fragments-A-Mythological-Excavation` redirects to `/music/_/Fragments-A-Mythological-Excavation`. Same goes for tracks. So there exists:
 
-  * `/music/_/<RecordName>`
-  * `/music/_/<RecordName>/<TrackName>`
-  * `/music/<BandName>/_/<TrackName>`
-  * `/music/_/_/<TrackName>`
+  * `/music/_/<record>`
+  * `/music/_/<record>/<track>`
+  * `/music/<band>/_/<track>`
+  * `/music/_/_/<track>`
 
 ## [Tabs](https://github.com/renepickhardt/metalcon/wiki/viewTabs)
 
