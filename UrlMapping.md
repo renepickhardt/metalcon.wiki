@@ -66,6 +66,10 @@ Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ens
 
 * `/event/<EventName>` (e.g. `/event/Wacken`)
 
+* `/event/<EventName>-<CityName>` (e.g. `/event/Wacken-Koblenz`)
+
+* `/event/<EventName>-<VenueName>` (e.g. `/event/Wacken-Druckluftkammer`)
+
 * `/event/<FirstEventDay>-<EventName>` (e.g. `/event/2014-07-31-Wacken`)
 
   In case there already exists a date for an event, this mapping is additonally available to avoid name clashes.
