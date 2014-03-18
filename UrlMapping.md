@@ -40,15 +40,17 @@ Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ens
 
 ### [Record](https://github.com/renepickhardt/metalcon/wiki/Viewrecordpage)
 
-* `/music/<BandMapping>/<RecordName>` (e.g. `/music/Ensiferum/Victory-Songs`)
+* `/music/<Band>/<RecordName>` (e.g. `/music/Ensiferum/Victory-Songs`)
 
-* `/music/<BandMapping>/<RecordReleaseYear>-<RecordName>` (e.g. `/music/Ensiferum/2007-Victory-Songs`)
+* `/music/<Band>/<RecordReleaseYear>-<RecordName>` (e.g. `/music/Ensiferum/2007-Victory-Songs`)
 
 ### [Track](https://github.com/renepickhardt/metalcon/wiki/viewTrackPage)
 
-* `/music/<BandMapping>/<RecordMapping>/<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/Ahti`)
+* `/music/<Band>/<Record>/<TrackNumber>` (e.g. `/music/Ensiferum/Victory-Songs/4`)
 
-* `/music/<BandMapping>/<RecordMapping>/<TrackNumber>-<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/04-Ahti`)
+* `/music/<Band>/<Record>/<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/Ahti`)
+
+* `/music/<Band>/<Record>/<TrackNumber>-<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/4-Ahti`)
 
 ### [City](https://github.com/renepickhardt/metalcon/wiki/Viewcitypage)
 
