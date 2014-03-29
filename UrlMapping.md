@@ -28,69 +28,49 @@
 
 ## Entities
 
-Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ensiferum` means `http://metalcon.de/music/Ensiferum`.
+Entity mappings are directly appended after `http://metalcon.de`. So `/music/Ensiferum` means `http://metalcon.de/music/Ensiferum`.  
+The order of the mappings conforms to their priority. Even though we register all the mappings, that are not in use yet, the first registered one will be the main mapping and the additional mappings will be redirected to this one.
+
+If not mentioned otherwise, there is a mapping for all entities, with the lowest priority:
+
+* `/<entityType>/<Name>-<id>` (e.g. `/user/Lukas-Schmelzeisen-aaaaaaaa`)
 
 ### [User](https://github.com/renepickhardt/metalcon/wiki/ViewUserPage)
-
-* `/user/<FirstName>-<LastName` (e.g. `/user/Lukas-Schmelzeisen`)
+* `/user/<UserName>` (e.g. `/user/Lukas-Schmelzeisen`)
 
 ### [Band](https://github.com/renepickhardt/metalcon/wiki/Viewbandpage)
-
 * `/music/<BandName>` (e.g. `/music/Ensiferum`)
 
 ### [Record](https://github.com/renepickhardt/metalcon/wiki/Viewrecordpage)
-
 * `/music/<Band>/<RecordName>` (e.g. `/music/Ensiferum/Victory-Songs`)
-
 * `/music/<Band>/<RecordReleaseYear>-<RecordName>` (e.g. `/music/Ensiferum/2007-Victory-Songs`)
 
 ### [Track](https://github.com/renepickhardt/metalcon/wiki/viewTrackPage)
-
-* `/music/<Band>/<Record>/<TrackNumber>` (e.g. `/music/Ensiferum/Victory-Songs/4`)
-
 * `/music/<Band>/<Record>/<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/Ahti`)
-
 * `/music/<Band>/<Record>/<TrackNumber>-<TrackName>` (e.g. `/music/Ensiferum/Victory-Songs/4-Ahti`)
 
 ### [City](https://github.com/renepickhardt/metalcon/wiki/Viewcitypage)
-
 * `/city/<CityName>` (e.g. `/city/Koblenz`)
 
 ### [Venue](https://github.com/renepickhardt/metalcon/wiki/Viewvenuepage)
-
 * `/venue/<VenueName>` (e.g. `/venue/Druckluftkammer`)
-
 * `/venue/<VenueName>-<CityName>` (e.g. `/venue/Druckluftkammer-Koblenz`)
 
-  Additional mapping for name clashes.
-
 ### [Event](https://github.com/renepickhardt/metalcon/wiki/Vieweventpage)
+* `/event/<id>` (e.g. `/event/abcdefgh`)
 
-* `/event/<EventName>` (e.g. `/event/Wacken`)
-
-* `/event/<EventName>-<CityName>` (e.g. `/event/Wacken-Koblenz`)
-
-* `/event/<EventName>-<VenueName>` (e.g. `/event/Wacken-Druckluftkammer`)
-
-* `/event/<FirstEventDay>-<EventName>` (e.g. `/event/2014-07-31-Wacken`)
-
-  In case there already exists a date for an event, this mapping is additonally available to avoid name clashes.
+There is no other mapping for an event, though they do have a name.
 
 ### [Genre](https://github.com/renepickhardt/metalcon/wiki/ViewGenrePage)
-
-* `/genre/<GenreName` (e.g. `/genre/Black-Metal`)
+* `/genre/<GenreName>` (e.g. `/genre/Black-Metal`)
 
 ### [Instrument](https://github.com/renepickhardt/metalcon/wiki/viewInstrumentPage)
-
 * `/instrument/<InstrumentName>` (e.g. `/instrument/Guitar`)
 
 ### [Tour](https://github.com/renepickhardt/metalcon/wiki/viewTourPage)
+* `/tour/<id>` (e.g. `/tour/bcdefgha`)
 
-* `/tour/<TourName>` (e.g. `/tour/Heidenfest`)
-
-* `/tour/<TourYear>-<TourName>` (e.g. `/tour/2013-Heidenfest`)
-
-  In case there already exists a tour year, this mapping is additonally available to avoid name clashes.
+There is no other mapping for an event, though they do have a name.
 
 ### Annotations
 
