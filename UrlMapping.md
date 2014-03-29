@@ -70,7 +70,7 @@ There is no other mapping for an event, though they do have a name.
 ### [Tour](https://github.com/renepickhardt/metalcon/wiki/viewTourPage)
 * `/tour/<id>` (e.g. `/tour/bcdefgha`)
 
-There is no other mapping for an event, though they do have a name.
+There is no other mapping for a tour, though they do have a name.
 
 ### Annotations
 
