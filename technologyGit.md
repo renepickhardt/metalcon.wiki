@@ -1,3 +1,12 @@
+## Configuration
+
+### Cache password
+To avoid to retype your password when using HTTPS use
+
+    git config --global credential.helper "cache --timeout=3600"
+
+to enable password caching for 1 hour, here.
+
 ## git-flow
 We work with [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/). This model is also associated with the git addon **git flow** which is [demonstrated in this video](http://codesherpas.com/screencasts/on_the_path_gitflow.mov). besides the video this [git flow cheat sheet](http://danielkummer.github.io/git-flow-cheatsheet/) is very helpful. To install git flow type in
 `sudo apt-get install git-flow`
