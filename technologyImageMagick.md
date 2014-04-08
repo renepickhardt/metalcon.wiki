@@ -1,9 +1,62 @@
-## Prerequisites
-As we need JMagick which is currently released in version 6.4.0 we have to use the legacy version 6.4.0 of ImageMagick also. So we have to download the source code of [Image Magick 6.4.0](http://downloads.jmagick.org/6.4.0/ImageMagick-6.4.0-0.tar.gz) and compile it.
+# Installation
+At first we need to install ImageMagick which can be installed in Ubuntu via
 
-Download the source code of [JMagick 6.4.0](http://downloads.jmagick.org/6.4.0/jmagick-6.4.0-src.tar.gz).
+    sudo apt-get install imagemagick
 
-Make sure to install the libraries for the image formats you want to support:
+At the moment this is version `6.6.9` using a bit depth of 16.
+
+We need JMagick for the installed ImageMagick version which can be all found [at this github page](https://github.com/techblue/jmagick/).
+Clone the repository,
+
+    git clone https://github.com/techblue/jmagick.git
+
+switch into the directory and checkout the branch matching your ImageMagick version, e.g. `git checkout 6.6.9`.
+
+In the next step configure JMagick.
+
+    ./configure
+
+If this fails due to missing image magick header files install
+
+    libmagickcore-dev
+
+to get them, then go ahead.  
+Now create the library files via
+
+    make all
+
+and install them
+
+    sudo make install
+
+which will create multiple files in
+> /usr/local/lib/
+
+but to be version independend, I guess, JMagick expects `jmagick.jar`, which is not existing yet.  
+Create a soft link to the JAR in version 6.6.9 which was created due to `make install`:
+
+    sudo ln -s jmagick-6.6.9.jar jmagick.jar
+
+Metalcon components using ImageMagick are aware of this library files via a Maven configuration you can [see here](../../imageStorageServer/pom.xml).
+
+If you want to use Eclipse you will have to add the path to the java library path in the run configuration manually:  
+Add
+>-Djava.library.path=/usr/local/lib/
+
+to the VM arguments field in the tab 'Arguments'.  
+Source: http://stackoverflow.com/questions/3553415/jmagick-error-when-trying-to-load-a-file-unsatisfiedlink
+
+# Usage
+Maven dependency:
+
+    <dependency>  
+      <groupId>jmagick</groupId>  
+      <artifactId>jmagick</artifactId>  
+      <version>6.6.9</version>  
+    </dependency>
+
+## Manual installation
+If you are going to install ImageMagick manually make sure to install the libraries for the image formats you want to support:
 * JPEG: libjpeg8-dev
 * PNG: libpng12-dev
 * TIFF: libtiff4-dev
@@ -14,9 +67,6 @@ and also some additional libraries
 * Magick core: libMagickCore4
 
 found in the [blog post of Sree](http://srijiths.wordpress.com/2012/02/17/installing-imagemagick-in-ubuntu-11-04/).
-extract the source archive and switch to the directory extracted.
-
-## Installation
 
 ### ImageMagick
 In the source directory run  
@@ -45,26 +95,3 @@ and then
 to compile JMagick. Install it via  
 `sudo make install`  
 as your next step.
-
-To make Eclipse aware of JMagick you can either import the JAR file that has been created during the installation of JMagick and can be found in:  
->/usr/local/lib/jmagick-6.4.0.jar  
-
-or you can use Maven.
-
-To include JMagick via Maven use the following dependency:  
-```
-<dependency>  
-	<groupId>jmagick</groupId>  
-	<artifactId>jmagick</artifactId>  
-	<version>6.6.9</version>  
-</dependency>
-```
-
-If you do so please notice that the version numbers do not match and some functions shown in Eclipse are not available on your system in the legacy version of ImageMagick that you have installed.
-
-In addition you have to add JMagick to the java library path.  
-For Eclipse you can do this in the run configuration. Just add  
->-Djava.library.path=/usr/local/lib/  
-
-to the VM arguments field in the tab 'Arguments'.  
-Source: http://stackoverflow.com/questions/3553415/jmagick-error-when-trying-to-load-a-file-unsatisfiedlink
