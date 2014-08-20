@@ -69,7 +69,7 @@ To ssh into localhost without a passphrase, execute (maybe not a good idea for p
     $ ssh-keygen -t dsa -P '' -f ~/.ssh/id_dsa
     $ cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
 
-Set `JAVA_HOME` in `/path/to/techStackSearch/hadoop-0.20.205/conf/hadoop-env.sh`, this is what it looks like for me:
+Set `JAVA_HOME` in `/path/to/techStackSearch/hadoop-0.20.204/conf/hadoop-env.sh`, this is what it looks like for me:
 
     export JAVA_HOME=/usr/lib/jvm/java-7-openjdk
 
@@ -238,7 +238,7 @@ You might want to take a look at [Sebastian's Guide](https://github.com/sebschli
 We need to setup logging for our solr servlet:
 
     $ cp /path/to/techStackSearch/solr-4.3.1/example/lib/ext/* /usr/share/tomcat7/lib
-    $ cp /path/to/techStackSearch/solr-4.3.1/example/ressources/log4j.properties /usr/share/tomcat7/lib
+    $ cp /path/to/techStackSearch/solr-4.3.1/example/resources/log4j.properties /usr/share/tomcat7/lib
 
 You also need to correct the logging path in the `log4j.properties` file. Change `log4j.appender.file.File` to a file you want Solr to log to (Note: on my system only absolute paths seem to work):
 
