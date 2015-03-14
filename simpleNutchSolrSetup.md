@@ -93,7 +93,7 @@ If Solr is running you should be able to access the following site:
 
 Make sure HBase and Solr are running.
 
-To limit crawl range for this tutorial edit `trynutch/apache-nutch-2.2.1/runtime/local/conf/` and change the last line to:
+To limit crawl range for this tutorial edit `trynutch/apache-nutch-2.2.1/runtime/local/conf/regex-urlfilter.txt` and change the last line to:
 
     +^http://work-at-google.com
 
