@@ -8,6 +8,18 @@ Download our [eclipse coding style](eclipse_formatter_profile.xml).
 
 In Eclipse do the following: `Right-click metalcon project -> Properties -> Java Code Style -> Formatter`. *Enable project specific settings*, then click *Import* and select the downloaded file. Make sure you have the new profile selected.
 
+### XML Formatting Settings
+In addition to the formatter profile we need to adjust the formatting of XML files manually.
+In the Eclipse Settings go to `XML > XML Files > Editor` and apply:
+* Line width: `80`
+* indentation via spaces
+* indentation size: `2` (see bugfix below)
+
+Due to a bug in Eclipse you might not be able to change the indentation size.
+You have to open the preference file **.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.wst.xml.core.prefs** in your workspace folder manually and add:
+
+    indentationSize=4
+
 ### Save action settings
 
 In Eclipse do the following: `Right-click metalcon project -> Properties -> Java Editor -> Save Actions`. *Enable project specific settings* and configure so you have these settings:
