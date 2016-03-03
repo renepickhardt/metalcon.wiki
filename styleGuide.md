@@ -18,7 +18,7 @@ In the Eclipse Settings go to `XML > XML Files > Editor` and apply:
 Due to a bug in Eclipse you might not be able to change the indentation size.
 You have to open the preference file **.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.wst.xml.core.prefs** in your workspace folder manually and add:
 
-    indentationSize=4
+    indentationSize=2
 
 ### Save action settings
 
